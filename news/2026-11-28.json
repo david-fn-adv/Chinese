@@ -1,0 +1,2132 @@
+{
+ "date": "2026-11-28",
+ "id": "N-20261128",
+ "draft": {
+  "title": "大额存单：10万元就能买了",
+  "vn": "Chứng chỉ tiền gửi mệnh giá lớn: từ nay 10 vạn tệ là mua được",
+  "en": "Large-denomination CDs: the entry threshold drops to 100,000 yuan",
+  "paras": [
+   "11月27日，中国人民银行发布了《大额存单管理办法》，2027年3月21日起开始用，2015年的旧办法同时不再用了。新办法把买大额存单的门槛降低了一半：个人从不低于20万元降到不低于10万元，机构从不低于1000万元降到不低于500万元。",
+   "大额存单是银行面向企业和个人发行的一种存款，跟定期存款有点像，可是有两个不同的地方：一是门槛更高，二是可以转让。也就是说，钱存进去以后，如果急着用钱，不一定要等到期，可以把它卖给别人。大额存单的期限一共有9种，最短1个月，最长5年。",
+   "据第一财经报道，央行的数据显示，2025年年末，大额存单的余额是31.7万亿元，占人民币存款余额的10.8%。可是能转让这个特别的地方，过去没有被好好用起来。2025年，四大行的大额存单一共只转让了约8000亿元，只占它们大额存单余额的5.5%。很多储户觉得，大额存单“买了以后很难卖”。",
+   "这次新办法写明，大额存单可以在银行自己的渠道转让、提前取出来，也可以在央行认可的第三方平台上转让。另外，浮动利率的大额存单，以前只能参考Shibor一个利率，以后也可以参考DR等利率。",
+   "央行有关部门的负责人说，降低门槛不等于放松风险管理。招联首席经济学家董希淼认为，门槛低了，更多普通储户能买到利率比较高的存款产品；能更方便地卖出去，钱也不会被“锁死”。"
+  ],
+  "points": [
+   {
+    "h": "I. 从A降到B — giảm từ A xuống B",
+    "b": [
+     "Cách dùng:",
+     "Chủ ngữ + 从 + mức cũ + 降到 + mức mới. 降到 cho biết mức sau khi giảm (khác 降了 cho biết giảm bao nhiêu). Đổi 降 thành 升/涨/增加 để nói tăng. Rất hay gặp khi tin tức nói về lãi suất, ngưỡng, giá.",
+     "个人从不低于20万元降到不低于10万元，机构从不低于1000万元降到不低于500万元。",
+     "Gèrén cóng bù dīyú èrshí wàn yuán jiàng dào bù dīyú shí wàn yuán, jīgòu cóng bù dīyú yìqiān wàn yuán jiàng dào bù dīyú wǔbǎi wàn yuán.",
+     "Với cá nhân, mức tối thiểu giảm từ 20 vạn tệ xuống 10 vạn tệ; với tổ chức, giảm từ 1.000 vạn tệ xuống 500 vạn tệ."
+    ]
+   },
+   {
+    "h": "II. 一是…，二是… — một là…, hai là…",
+    "b": [
+     "Cách dùng:",
+     "Liệt kê các điểm theo thứ tự sau một câu nêu chung (有两个不同的地方 / 有三个原因…). Gọn hơn 第一…第二…, rất phổ biến trong báo chí và phát biểu chính sách.",
+     "跟定期存款有点像，可是有两个不同的地方：一是门槛更高，二是可以转让。",
+     "Gēn dìngqī cúnkuǎn yǒudiǎn xiàng, kěshì yǒu liǎng ge bù tóng de dìfang: yī shì ménkǎn gèng gāo, èr shì kěyǐ zhuǎnràng.",
+     "Nó hơi giống tiền gửi có kỳ hạn, nhưng có hai chỗ khác: một là ngưỡng cao hơn, hai là có thể chuyển nhượng."
+    ]
+   },
+   {
+    "h": "III. A不等于B — A không có nghĩa là B",
+    "b": [
+     "Cách dùng:",
+     "Dùng để chặn một cách hiểu sai: làm A không đồng nghĩa với B. Hay xuất hiện khi cơ quan quản lý giải thích chính sách nới lỏng.",
+     "央行有关部门的负责人说，降低门槛不等于放松风险管理。",
+     "Yāngháng yǒuguān bùmén de fùzérén shuō, jiàngdī ménkǎn bù děngyú fàngsōng fēngxiǎn guǎnlǐ.",
+     "Người phụ trách bộ phận liên quan của ngân hàng trung ương nói: hạ ngưỡng không có nghĩa là nới lỏng quản lý rủi ro."
+    ]
+   }
+  ]
+ },
+ "names": {},
+ "dict": {
+  "大额": {
+   "w": "大额",
+   "p": "dà'é",
+   "hv": "đại ngạch",
+   "pos": "形",
+   "en": "large-amount",
+   "vn": "số tiền lớn, mệnh giá lớn: 大额存单 = chứng chỉ tiền gửi mệnh giá lớn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  },
+  "存单": {
+   "w": "存单",
+   "p": "cúndān",
+   "hv": "tồn đơn",
+   "pos": "名",
+   "en": "certificate of deposit",
+   "vn": "chứng chỉ tiền gửi, sổ/phiếu gửi tiền",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  },
+  "定期": {
+   "w": "定期",
+   "p": "dìngqī",
+   "hv": "định kỳ",
+   "pos": "形",
+   "en": "fixed-term, regular",
+   "vn": "có kỳ hạn, định kỳ: 定期存款 = tiền gửi có kỳ hạn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  },
+  "面向": {
+   "w": "面向",
+   "p": "miànxiàng",
+   "hv": "diện hướng",
+   "pos": "动",
+   "en": "to be aimed at, to target",
+   "vn": "hướng tới, dành cho (đối tượng nào): 面向企业和个人 = dành cho doanh nghiệp và cá nhân",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  },
+  "降": {
+   "w": "降",
+   "p": "jiàng",
+   "hv": "giáng",
+   "pos": "动",
+   "en": "to fall, to lower",
+   "vn": "giảm, hạ xuống: 从20万元降到10万元 = giảm từ 20 vạn xuống 10 vạn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  },
+  "取": {
+   "w": "取",
+   "p": "qǔ",
+   "hv": "thủ",
+   "pos": "动",
+   "en": "to take out, to withdraw",
+   "vn": "lấy, rút (tiền): 提前取出来 = rút ra trước hạn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  },
+  "认可": {
+   "w": "认可",
+   "p": "rènkě",
+   "hv": "nhận khả",
+   "pos": "动",
+   "en": "to approve, to recognize",
+   "vn": "công nhận, chấp thuận: 央行认可的平台 = nền tảng được ngân hàng trung ương công nhận",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  },
+  "锁死": {
+   "w": "锁死",
+   "p": "suǒsǐ",
+   "hv": "tỏa tử",
+   "pos": "动",
+   "en": "to be locked up",
+   "vn": "bị khoá chặt, không rút ra được (ví von tiền bị chôn chặt)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261128"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "杜川",
+   "title": "大额存单门槛下调，个人起存降至10万元",
+   "date": "2026-11-27",
+   "url": "https://www.yicai.com/news/103458272.html",
+   "accessed": "2026-11-28"
+  },
+  {
+   "role": "secondary",
+   "outlet": "21世纪经济报道",
+   "author": "唐曜华",
+   "title": "大额存单个人认购起点降至10万元",
+   "date": "2026-11-27",
+   "url": "https://m.21jingji.com/article/20261127/herald/163f0ded894c30006ad111ee44728db5.html",
+   "accessed": "2026-11-28"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261128",
+  "book": 4,
+  "no": 45,
+  "date": "2026-11-28",
+  "seq": 87,
+  "title": "大额存单：10万元就能买了",
+  "py": "dàécúndān：10wànyuánjiùnéngmǎile",
+  "en": "Large-denomination CDs: the entry threshold drops to 100,000 yuan",
+  "vn": "Chứng chỉ tiền gửi mệnh giá lớn: từ nay 10 vạn tệ là mua được",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "27",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国人民银行",
+        "p": "Zhōngguó Rénmín Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "《",
+        "k": "punct"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "管理",
+        "p": "guǎnlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "》",
+        "k": "punct"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2027",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "21",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "起",
+        "p": "qǐ",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2015",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "旧",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "时",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "门槛",
+        "p": "ménkǎn",
+        "k": "extra"
+       },
+       {
+        "w": "降低",
+        "p": "jiàngdī",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一半",
+        "p": "yíbàn",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "个人",
+        "p": "gèrén",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "低于",
+        "p": "dī yú",
+        "k": "extra"
+       },
+       {
+        "w": "20",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "降",
+        "p": "jiàng",
+        "k": "core"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "低于",
+        "p": "dī yú",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "低于",
+        "p": "dī yú",
+        "k": "extra"
+       },
+       {
+        "w": "1000",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "降",
+        "p": "jiàng",
+        "k": "core"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "低于",
+        "p": "dī yú",
+        "k": "extra"
+       },
+       {
+        "w": "500",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "面向",
+        "p": "miànxiàng",
+        "k": "core"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "个人",
+        "p": "gèrén",
+        "k": "extra"
+       },
+       {
+        "w": "发行",
+        "p": "fāxíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "存款",
+        "p": "cúnkuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "跟",
+        "p": "gēn",
+        "k": "extra"
+       },
+       {
+        "w": "定期",
+        "p": "dìngqī",
+        "k": "core"
+       },
+       {
+        "w": "存款",
+        "p": "cúnkuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "点",
+        "p": "diǎn",
+        "k": "extra"
+       },
+       {
+        "w": "像",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "不同",
+        "p": "bùtóng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "地方",
+        "p": "dìfāng",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "门槛",
+        "p": "ménkǎn",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "转让",
+        "p": "zhuǎnràng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "存",
+        "p": "cún",
+        "k": "extra"
+       },
+       {
+        "w": "进",
+        "p": "jìn",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "如果",
+        "p": "rúguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "急着",
+        "p": "jízhe",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "一定",
+        "p": "yídìng",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "到期",
+        "p": "dàoqí",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "别",
+        "p": "bié",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "期限",
+        "p": "qīxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "9",
+        "k": "plain"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "短",
+        "p": "duǎn",
+        "k": "extra"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "长",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "央行",
+        "p": "yāngháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "显示",
+        "p": "xiǎnshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2025",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "末",
+        "p": "mò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "余额",
+        "p": "yú'é",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "31",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "7",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "占",
+        "p": "zhàn",
+        "k": "extra"
+       },
+       {
+        "w": "人民币",
+        "p": "rénmínbì",
+        "k": "extra"
+       },
+       {
+        "w": "存款",
+        "p": "cúnkuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "余额",
+        "p": "yú'é",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "8%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "转让",
+        "p": "zhuǎnràng",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "特别",
+        "p": "tèbié",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "地方",
+        "p": "dìfāng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "好用",
+        "p": "hǎoyòng",
+        "k": "extra"
+       },
+       {
+        "w": "起来",
+        "p": "qǐlái",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2025",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "行",
+        "p": "xíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "转让",
+        "p": "zhuǎnràng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "约",
+        "p": "yuē",
+        "k": "extra"
+       },
+       {
+        "w": "8000",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "占",
+        "p": "zhàn",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "余额",
+        "p": "yú'é",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "5%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "储户",
+        "p": "chǔhù",
+        "k": "extra"
+       },
+       {
+        "w": "觉得",
+        "p": "juéde",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "难",
+        "p": "nán",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "写",
+        "p": "xiě",
+        "k": "extra"
+       },
+       {
+        "w": "明",
+        "p": "míng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "渠道",
+        "p": "qúdào",
+        "k": "extra"
+       },
+       {
+        "w": "转让",
+        "p": "zhuǎnràng",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "提前",
+        "p": "tíqián",
+        "k": "extra"
+       },
+       {
+        "w": "取",
+        "p": "qǔ",
+        "k": "core"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "央行",
+        "p": "yāngháng",
+        "k": "extra"
+       },
+       {
+        "w": "认可",
+        "p": "rènkě",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "方",
+        "p": "fāng",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "转让",
+        "p": "zhuǎnràng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "另外",
+        "p": "lìngwài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "浮动",
+        "p": "fúdòng",
+        "k": "extra"
+       },
+       {
+        "w": "利率",
+        "p": "lìlǜ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "大额",
+        "p": "dà'é",
+        "k": "core"
+       },
+       {
+        "w": "存单",
+        "p": "cúndān",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "参考",
+        "p": "cānkǎo",
+        "k": "extra"
+       },
+       {
+        "w": "Shibor",
+        "k": "plain"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "利率",
+        "p": "lìlǜ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "参考",
+        "p": "cānkǎo",
+        "k": "extra"
+       },
+       {
+        "w": "DR",
+        "k": "plain"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "利率",
+        "p": "lìlǜ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "央行",
+        "p": "yāngháng",
+        "k": "extra"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "门",
+        "p": "Mén",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "负责",
+        "p": "fùzé",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "降低",
+        "p": "jiàngdī",
+        "k": "extra"
+       },
+       {
+        "w": "门槛",
+        "p": "ménkǎn",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "等于",
+        "p": "děngyú",
+        "k": "extra"
+       },
+       {
+        "w": "放松",
+        "p": "fàngsōng",
+        "k": "extra"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "管理",
+        "p": "guǎnlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "招联",
+        "p": "Zhāolián",
+        "k": "name"
+       },
+       {
+        "w": "首席",
+        "p": "shǒuxí",
+        "k": "extra"
+       },
+       {
+        "w": "经济",
+        "p": "jīngjì",
+        "k": "extra"
+       },
+       {
+        "w": "学",
+        "p": "xué",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "董希淼",
+        "p": "Dǒng Xīmiǎo",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "门槛",
+        "p": "ménkǎn",
+        "k": "extra"
+       },
+       {
+        "w": "低",
+        "p": "dī",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "普通",
+        "p": "pǔtōng",
+        "k": "extra"
+       },
+       {
+        "w": "储户",
+        "p": "chǔhù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "利率",
+        "p": "lìlǜ",
+        "k": "extra"
+       },
+       {
+        "w": "比较",
+        "p": "bǐjiào",
+        "k": "extra"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "存款",
+        "p": "cúnkuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "方便",
+        "p": "fāngbiàn",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "出去",
+        "p": "chūqù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "锁死",
+        "p": "suǒsǐ",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 从A降到B — giảm từ A xuống B",
+    "b": [
+     "Cách dùng:",
+     "Chủ ngữ + 从 + mức cũ + 降到 + mức mới. 降到 cho biết mức sau khi giảm (khác 降了 cho biết giảm bao nhiêu). Đổi 降 thành 升/涨/增加 để nói tăng. Rất hay gặp khi tin tức nói về lãi suất, ngưỡng, giá.",
+     "个人从不低于20万元降到不低于10万元，机构从不低于1000万元降到不低于500万元。",
+     "Gèrén cóng bù dīyú èrshí wàn yuán jiàng dào bù dīyú shí wàn yuán, jīgòu cóng bù dīyú yìqiān wàn yuán jiàng dào bù dīyú wǔbǎi wàn yuán.",
+     "Với cá nhân, mức tối thiểu giảm từ 20 vạn tệ xuống 10 vạn tệ; với tổ chức, giảm từ 1.000 vạn tệ xuống 500 vạn tệ."
+    ]
+   },
+   {
+    "h": "II. 一是…，二是… — một là…, hai là…",
+    "b": [
+     "Cách dùng:",
+     "Liệt kê các điểm theo thứ tự sau một câu nêu chung (有两个不同的地方 / 有三个原因…). Gọn hơn 第一…第二…, rất phổ biến trong báo chí và phát biểu chính sách.",
+     "跟定期存款有点像，可是有两个不同的地方：一是门槛更高，二是可以转让。",
+     "Gēn dìngqī cúnkuǎn yǒudiǎn xiàng, kěshì yǒu liǎng ge bù tóng de dìfang: yī shì ménkǎn gèng gāo, èr shì kěyǐ zhuǎnràng.",
+     "Nó hơi giống tiền gửi có kỳ hạn, nhưng có hai chỗ khác: một là ngưỡng cao hơn, hai là có thể chuyển nhượng."
+    ]
+   },
+   {
+    "h": "III. A不等于B — A không có nghĩa là B",
+    "b": [
+     "Cách dùng:",
+     "Dùng để chặn một cách hiểu sai: làm A không đồng nghĩa với B. Hay xuất hiện khi cơ quan quản lý giải thích chính sách nới lỏng.",
+     "央行有关部门的负责人说，降低门槛不等于放松风险管理。",
+     "Yāngháng yǒuguān bùmén de fùzérén shuō, jiàngdī ménkǎn bù děngyú fàngsōng fēngxiǎn guǎnlǐ.",
+     "Người phụ trách bộ phận liên quan của ngân hàng trung ương nói: hạ ngưỡng không có nghĩa là nới lỏng quản lý rủi ro."
+    ]
+   }
+  ],
+  "vocab": [
+   "大额",
+   "存单",
+   "定期",
+   "面向",
+   "降",
+   "取",
+   "认可",
+   "锁死"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "杜川",
+    "title": "大额存单门槛下调，个人起存降至10万元",
+    "date": "2026-11-27",
+    "url": "https://www.yicai.com/news/103458272.html",
+    "accessed": "2026-11-28"
+   },
+   {
+    "role": "secondary",
+    "outlet": "21世纪经济报道",
+    "author": "唐曜华",
+    "title": "大额存单个人认购起点降至10万元",
+    "date": "2026-11-27",
+    "url": "https://m.21jingji.com/article/20261127/herald/163f0ded894c30006ad111ee44728db5.html",
+    "accessed": "2026-11-28"
+   }
+  ]
+ }
+}
