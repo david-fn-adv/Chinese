@@ -1,0 +1,2175 @@
+{
+ "date": "2026-11-29",
+ "id": "N-20261129",
+ "draft": {
+  "title": "2536家银行的压力测试",
+  "vn": "Bài kiểm tra sức chịu đựng của 2.536 ngân hàng",
+  "en": "Stress test of 2,536 Chinese banks",
+  "paras": [
+   "11月27日，中国人民银行发布了《中国金融稳定报告（2026）》，公布最新一次银行压力测试的结果。今年参加测试的银行一共有2536家，有6家大型国有商业银行，也有1168家农村商业银行。",
+   "压力测试是什么意思？简单地说，就是想几种经济很坏的情景，再看银行的资本还够不够用。最重要的指标是资本充足率：这个数字越高，银行越不怕损失。截至2025年末，这些银行的资产一共是415.82万亿元，不良贷款率是1.51%，资本充足率是15.47%。",
+   "报告显示，如果不良资产率上升100%、200%和400%，银行整体的资本充足率会分别降到14.41%、12.91%和9.79%。21家系统重要性银行在各种情景下最低也有11.8%。央行认为，银行业整体上有一定的能力应对资产质量恶化的风险。",
+   "除了整体的资产质量，报告还看了几种特别的冲击。对银行资本影响最大的是客户集中度风险：如果最大的5家非同业集团客户和跟它们关系近的客户违约，资本充足率会下降3.8个百分点，降到11.67%。第二大的是中小微企业和个人非住房贷款的风险：如果这些贷款的不良率上升400%，资本充足率会下降3.39个百分点，降到12.08%。",
+   "流动性方面，银行的钱整体上够用。在压力比较小的情景下，98.34%的银行通过了测试；在压力很大的情景下，通过的银行也有95.66%。对给中小微企业贷款的机构来说，值得注意的是：在这几种特别的冲击里，这些贷款的风险只比客户集中度小。"
+  ],
+  "points": [
+   {
+    "h": "I. 越A越B — càng A càng B",
+    "b": [
+     "Cách dùng:",
+     "Chủ ngữ + 越 + A，(chủ ngữ) + 越 + B: khi A tăng thì B cũng tăng theo. Hay dùng để giải thích ý nghĩa một chỉ số tài chính.",
+     "这个数字越高，银行越不怕损失。",
+     "Zhège shùzì yuè gāo, yínháng yuè bú pà sǔnshī.",
+     "Con số này càng cao, ngân hàng càng không sợ thua lỗ."
+    ]
+   },
+   {
+    "h": "II. 下降X个百分点，降到Y — giảm X điểm phần trăm, xuống còn Y",
+    "b": [
+     "Cách dùng:",
+     "下降 + mức giảm (个百分点) cho biết giảm bao nhiêu; 降到 + mức mới cho biết giảm xuống còn bao nhiêu. Với tỷ lệ phần trăm, dùng 个百分点 chứ không dùng %.",
+     "如果这些贷款的不良率上升400%，资本充足率会下降3.39个百分点，降到12.08%。",
+     "Rúguǒ zhèxiē dàikuǎn de bùliánglǜ shàngshēng sìbǎi fēnzhī, zīběn chōngzúlǜ huì xiàjiàng sān diǎn sān jiǔ ge bǎifēndiǎn, jiàng dào shí'èr diǎn líng bā.",
+     "Nếu tỷ lệ nợ xấu của các khoản vay này tăng 400%, tỷ lệ an toàn vốn sẽ giảm 3,39 điểm phần trăm, xuống còn 12,08%."
+    ]
+   },
+   {
+    "h": "III. 对A来说 — đối với A mà nói",
+    "b": [
+     "Cách dùng:",
+     "对 + đối tượng + 来说 đặt đầu câu, nêu góc nhìn của một nhóm người/tổ chức: điều nói sau đó là quan trọng với họ. Hay đi cùng 值得注意的是 (điều đáng chú ý là).",
+     "对给中小微企业贷款的机构来说，值得注意的是：在这几种特别的冲击里，这些贷款的风险只比客户集中度小。",
+     "Duì gěi zhōng-xiǎo-wēi qǐyè dàikuǎn de jīgòu láishuō, zhídé zhùyì de shì: zài zhè jǐ zhǒng tèbié de chōngjī lǐ, zhèxiē dàikuǎn de fēngxiǎn zhǐ bǐ kèhù jízhōngdù xiǎo.",
+     "Đối với các tổ chức cho doanh nghiệp vừa, nhỏ và siêu nhỏ vay, điều đáng chú ý là: trong mấy loại cú sốc đặc biệt này, rủi ro của các khoản vay đó chỉ đứng sau rủi ro tập trung khách hàng."
+    ]
+   }
+  ]
+ },
+ "names": {},
+ "dict": {
+  "情景": {
+   "w": "情景",
+   "p": "qíngjǐng",
+   "hv": "tình cảnh",
+   "pos": "名",
+   "en": "scenario",
+   "vn": "tình huống, kịch bản (giả định): 各种情景下 = trong mọi kịch bản",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "充足率": {
+   "w": "充足率",
+   "p": "chōngzúlǜ",
+   "hv": "sung túc suất",
+   "pos": "名",
+   "en": "adequacy ratio",
+   "vn": "tỷ lệ đủ (vốn): 资本充足率 = tỷ lệ an toàn vốn (CAR)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "重要性": {
+   "w": "重要性",
+   "p": "zhòngyàoxìng",
+   "hv": "trọng yếu tính",
+   "pos": "名",
+   "en": "importance",
+   "vn": "tầm quan trọng: 系统重要性银行 = ngân hàng quan trọng mang tính hệ thống (D-SIB)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "恶化": {
+   "w": "恶化",
+   "p": "èhuà",
+   "hv": "ác hoá",
+   "pos": "动",
+   "en": "to deteriorate",
+   "vn": "xấu đi, suy giảm: 资产质量恶化 = chất lượng tài sản xấu đi",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "冲击": {
+   "w": "冲击",
+   "p": "chōngjī",
+   "hv": "xung kích",
+   "pos": "名",
+   "en": "shock, impact",
+   "vn": "cú sốc, tác động mạnh: 几种冲击 = vài loại cú sốc",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "集中度": {
+   "w": "集中度",
+   "p": "jízhōngdù",
+   "hv": "tập trung độ",
+   "pos": "名",
+   "en": "concentration",
+   "vn": "mức độ tập trung: 客户集中度风险 = rủi ro tập trung khách hàng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "集团": {
+   "w": "集团",
+   "p": "jítuán",
+   "hv": "tập đoàn",
+   "pos": "名",
+   "en": "group, conglomerate",
+   "vn": "tập đoàn: 集团客户 = khách hàng là tập đoàn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "应对": {
+   "w": "应对",
+   "p": "yìngduì",
+   "hv": "ứng đối",
+   "pos": "动",
+   "en": "to cope with, to respond to",
+   "vn": "ứng phó, đối phó: 应对风险 = ứng phó rủi ro",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  },
+  "违约": {
+   "w": "违约",
+   "p": "wéiyuē",
+   "hv": "vi ước",
+   "pos": "动",
+   "en": "to default",
+   "vn": "vỡ nợ, vi phạm hợp đồng (không trả được nợ)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261129"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "杜川",
+   "title": "2536家银行压力测试结果出炉，央行关注三类资产质量",
+   "date": "2026-11-29",
+   "url": "https://www.yicai.com/news/103458904.html",
+   "accessed": "2026-11-29"
+  },
+  {
+   "role": "secondary",
+   "outlet": "澎湃新闻",
+   "author": "陈月石",
+   "title": "最新银行业压力测试结果出炉：整体上对资产质量恶化具有一定的抵御能力",
+   "date": "2026-11-27",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34576402",
+   "accessed": "2026-11-29"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261129",
+  "book": 4,
+  "no": 46,
+  "date": "2026-11-29",
+  "seq": 88,
+  "title": "2536家银行的压力测试",
+  "py": "2536jiāyínhángdeyālìcèshì",
+  "en": "Stress test of 2,536 Chinese banks",
+  "vn": "Bài kiểm tra sức chịu đựng của 2.536 ngân hàng",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "27",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国人民银行",
+        "p": "Zhōngguó Rénmín Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "《",
+        "k": "punct"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "稳定",
+        "p": "wěndìng",
+        "k": "extra"
+       },
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "（",
+        "k": "punct"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "）",
+        "k": "punct"
+       },
+       {
+        "w": "》",
+        "k": "punct"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公布",
+        "p": "gōngbù",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "压力",
+        "p": "yālì",
+        "k": "extra"
+       },
+       {
+        "w": "测试",
+        "p": "cèshì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "结果",
+        "p": "jiéguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "参加",
+        "p": "cānjiā",
+        "k": "extra"
+       },
+       {
+        "w": "测试",
+        "p": "cèshì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "2536",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "6",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "型",
+        "p": "xíng",
+        "k": "extra"
+       },
+       {
+        "w": "国有",
+        "p": "guóyǒu",
+        "k": "extra"
+       },
+       {
+        "w": "商业",
+        "p": "shāngyè",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "1168",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "农村",
+        "p": "nóngcūn",
+        "k": "extra"
+       },
+       {
+        "w": "商业",
+        "p": "shāngyè",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "压力",
+        "p": "yālì",
+        "k": "extra"
+       },
+       {
+        "w": "测试",
+        "p": "cèshì",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "什么",
+        "p": "shénme",
+        "k": "extra"
+       },
+       {
+        "w": "意思",
+        "p": "yìsi",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "简单",
+        "p": "jiǎndān",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "想",
+        "p": "xiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "经济",
+        "p": "jīngjì",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "坏",
+        "p": "huài",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "情景",
+        "p": "qíngjǐng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "够",
+        "p": "gòu",
+        "k": "extra"
+       },
+       {
+        "w": "不够",
+        "p": "bú gòu",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "重要",
+        "p": "zhòngyào",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "指标",
+        "p": "zhǐbiāo",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "充足率",
+        "p": "chōngzúlǜ",
+        "k": "core"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "数字",
+        "p": "shùzì",
+        "k": "extra"
+       },
+       {
+        "w": "越",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "越",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "怕",
+        "p": "pà",
+        "k": "extra"
+       },
+       {
+        "w": "损失",
+        "p": "sǔnshī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "截至",
+        "p": "jiézhì",
+        "k": "extra"
+       },
+       {
+        "w": "2025",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "末",
+        "p": "mò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "资产",
+        "p": "zīchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "415",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "82",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不良",
+        "p": "bùliáng",
+        "k": "extra"
+       },
+       {
+        "w": "贷款",
+        "p": "dàikuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "率",
+        "p": "lǜ",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "51%",
+        "k": "plain"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "充足率",
+        "p": "chōngzúlǜ",
+        "k": "core"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "15",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "47%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "显示",
+        "p": "xiǎnshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "如果",
+        "p": "rúguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "不良",
+        "p": "bùliáng",
+        "k": "extra"
+       },
+       {
+        "w": "资产",
+        "p": "zīchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "率",
+        "p": "lǜ",
+        "k": "extra"
+       },
+       {
+        "w": "上升",
+        "p": "shàngshēng",
+        "k": "extra"
+       },
+       {
+        "w": "100%",
+        "k": "plain"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "200%",
+        "k": "plain"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "400%",
+        "k": "plain"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "整体",
+        "p": "zhěngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "充足率",
+        "p": "chōngzúlǜ",
+        "k": "core"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "别",
+        "p": "bié",
+        "k": "extra"
+       },
+       {
+        "w": "降",
+        "p": "jiàng",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "14",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "41%",
+        "k": "plain"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "91%",
+        "k": "plain"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "9",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "79%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "21",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "重要性",
+        "p": "zhòngyàoxìng",
+        "k": "core"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "各",
+        "p": "gè",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "情景",
+        "p": "qíngjǐng",
+        "k": "core"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "低",
+        "p": "dī",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "8%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "央行",
+        "p": "yāngháng",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "业",
+        "p": "yè",
+        "k": "extra"
+       },
+       {
+        "w": "整体",
+        "p": "zhěngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一定",
+        "p": "yídìng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "能力",
+        "p": "nénglì",
+        "k": "extra"
+       },
+       {
+        "w": "应对",
+        "p": "yìngduì",
+        "k": "core"
+       },
+       {
+        "w": "资产",
+        "p": "zīchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "质量",
+        "p": "zhìliàng",
+        "k": "extra"
+       },
+       {
+        "w": "恶化",
+        "p": "èhuà",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "除了",
+        "p": "chúle",
+        "k": "extra"
+       },
+       {
+        "w": "整体",
+        "p": "zhěngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "资产",
+        "p": "zīchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "质量",
+        "p": "zhìliàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "特别",
+        "p": "tèbié",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "冲击",
+        "p": "chōngjī",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "影响",
+        "p": "yǐngxiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "集中度",
+        "p": "jízhōngdù",
+        "k": "core"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "如果",
+        "p": "rúguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "非",
+        "p": "fēi",
+        "k": "extra"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "业",
+        "p": "yè",
+        "k": "extra"
+       },
+       {
+        "w": "集团",
+        "p": "jítuán",
+        "k": "core"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "跟",
+        "p": "gēn",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "关系",
+        "p": "guānxi",
+        "k": "extra"
+       },
+       {
+        "w": "近",
+        "p": "jìn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "违约",
+        "p": "wéiyuē",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "充足率",
+        "p": "chōngzúlǜ",
+        "k": "core"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "下降",
+        "p": "xiàjiàng",
+        "k": "extra"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "8",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "百分点",
+        "p": "bǎifēndiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "降",
+        "p": "jiàng",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "67%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "中",
+        "p": "zhōng",
+        "k": "extra"
+       },
+       {
+        "w": "小微企业",
+        "p": "xiǎowēiqǐyè",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "个人",
+        "p": "gèrén",
+        "k": "extra"
+       },
+       {
+        "w": "非",
+        "p": "fēi",
+        "k": "extra"
+       },
+       {
+        "w": "住房",
+        "p": "zhùfáng",
+        "k": "extra"
+       },
+       {
+        "w": "贷款",
+        "p": "dàikuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "如果",
+        "p": "rúguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "贷款",
+        "p": "dàikuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "不良",
+        "p": "bùliáng",
+        "k": "extra"
+       },
+       {
+        "w": "率",
+        "p": "lǜ",
+        "k": "extra"
+       },
+       {
+        "w": "上升",
+        "p": "shàngshēng",
+        "k": "extra"
+       },
+       {
+        "w": "400%",
+        "k": "plain"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "充足率",
+        "p": "chōngzúlǜ",
+        "k": "core"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "下降",
+        "p": "xiàjiàng",
+        "k": "extra"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "39",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "百分点",
+        "p": "bǎifēndiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "降",
+        "p": "jiàng",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "08%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "流动性",
+        "p": "liúdòngxìng",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "整体",
+        "p": "zhěngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "够",
+        "p": "gòu",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "压力",
+        "p": "yālì",
+        "k": "extra"
+       },
+       {
+        "w": "比较",
+        "p": "bǐjiào",
+        "k": "extra"
+       },
+       {
+        "w": "小",
+        "p": "xiǎo",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "情景",
+        "p": "qíngjǐng",
+        "k": "core"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "98",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "34%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "测试",
+        "p": "cèshì",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "压力",
+        "p": "yālì",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "情景",
+        "p": "qíngjǐng",
+        "k": "core"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "95",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "66%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "中",
+        "p": "zhōng",
+        "k": "extra"
+       },
+       {
+        "w": "小微企业",
+        "p": "xiǎowēiqǐyè",
+        "k": "extra"
+       },
+       {
+        "w": "贷款",
+        "p": "dàikuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "值得",
+        "p": "zhíde",
+        "k": "extra"
+       },
+       {
+        "w": "注意",
+        "p": "zhùyì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "特别",
+        "p": "tèbié",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "冲击",
+        "p": "chōngjī",
+        "k": "core"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "贷款",
+        "p": "dàikuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "集中度",
+        "p": "jízhōngdù",
+        "k": "core"
+       },
+       {
+        "w": "小",
+        "p": "xiǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 越A越B — càng A càng B",
+    "b": [
+     "Cách dùng:",
+     "Chủ ngữ + 越 + A，(chủ ngữ) + 越 + B: khi A tăng thì B cũng tăng theo. Hay dùng để giải thích ý nghĩa một chỉ số tài chính.",
+     "这个数字越高，银行越不怕损失。",
+     "Zhège shùzì yuè gāo, yínháng yuè bú pà sǔnshī.",
+     "Con số này càng cao, ngân hàng càng không sợ thua lỗ."
+    ]
+   },
+   {
+    "h": "II. 下降X个百分点，降到Y — giảm X điểm phần trăm, xuống còn Y",
+    "b": [
+     "Cách dùng:",
+     "下降 + mức giảm (个百分点) cho biết giảm bao nhiêu; 降到 + mức mới cho biết giảm xuống còn bao nhiêu. Với tỷ lệ phần trăm, dùng 个百分点 chứ không dùng %.",
+     "如果这些贷款的不良率上升400%，资本充足率会下降3.39个百分点，降到12.08%。",
+     "Rúguǒ zhèxiē dàikuǎn de bùliánglǜ shàngshēng sìbǎi fēnzhī, zīběn chōngzúlǜ huì xiàjiàng sān diǎn sān jiǔ ge bǎifēndiǎn, jiàng dào shí'èr diǎn líng bā.",
+     "Nếu tỷ lệ nợ xấu của các khoản vay này tăng 400%, tỷ lệ an toàn vốn sẽ giảm 3,39 điểm phần trăm, xuống còn 12,08%."
+    ]
+   },
+   {
+    "h": "III. 对A来说 — đối với A mà nói",
+    "b": [
+     "Cách dùng:",
+     "对 + đối tượng + 来说 đặt đầu câu, nêu góc nhìn của một nhóm người/tổ chức: điều nói sau đó là quan trọng với họ. Hay đi cùng 值得注意的是 (điều đáng chú ý là).",
+     "对给中小微企业贷款的机构来说，值得注意的是：在这几种特别的冲击里，这些贷款的风险只比客户集中度小。",
+     "Duì gěi zhōng-xiǎo-wēi qǐyè dàikuǎn de jīgòu láishuō, zhídé zhùyì de shì: zài zhè jǐ zhǒng tèbié de chōngjī lǐ, zhèxiē dàikuǎn de fēngxiǎn zhǐ bǐ kèhù jízhōngdù xiǎo.",
+     "Đối với các tổ chức cho doanh nghiệp vừa, nhỏ và siêu nhỏ vay, điều đáng chú ý là: trong mấy loại cú sốc đặc biệt này, rủi ro của các khoản vay đó chỉ đứng sau rủi ro tập trung khách hàng."
+    ]
+   }
+  ],
+  "vocab": [
+   "情景",
+   "充足率",
+   "重要性",
+   "恶化",
+   "冲击",
+   "集中度",
+   "集团",
+   "应对",
+   "违约"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "杜川",
+    "title": "2536家银行压力测试结果出炉，央行关注三类资产质量",
+    "date": "2026-11-29",
+    "url": "https://www.yicai.com/news/103458904.html",
+    "accessed": "2026-11-29"
+   },
+   {
+    "role": "secondary",
+    "outlet": "澎湃新闻",
+    "author": "陈月石",
+    "title": "最新银行业压力测试结果出炉：整体上对资产质量恶化具有一定的抵御能力",
+    "date": "2026-11-27",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34576402",
+    "accessed": "2026-11-29"
+   }
+  ]
+ }
+}
