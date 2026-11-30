@@ -42,6 +42,7 @@ CHARS_EXT = """
 拨:bát 覆:phúc 席:tịch 淼:miểu
 归:quy 镑:bảng
 册:sách 未:vị 补:bổ 扎:trát 藏:tàng 紫:tử 宸:thần
+逆:nghịch 执:chấp
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
