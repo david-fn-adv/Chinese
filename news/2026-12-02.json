@@ -1,0 +1,2020 @@
+{
+ "date": "2026-12-02",
+ "id": "N-20261202",
+ "draft": {
+  "title": "DeepSeek开源：在华为芯片上跑大模型",
+  "vn": "DeepSeek mở mã nguồn: chạy mô hình lớn trên chip Huawei",
+  "en": "DeepSeek open-sources its inference code for Huawei Ascend",
+  "paras": [
+   "12月1日，DeepSeek宣布，正式开源DeepInfer在华为昇腾平台上的推理代码。开源的意思是，把代码放在网上，谁都可以免费下载、使用。据新京报贝壳财经报道，这套代码已经放在GitHub上了。",
+   "DeepInfer是什么？它是DeepSeek自己用的推理软件。用户问模型一个问题，模型算出结果，这就叫推理。DeepSeek要服务很多用户，靠的就是这套软件。这次开源的代码支持DeepSeek V4.1 Flash模型；芯片方面，既支持英伟达的GPU，也支持华为的昇腾950。",
+   "DeepSeek还公布了线上真实运行的数据。在一种用昇腾950的系统上，输入的内容平均长98K Tokens的时候，模型出第一个字的延迟（P50）是277毫秒，也就是说，有一半的问题等不到0.3秒，模型就开始出字了；输出速度是每秒138 Tokens。按闲时价格计算，每张卡每小时的收入是118元。",
+   "这些数字说明什么？DeepSeek表示，经过这次优化，DeepInfer在昇腾平台上的延迟和成本都到了全球第一梯队的水平，而且已经在生产环境里服务很多用户。它认为，国产算力能不能提供最高水平的推理服务，这个问题已经在自己的真实业务里得到了验证。",
+   "为什么要开源？DeepSeek表示，希望通过开源全部代码，帮助更多团队更快地把模型部署到国产算力上，并且做好优化。对别的团队来说，好处很清楚：可以直接看、直接用这些代码，不用自己从头做。"
+  ],
+  "points": [
+   {
+    "h": "I. 既…，也… — vừa…, vừa (cũng)…",
+    "b": [
+     "Cách dùng:",
+     "既 + động từ/tính từ 1，也 + động từ/tính từ 2: nêu hai điều cùng đúng về một chủ thể. Hay dùng khi liệt kê hai thứ mà một sản phẩm, một chính sách cùng hỗ trợ.",
+     "这次开源的代码支持DeepSeek V4.1 Flash模型；芯片方面，既支持英伟达的GPU，也支持华为的昇腾950。",
+     "Zhè cì kāiyuán de dàimǎ zhīchí DeepSeek V4.1 Flash móxíng; xīnpiàn fāngmiàn, jì zhīchí Yīngwěidá de GPU, yě zhīchí Huáwéi de Shēngténg jiǔ wǔ líng.",
+     "Phần mã mở lần này hỗ trợ mô hình DeepSeek V4.1 Flash; về chip, vừa hỗ trợ GPU của Nvidia, vừa hỗ trợ Ascend 950 của Huawei."
+    ]
+   },
+   {
+    "h": "II. 按…计算 — tính theo…",
+    "b": [
+     "Cách dùng:",
+     "按 + căn cứ (giá, tỉ giá, lãi suất…) + 计算: nói rõ con số phía sau được tính trên cơ sở nào. Rất hay gặp trong tin kinh tế khi quy đổi doanh thu, chi phí.",
+     "按闲时价格计算，每张卡每小时的收入是118元。",
+     "Àn xiánshí jiàgé jìsuàn, měi zhāng kǎ měi xiǎoshí de shōurù shì yìbǎi yīshíbā yuán.",
+     "Tính theo giá giờ thấp điểm, mỗi card mỗi giờ thu về 118 tệ."
+    ]
+   },
+   {
+    "h": "III. 得到(了) + danh động từ — được…",
+    "b": [
+     "Cách dùng:",
+     "得到 + 验证 / 支持 / 解决…: cách nói bị động trang trọng, không cần 被. Chủ ngữ là thứ 'được' kiểm chứng, ủng hộ, giải quyết. Thêm 了 khi việc đã xong.",
+     "它认为，国产算力能不能提供最高水平的推理服务，这个问题已经在自己的真实业务里得到了验证。",
+     "Tā rènwéi, guóchǎn suànlì néng bu néng tígōng zuì gāo shuǐpíng de tuīlǐ fúwù, zhège wèntí yǐjīng zài zìjǐ de zhēnshí yèwù lǐ dédào le yànzhèng.",
+     "Họ cho rằng, sức tính toán nội địa có cung cấp được dịch vụ suy luận ở mức cao nhất hay không — câu hỏi này đã được kiểm chứng trong chính hoạt động kinh doanh thật của mình."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "昇腾": {
+   "w": "昇腾",
+   "p": "Shēngténg",
+   "hv": "Thăng Đằng",
+   "note": "Ascend — dòng chip AI của Huawei (华为)"
+  },
+  "贝壳财经": {
+   "w": "贝壳财经",
+   "p": "Bèiké Cáijīng",
+   "hv": "Bối Xác Tài Kinh",
+   "note": "Beike Caijing — chuyên trang tài chính của báo Tân Kinh Báo (新京报)"
+  }
+ },
+ "dict": {
+  "推理": {
+   "w": "推理",
+   "p": "tuīlǐ",
+   "hv": "suy lý",
+   "pos": "动",
+   "en": "inference; to infer",
+   "vn": "suy luận; trong AI: mô hình nhận câu hỏi rồi tính ra kết quả (trái với 训练 = huấn luyện)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "代码": {
+   "w": "代码",
+   "p": "dàimǎ",
+   "hv": "đại mã",
+   "pos": "名",
+   "en": "code",
+   "vn": "mã, mã nguồn (phần mềm): 开源代码 = mở mã nguồn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "输入": {
+   "w": "输入",
+   "p": "shūrù",
+   "hv": "thâu nhập",
+   "pos": "动",
+   "en": "to input; input",
+   "vn": "nhập vào; đầu vào (trái với 输出 = đầu ra)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "延迟": {
+   "w": "延迟",
+   "p": "yánchí",
+   "hv": "diên trì",
+   "pos": "名",
+   "en": "latency; delay",
+   "vn": "độ trễ; trì hoãn: 延迟277毫秒 = trễ 277 mili giây",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "毫秒": {
+   "w": "毫秒",
+   "p": "háomiǎo",
+   "hv": "hào miểu",
+   "pos": "量",
+   "en": "millisecond",
+   "vn": "mili giây (1/1000 giây)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "秒": {
+   "w": "秒",
+   "p": "miǎo",
+   "hv": "miểu",
+   "pos": "量",
+   "en": "second",
+   "vn": "giây: 每秒 = mỗi giây",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "闲时": {
+   "w": "闲时",
+   "p": "xiánshí",
+   "hv": "nhàn thời",
+   "pos": "名",
+   "en": "off-peak time",
+   "vn": "lúc rảnh, giờ thấp điểm: 闲时价格 = giá giờ thấp điểm",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "优化": {
+   "w": "优化",
+   "p": "yōuhuà",
+   "hv": "ưu hóa",
+   "pos": "动",
+   "en": "to optimize",
+   "vn": "tối ưu hoá",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "梯队": {
+   "w": "梯队",
+   "p": "tīduì",
+   "hv": "thê đội",
+   "pos": "名",
+   "en": "tier, echelon",
+   "vn": "tốp, nhóm xếp hạng: 第一梯队 = tốp đầu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "国产": {
+   "w": "国产",
+   "p": "guóchǎn",
+   "hv": "quốc sản",
+   "pos": "形",
+   "en": "domestically made",
+   "vn": "sản xuất trong nước, nội địa: 国产算力 = sức tính toán nội địa",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "验证": {
+   "w": "验证",
+   "p": "yànzhèng",
+   "hv": "nghiệm chứng",
+   "pos": "动",
+   "en": "to verify, to validate",
+   "vn": "kiểm chứng, xác minh: 得到验证 = được kiểm chứng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  },
+  "部署": {
+   "w": "部署",
+   "p": "bùshǔ",
+   "hv": "bộ thự",
+   "pos": "动",
+   "en": "to deploy",
+   "vn": "triển khai (phần mềm, mô hình lên hệ thống)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261202"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "新京报贝壳财经（新浪财经转载）",
+   "author": "张晓慧",
+   "title": "DeepSeek又开源了，这次指向国产算力",
+   "date": "2026-12-01",
+   "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxea9720918.shtml",
+   "accessed": "2026-12-02"
+  },
+  {
+   "role": "secondary",
+   "outlet": "量子位（新浪财经转载）",
+   "author": "克雷西",
+   "title": "刚刚，DeepSeek开源华为昇腾生产级推理代码！已跑起DeepSeek V4.1",
+   "date": "2026-12-01",
+   "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxcw7350381.shtml",
+   "accessed": "2026-12-02"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261202",
+  "book": 4,
+  "no": 48,
+  "date": "2026-12-02",
+  "seq": 90,
+  "title": "DeepSeek开源：在华为芯片上跑大模型",
+  "py": "DeepSeekkāiyuán：zàihuáwèixīnpiànshàngpǎodàmóxíng",
+  "en": "DeepSeek open-sources its inference code for Huawei Ascend",
+  "vn": "DeepSeek mở mã nguồn: chạy mô hình lớn trên chip Huawei",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "宣布",
+        "p": "xuānbù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "正式",
+        "p": "zhèngshì",
+        "k": "extra"
+       },
+       {
+        "w": "开源",
+        "p": "kāiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "DeepInfer",
+        "k": "plain"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwéi",
+        "k": "name"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "推理",
+        "p": "tuīlǐ",
+        "k": "core"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "开源",
+        "p": "kāiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "意思",
+        "p": "yìsi",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "core"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "网上",
+        "p": "wǎngshàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "谁",
+        "p": "shéi",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "免费",
+        "p": "miǎnfèi",
+        "k": "extra"
+       },
+       {
+        "w": "下载",
+        "p": "xiàzài",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "使用",
+        "p": "shǐyòng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "新京报",
+        "p": "Xīn Jīng Bào",
+        "k": "name"
+       },
+       {
+        "w": "贝壳财经",
+        "p": "Bèiké Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "套",
+        "p": "tào",
+        "k": "extra"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "core"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "GitHub",
+        "k": "plain"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "DeepInfer",
+        "k": "plain"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "什么",
+        "p": "shénme",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "推理",
+        "p": "tuīlǐ",
+        "k": "core"
+       },
+       {
+        "w": "软件",
+        "p": "ruǎnjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "问",
+        "p": "wèn",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "算",
+        "p": "suàn",
+        "k": "extra"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "结果",
+        "p": "jiéguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "叫",
+        "p": "jiào",
+        "k": "extra"
+       },
+       {
+        "w": "推理",
+        "p": "tuīlǐ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "靠",
+        "p": "kào",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "套",
+        "p": "tào",
+        "k": "extra"
+       },
+       {
+        "w": "软件",
+        "p": "ruǎnjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "开源",
+        "p": "kāiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "core"
+       },
+       {
+        "w": "支持",
+        "p": "zhīchí",
+        "k": "extra"
+       },
+       {
+        "w": "DeepSeek V4",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "1 Flash",
+        "k": "plain"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "既",
+        "p": "jì",
+        "k": "extra"
+       },
+       {
+        "w": "支持",
+        "p": "zhīchí",
+        "k": "extra"
+       },
+       {
+        "w": "英伟达",
+        "p": "Yīngwěidá",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "GPU",
+        "k": "plain"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "支持",
+        "p": "zhīchí",
+        "k": "extra"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwéi",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "950",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "公布",
+        "p": "gōngbù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "线",
+        "p": "xiàn",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "真实",
+        "p": "zhēnshí",
+        "k": "extra"
+       },
+       {
+        "w": "运行",
+        "p": "yùnxíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "950",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "输入",
+        "p": "shūrù",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "内容",
+        "p": "nèiróng",
+        "k": "extra"
+       },
+       {
+        "w": "平均",
+        "p": "píngjūn",
+        "k": "extra"
+       },
+       {
+        "w": "长",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "98K Tokens",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时候",
+        "p": "shíhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "字",
+        "p": "zì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "延迟",
+        "p": "yánchí",
+        "k": "core"
+       },
+       {
+        "w": "（",
+        "k": "punct"
+       },
+       {
+        "w": "P50",
+        "k": "plain"
+       },
+       {
+        "w": "）",
+        "k": "punct"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "277",
+        "k": "plain"
+       },
+       {
+        "w": "毫秒",
+        "p": "háomiǎo",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一半",
+        "p": "yíbàn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "0",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": "秒",
+        "p": "miǎo",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "字",
+        "p": "zì",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "输出",
+        "p": "shūchū",
+        "k": "extra"
+       },
+       {
+        "w": "速度",
+        "p": "sùdù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "秒",
+        "p": "miǎo",
+        "k": "core"
+       },
+       {
+        "w": "138 Tokens",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "按",
+        "p": "àn",
+        "k": "extra"
+       },
+       {
+        "w": "闲时",
+        "p": "xiánshí",
+        "k": "core"
+       },
+       {
+        "w": "价格",
+        "p": "jiàgé",
+        "k": "extra"
+       },
+       {
+        "w": "计算",
+        "p": "jìsuàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "张",
+        "p": "zhāng",
+        "k": "extra"
+       },
+       {
+        "w": "卡",
+        "p": "kǎ",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "小时",
+        "p": "xiǎoshí",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "118",
+        "k": "plain"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "数字",
+        "p": "shùzì",
+        "k": "extra"
+       },
+       {
+        "w": "说明",
+        "p": "shuōmíng",
+        "k": "extra"
+       },
+       {
+        "w": "什么",
+        "p": "shénme",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "经过",
+        "p": "jīngguò",
+        "k": "extra"
+       },
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "优化",
+        "p": "yōuhuà",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "DeepInfer",
+        "k": "plain"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "延迟",
+        "p": "yánchí",
+        "k": "core"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "成本",
+        "p": "chéngběn",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "梯队",
+        "p": "tīduì",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "水平",
+        "p": "shuǐpíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "而且",
+        "p": "érqiě",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "生产",
+        "p": "shēngchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "环境",
+        "p": "huánjìng",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "国产",
+        "p": "guóchǎn",
+        "k": "core"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "提供",
+        "p": "tígōng",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "水平",
+        "p": "shuǐpíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "推理",
+        "p": "tuīlǐ",
+        "k": "core"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "真实",
+        "p": "zhēnshí",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "得到",
+        "p": "dédào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "验证",
+        "p": "yànzhèng",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "为什么",
+        "p": "wèishénme",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "开源",
+        "p": "kāiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "希望",
+        "p": "xīwàng",
+        "k": "extra"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "开源",
+        "p": "kāiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "帮助",
+        "p": "bāngzhù",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "团队",
+        "p": "tuánduì",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "部署",
+        "p": "bùshǔ",
+        "k": "core"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "国产",
+        "p": "guóchǎn",
+        "k": "core"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "并且",
+        "p": "bìngqiě",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "优化",
+        "p": "yōuhuà",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "别的",
+        "p": "biéde",
+        "k": "extra"
+       },
+       {
+        "w": "团队",
+        "p": "tuánduì",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "好处",
+        "p": "hǎochù",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "直接",
+        "p": "zhíjiē",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "直接",
+        "p": "zhíjiē",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "头",
+        "p": "tóu",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 既…，也… — vừa…, vừa (cũng)…",
+    "b": [
+     "Cách dùng:",
+     "既 + động từ/tính từ 1，也 + động từ/tính từ 2: nêu hai điều cùng đúng về một chủ thể. Hay dùng khi liệt kê hai thứ mà một sản phẩm, một chính sách cùng hỗ trợ.",
+     "这次开源的代码支持DeepSeek V4.1 Flash模型；芯片方面，既支持英伟达的GPU，也支持华为的昇腾950。",
+     "Zhè cì kāiyuán de dàimǎ zhīchí DeepSeek V4.1 Flash móxíng; xīnpiàn fāngmiàn, jì zhīchí Yīngwěidá de GPU, yě zhīchí Huáwéi de Shēngténg jiǔ wǔ líng.",
+     "Phần mã mở lần này hỗ trợ mô hình DeepSeek V4.1 Flash; về chip, vừa hỗ trợ GPU của Nvidia, vừa hỗ trợ Ascend 950 của Huawei."
+    ]
+   },
+   {
+    "h": "II. 按…计算 — tính theo…",
+    "b": [
+     "Cách dùng:",
+     "按 + căn cứ (giá, tỉ giá, lãi suất…) + 计算: nói rõ con số phía sau được tính trên cơ sở nào. Rất hay gặp trong tin kinh tế khi quy đổi doanh thu, chi phí.",
+     "按闲时价格计算，每张卡每小时的收入是118元。",
+     "Àn xiánshí jiàgé jìsuàn, měi zhāng kǎ měi xiǎoshí de shōurù shì yìbǎi yīshíbā yuán.",
+     "Tính theo giá giờ thấp điểm, mỗi card mỗi giờ thu về 118 tệ."
+    ]
+   },
+   {
+    "h": "III. 得到(了) + danh động từ — được…",
+    "b": [
+     "Cách dùng:",
+     "得到 + 验证 / 支持 / 解决…: cách nói bị động trang trọng, không cần 被. Chủ ngữ là thứ 'được' kiểm chứng, ủng hộ, giải quyết. Thêm 了 khi việc đã xong.",
+     "它认为，国产算力能不能提供最高水平的推理服务，这个问题已经在自己的真实业务里得到了验证。",
+     "Tā rènwéi, guóchǎn suànlì néng bu néng tígōng zuì gāo shuǐpíng de tuīlǐ fúwù, zhège wèntí yǐjīng zài zìjǐ de zhēnshí yèwù lǐ dédào le yànzhèng.",
+     "Họ cho rằng, sức tính toán nội địa có cung cấp được dịch vụ suy luận ở mức cao nhất hay không — câu hỏi này đã được kiểm chứng trong chính hoạt động kinh doanh thật của mình."
+    ]
+   }
+  ],
+  "vocab": [
+   "推理",
+   "代码",
+   "输入",
+   "延迟",
+   "毫秒",
+   "秒",
+   "闲时",
+   "优化",
+   "梯队",
+   "国产",
+   "验证",
+   "部署"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "新京报贝壳财经（新浪财经转载）",
+    "author": "张晓慧",
+    "title": "DeepSeek又开源了，这次指向国产算力",
+    "date": "2026-12-01",
+    "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxea9720918.shtml",
+    "accessed": "2026-12-02"
+   },
+   {
+    "role": "secondary",
+    "outlet": "量子位（新浪财经转载）",
+    "author": "克雷西",
+    "title": "刚刚，DeepSeek开源华为昇腾生产级推理代码！已跑起DeepSeek V4.1",
+    "date": "2026-12-01",
+    "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxcw7350381.shtml",
+    "accessed": "2026-12-02"
+   }
+  ]
+ }
+}
