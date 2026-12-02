@@ -1,0 +1,1982 @@
+{
+ "date": "2026-12-03",
+ "id": "N-20261203",
+ "draft": {
+  "title": "人工智能让柴油发电机又热了",
+  "vn": "AI làm máy phát điện diesel 'nóng' trở lại",
+  "en": "AI data centers revive the diesel generator business",
+  "paras": [
+   "几年前，柴油发电机还是一个很冷的行业。房地产和基础设施的投资放缓，买发电机的人越来越少。没想到，人工智能把这个行业带热了。据第一财经12月2日报道，现在全球都在建数据中心，柴油发电机的订单忽然多了起来。",
+   "数据中心为什么要买发电机？数据中心里放着大模型用的芯片和数据，一秒也不能停电。平常它用的是外面送来的电；万一外面的电停了，备用电源必须马上开始工作，而数据中心的备用电源主要就是柴油发电机。所以每建一个数据中心，都要买很多台发电机。",
+   "广西的玉柴船电就是一个例子。报道说，2024年以前，这家公司的发电机主要用在房地产等行业，市场不大，竞争的企业却很多。2024年下半年，它的产品通过了国内互联网大公司的测试，开始卖给数据中心。今年上半年，它的大型发动机销售收入从去年同期的10.3亿元增加到18.1亿元，同比增长76%；销量从961台增加到1667台，价格也提高了。",
+   "订单多了，工厂就忙起来了。玉柴船电的负责人透露，工厂现在满负荷生产，卖给数据中心的大型发电机，订单已经排到了2027年10月。另据《证券日报》报道，行业预测，2026年国内数据中心对柴油发电机的需求会超过6000台，市场规模也会超过100亿元。",
+   "国内一家发电机企业的人对第一财经说，是人工智能让这个行业活了过来。"
+  ],
+  "points": [
+   {
+    "h": "I. 从…增加到… — tăng từ… lên…",
+    "b": [
+     "Cách dùng:",
+     "从 + số cũ + 增加到 + số mới: nêu cả điểm đầu lẫn điểm cuối của một mức tăng. 增加到 là 'tăng lên tới' (con số sau là kết quả); khác 增加了 là 'tăng thêm' (con số sau là phần chênh). Hay đi kèm 同比增长 X% để nói tỉ lệ.",
+     "今年上半年，它的大型发动机销售收入从去年同期的10.3亿元增加到18.1亿元，同比增长76%；销量从961台增加到1667台，价格也提高了。",
+     "Jīnnián shàngbànnián, tā de dàxíng fādòngjī xiāoshòu shōurù cóng qùnián tóngqī de shí diǎn sān yì yuán zēngjiā dào shíbā diǎn yī yì yuán, tóngbǐ zēngzhǎng bǎi fēn zhī qīshíliù; xiāoliàng cóng jiǔbǎi liùshíyī tái zēngjiā dào yìqiān liùbǎi liùshíqī tái, jiàgé yě tígāo le.",
+     "Nửa đầu năm nay, doanh thu bán động cơ cỡ lớn của công ty tăng từ 1,03 tỉ tệ cùng kỳ năm ngoái lên 1,81 tỉ tệ, tăng 76% so với cùng kỳ; lượng bán tăng từ 961 chiếc lên 1.667 chiếc, giá cũng nhích lên."
+    ]
+   },
+   {
+    "h": "II. 万一…，…必须… — lỡ như…, thì… phải…",
+    "b": [
+     "Cách dùng:",
+     "万一 + tình huống xấu ít khả năng xảy ra，+ việc phải làm: dùng khi nói về phương án dự phòng, rủi ro. Vế sau hay có 必须 / 就 / 马上. Rất hợp với văn nói về bảo hiểm, bảo đảm, dự phòng.",
+     "平常它用的是外面送来的电；万一外面的电停了，备用电源必须马上开始工作，而数据中心的备用电源主要就是柴油发电机。",
+     "Píngcháng tā yòng de shì wàimiàn sònglái de diàn; wànyī wàimiàn de diàn tíng le, bèiyòng diànyuán bìxū mǎshàng kāishǐ gōngzuò, ér shùjù zhōngxīn de bèiyòng diànyuán zhǔyào jiù shì cháiyóu fādiànjī.",
+     "Bình thường nó dùng điện từ bên ngoài đưa tới; lỡ như điện bên ngoài mất, nguồn điện dự phòng phải lập tức chạy, mà nguồn điện dự phòng của trung tâm dữ liệu chủ yếu chính là máy phát điện diesel."
+    ]
+   },
+   {
+    "h": "III. 排到(了) + mốc thời gian — (đơn hàng, lịch) đã kín đến…",
+    "b": [
+     "Cách dùng:",
+     "订单 / 时间 / 手术 + 排到 + mốc thời gian: việc đã xếp lịch kín tới mốc đó, ai đến sau phải chờ. 排 gốc là 'xếp hàng'; 到 là bổ ngữ kết quả chỉ điểm tới. Câu quen thuộc trong tin về ngành đang quá tải đơn hàng.",
+     "玉柴船电的负责人透露，工厂现在满负荷生产，卖给数据中心的大型发电机，订单已经排到了2027年10月。",
+     "Yùchái Chuándiàn de fùzérén tòulù, gōngchǎng xiànzài mǎn fùhè shēngchǎn, mài gěi shùjù zhōngxīn de dàxíng fādiànjī, dìngdān yǐjīng pái dào le èr líng èr qī nián shí yuè.",
+     "Người phụ trách của Yuchai Marine Power tiết lộ, nhà máy hiện chạy hết công suất; với máy phát điện cỡ lớn bán cho trung tâm dữ liệu, đơn hàng đã kín lịch đến tháng 10/2027."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "广西": {
+   "w": "广西",
+   "p": "Guǎngxī",
+   "hv": "Quảng Tây",
+   "note": "Quảng Tây — khu tự trị ở miền nam Trung Quốc, giáp Việt Nam"
+  },
+  "玉柴船电": {
+   "w": "玉柴船电",
+   "p": "Yùchái Chuándiàn",
+   "hv": "Ngọc Sài Thuyền Điện",
+   "note": "Yuchai Marine and Genset Power (广西玉柴船电动力股份有限公司) — hãng động cơ phát điện và động cơ tàu thuỷ ở Ngọc Lâm, Quảng Tây"
+  }
+ },
+ "dict": {
+  "柴油": {
+   "w": "柴油",
+   "p": "cháiyóu",
+   "hv": "sài du",
+   "pos": "名",
+   "en": "diesel",
+   "vn": "dầu diesel (dầu ma-dút): 柴油发电机 = máy phát điện chạy dầu diesel",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "发电机": {
+   "w": "发电机",
+   "p": "fādiànjī",
+   "hv": "phát điện cơ",
+   "pos": "名",
+   "en": "generator",
+   "vn": "máy phát điện",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "数据中心": {
+   "w": "数据中心",
+   "p": "shùjù zhōngxīn",
+   "hv": "số cứ trung tâm",
+   "pos": "名",
+   "en": "data center",
+   "vn": "trung tâm dữ liệu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "人工智能": {
+   "w": "人工智能",
+   "p": "réngōng zhìnéng",
+   "hv": "nhân công trí năng",
+   "pos": "名",
+   "en": "artificial intelligence (AI)",
+   "vn": "trí tuệ nhân tạo (AI)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "备用电源": {
+   "w": "备用电源",
+   "p": "bèiyòng diànyuán",
+   "hv": "bị dụng điện nguyên",
+   "pos": "名",
+   "en": "backup power supply",
+   "vn": "nguồn điện dự phòng (备用 = dự phòng, 电源 = nguồn điện)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "发动机": {
+   "w": "发动机",
+   "p": "fādòngjī",
+   "hv": "phát động cơ",
+   "pos": "名",
+   "en": "engine",
+   "vn": "động cơ: 大型发动机 = động cơ cỡ lớn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "销量": {
+   "w": "销量",
+   "p": "xiāoliàng",
+   "hv": "tiêu lượng",
+   "pos": "名",
+   "en": "sales volume",
+   "vn": "lượng bán ra, sản lượng tiêu thụ (tính bằng số chiếc, khác 销售收入 = doanh thu bán hàng)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "国内": {
+   "w": "国内",
+   "p": "guónèi",
+   "hv": "quốc nội",
+   "pos": "名",
+   "en": "domestic, within the country",
+   "vn": "trong nước (trái với 国外 = nước ngoài)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "互联网": {
+   "w": "互联网",
+   "p": "hùliánwǎng",
+   "hv": "hỗ liên võng",
+   "pos": "名",
+   "en": "the internet",
+   "vn": "internet: 互联网公司 = công ty internet",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "满负荷": {
+   "w": "满负荷",
+   "p": "mǎn fùhè",
+   "hv": "mãn phụ hà",
+   "pos": "副",
+   "en": "at full capacity",
+   "vn": "hết công suất, đầy tải: 满负荷生产 = sản xuất hết công suất",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "排": {
+   "w": "排",
+   "p": "pái",
+   "hv": "bài",
+   "pos": "动",
+   "en": "to line up; to be scheduled",
+   "vn": "xếp hàng, xếp lịch: 订单排到2027年 = đơn hàng đã kín lịch đến năm 2027",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  },
+  "预测": {
+   "w": "预测",
+   "p": "yùcè",
+   "hv": "dự trắc",
+   "pos": "动",
+   "en": "to forecast; forecast",
+   "vn": "dự báo, dự đoán",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261203"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "彭海斌",
+   "title": "人工智能拯救没落行业：柴油发电机爆单了",
+   "date": "2026-12-02",
+   "url": "https://www.yicai.com/news/103464563.html",
+   "accessed": "2026-12-03"
+  },
+  {
+   "role": "secondary",
+   "outlet": "21经济网（转载《证券日报》）",
+   "author": "王僖",
+   "title": "大功率柴油发电机组全球紧俏 龙头企业订单排至2028年",
+   "date": "2026-11-18",
+   "url": "https://www.21jingji.com/article/20261118/herald/bded5561a4a97f0cc26039cda6cb9581.html",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261203",
+  "book": 4,
+  "no": 49,
+  "date": "2026-12-03",
+  "seq": 91,
+  "title": "人工智能让柴油发电机又热了",
+  "py": "réngōngzhìnéngràngcháiyóufādiànjīyòurèle",
+  "en": "AI data centers revive the diesel generator business",
+  "vn": "AI làm máy phát điện diesel 'nóng' trở lại",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "前",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "柴油",
+        "p": "cháiyóu",
+        "k": "core"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "冷",
+        "p": "lěng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "房地产",
+        "p": "fángdìchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "基础设施",
+        "p": "jīchǔ shèshī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "放缓",
+        "p": "fànghuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "越来越",
+        "p": "yuèláiyuè",
+        "k": "extra"
+       },
+       {
+        "w": "少",
+        "p": "shǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "没想到",
+        "p": "méi xiǎngdào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "core"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "带",
+        "p": "dài",
+        "k": "extra"
+       },
+       {
+        "w": "热",
+        "p": "rè",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "2",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "建",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "柴油",
+        "p": "cháiyóu",
+        "k": "core"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "订单",
+        "p": "dìngdān",
+        "k": "extra"
+       },
+       {
+        "w": "忽然",
+        "p": "hūrán",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "起来",
+        "p": "qǐlái",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "为什么",
+        "p": "wèishénme",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "着",
+        "p": "zhe",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "秒",
+        "p": "miǎo",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "停",
+        "p": "tíng",
+        "k": "extra"
+       },
+       {
+        "w": "电",
+        "p": "diàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "平常",
+        "p": "píngcháng",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "外面",
+        "p": "wàimiàn",
+        "k": "extra"
+       },
+       {
+        "w": "送",
+        "p": "sòng",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "电",
+        "p": "diàn",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "万一",
+        "p": "wànyī",
+        "k": "extra"
+       },
+       {
+        "w": "外面",
+        "p": "wàimiàn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "电",
+        "p": "diàn",
+        "k": "extra"
+       },
+       {
+        "w": "停",
+        "p": "tíng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "备用电源",
+        "p": "bèiyòng diànyuán",
+        "k": "core"
+       },
+       {
+        "w": "必须",
+        "p": "bìxū",
+        "k": "extra"
+       },
+       {
+        "w": "马上",
+        "p": "mǎshàng",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "工作",
+        "p": "gōngzuò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "而",
+        "p": "ér",
+        "k": "extra"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "备用电源",
+        "p": "bèiyòng diànyuán",
+        "k": "core"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "柴油",
+        "p": "cháiyóu",
+        "k": "core"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "建",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "台",
+        "p": "(Tái) jīn",
+        "k": "extra"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "广西",
+        "p": "Guǎngxī",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "玉柴船电",
+        "p": "Yùchái Chuándiàn",
+        "k": "name"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "例子",
+        "p": "lìzi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2024",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "房地产",
+        "p": "fángdìchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "市场",
+        "p": "shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "竞争",
+        "p": "jìngzhēng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "却",
+        "p": "què",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2024",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "半",
+        "p": "bàn",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "国内",
+        "p": "guónèi",
+        "k": "core"
+       },
+       {
+        "w": "互联网",
+        "p": "hùliánwǎng",
+        "k": "core"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "测试",
+        "p": "cèshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "上半年",
+        "p": "shàngbànnián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "型",
+        "p": "xíng",
+        "k": "extra"
+       },
+       {
+        "w": "发动机",
+        "p": "fādòngjī",
+        "k": "core"
+       },
+       {
+        "w": "销售",
+        "p": "xiāoshòu",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "去年",
+        "p": "qùnián",
+        "k": "extra"
+       },
+       {
+        "w": "同期",
+        "p": "tóngqī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "增加",
+        "p": "zēngjiā",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "18",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "76%",
+        "k": "plain"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "销量",
+        "p": "xiāoliàng",
+        "k": "core"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "961",
+        "k": "plain"
+       },
+       {
+        "w": "台",
+        "p": "(Tái) jīn",
+        "k": "extra"
+       },
+       {
+        "w": "增加",
+        "p": "zēngjiā",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "1667",
+        "k": "plain"
+       },
+       {
+        "w": "台",
+        "p": "(Tái) jīn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "价格",
+        "p": "jiàgé",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "提高",
+        "p": "tígāo",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "订单",
+        "p": "dìngdān",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "工厂",
+        "p": "gōngchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "忙",
+        "p": "máng",
+        "k": "extra"
+       },
+       {
+        "w": "起来",
+        "p": "qǐlái",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "玉柴船电",
+        "p": "Yùchái Chuándiàn",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "负责",
+        "p": "fùzé",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "透露",
+        "p": "tòulù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "工厂",
+        "p": "gōngchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "满负荷",
+        "p": "mǎn fùhè",
+        "k": "core"
+       },
+       {
+        "w": "生产",
+        "p": "shēngchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "型",
+        "p": "xíng",
+        "k": "extra"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "订单",
+        "p": "dìngdān",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "排",
+        "p": "pái",
+        "k": "core"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "2027",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "另",
+        "p": "lìng",
+        "k": "extra"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "《",
+        "k": "punct"
+       },
+       {
+        "w": "证券日报",
+        "p": "Zhèngquàn Rìbào",
+        "k": "name"
+       },
+       {
+        "w": "》",
+        "k": "punct"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "预测",
+        "p": "yùcè",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "国内",
+        "p": "guónèi",
+        "k": "core"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "core"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "柴油",
+        "p": "cháiyóu",
+        "k": "core"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "需求",
+        "p": "xūqiú",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "6000",
+        "k": "plain"
+       },
+       {
+        "w": "台",
+        "p": "(Tái) jīn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "市场",
+        "p": "shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "100",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "国内",
+        "p": "guónèi",
+        "k": "core"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "发电机",
+        "p": "fādiànjī",
+        "k": "core"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "core"
+       },
+       {
+        "w": "让",
+        "p": "ràng",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "活",
+        "p": "huó",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 从…增加到… — tăng từ… lên…",
+    "b": [
+     "Cách dùng:",
+     "从 + số cũ + 增加到 + số mới: nêu cả điểm đầu lẫn điểm cuối của một mức tăng. 增加到 là 'tăng lên tới' (con số sau là kết quả); khác 增加了 là 'tăng thêm' (con số sau là phần chênh). Hay đi kèm 同比增长 X% để nói tỉ lệ.",
+     "今年上半年，它的大型发动机销售收入从去年同期的10.3亿元增加到18.1亿元，同比增长76%；销量从961台增加到1667台，价格也提高了。",
+     "Jīnnián shàngbànnián, tā de dàxíng fādòngjī xiāoshòu shōurù cóng qùnián tóngqī de shí diǎn sān yì yuán zēngjiā dào shíbā diǎn yī yì yuán, tóngbǐ zēngzhǎng bǎi fēn zhī qīshíliù; xiāoliàng cóng jiǔbǎi liùshíyī tái zēngjiā dào yìqiān liùbǎi liùshíqī tái, jiàgé yě tígāo le.",
+     "Nửa đầu năm nay, doanh thu bán động cơ cỡ lớn của công ty tăng từ 1,03 tỉ tệ cùng kỳ năm ngoái lên 1,81 tỉ tệ, tăng 76% so với cùng kỳ; lượng bán tăng từ 961 chiếc lên 1.667 chiếc, giá cũng nhích lên."
+    ]
+   },
+   {
+    "h": "II. 万一…，…必须… — lỡ như…, thì… phải…",
+    "b": [
+     "Cách dùng:",
+     "万一 + tình huống xấu ít khả năng xảy ra，+ việc phải làm: dùng khi nói về phương án dự phòng, rủi ro. Vế sau hay có 必须 / 就 / 马上. Rất hợp với văn nói về bảo hiểm, bảo đảm, dự phòng.",
+     "平常它用的是外面送来的电；万一外面的电停了，备用电源必须马上开始工作，而数据中心的备用电源主要就是柴油发电机。",
+     "Píngcháng tā yòng de shì wàimiàn sònglái de diàn; wànyī wàimiàn de diàn tíng le, bèiyòng diànyuán bìxū mǎshàng kāishǐ gōngzuò, ér shùjù zhōngxīn de bèiyòng diànyuán zhǔyào jiù shì cháiyóu fādiànjī.",
+     "Bình thường nó dùng điện từ bên ngoài đưa tới; lỡ như điện bên ngoài mất, nguồn điện dự phòng phải lập tức chạy, mà nguồn điện dự phòng của trung tâm dữ liệu chủ yếu chính là máy phát điện diesel."
+    ]
+   },
+   {
+    "h": "III. 排到(了) + mốc thời gian — (đơn hàng, lịch) đã kín đến…",
+    "b": [
+     "Cách dùng:",
+     "订单 / 时间 / 手术 + 排到 + mốc thời gian: việc đã xếp lịch kín tới mốc đó, ai đến sau phải chờ. 排 gốc là 'xếp hàng'; 到 là bổ ngữ kết quả chỉ điểm tới. Câu quen thuộc trong tin về ngành đang quá tải đơn hàng.",
+     "玉柴船电的负责人透露，工厂现在满负荷生产，卖给数据中心的大型发电机，订单已经排到了2027年10月。",
+     "Yùchái Chuándiàn de fùzérén tòulù, gōngchǎng xiànzài mǎn fùhè shēngchǎn, mài gěi shùjù zhōngxīn de dàxíng fādiànjī, dìngdān yǐjīng pái dào le èr líng èr qī nián shí yuè.",
+     "Người phụ trách của Yuchai Marine Power tiết lộ, nhà máy hiện chạy hết công suất; với máy phát điện cỡ lớn bán cho trung tâm dữ liệu, đơn hàng đã kín lịch đến tháng 10/2027."
+    ]
+   }
+  ],
+  "vocab": [
+   "柴油",
+   "发电机",
+   "数据中心",
+   "人工智能",
+   "备用电源",
+   "发动机",
+   "销量",
+   "国内",
+   "互联网",
+   "满负荷",
+   "排",
+   "预测"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "彭海斌",
+    "title": "人工智能拯救没落行业：柴油发电机爆单了",
+    "date": "2026-12-02",
+    "url": "https://www.yicai.com/news/103464563.html",
+    "accessed": "2026-12-03"
+   },
+   {
+    "role": "secondary",
+    "outlet": "21经济网（转载《证券日报》）",
+    "author": "王僖",
+    "title": "大功率柴油发电机组全球紧俏 龙头企业订单排至2028年",
+    "date": "2026-11-18",
+    "url": "https://www.21jingji.com/article/20261118/herald/bded5561a4a97f0cc26039cda6cb9581.html",
+    "accessed": "2026-12-03"
+   }
+  ]
+ }
+}

@@ -44,6 +44,7 @@ CHARS_EXT = """
 册:sách 未:vị 补:bổ 扎:trát 藏:tàng 紫:tử 宸:thần
 逆:nghịch 执:chấp
 码:mã 延:diên 毫:hào 秒:miểu 梯:thê 署:thự 昇:thăng 腾:đằng 贝:bối 壳:xác
+柴:sài 互:hỗ
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
