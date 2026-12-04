@@ -45,6 +45,7 @@ CHARS_EXT = """
 逆:nghịch 执:chấp
 码:mã 延:diên 毫:hào 秒:miểu 梯:thê 署:thự 昇:thăng 腾:đằng 贝:bối 壳:xác
 柴:sài 互:hỗ
+伙:hỏa 抢:thưởng
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
