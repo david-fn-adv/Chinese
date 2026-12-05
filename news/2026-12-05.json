@@ -1,0 +1,1867 @@
+{
+ "date": "2026-12-05",
+ "id": "N-20261205",
+ "draft": {
+  "title": "以前卖流量，现在卖Token",
+  "vn": "Trước bán data, nay bán Token: sổ sách mới của China Telecom",
+  "en": "From selling data to selling tokens: China Telecom's new ledger",
+  "paras": [
+   "12月4日，2026数智科技生态大会在广州举行。会上，中国电信董事长柯瑞文公布了几个数字：截至10月，公司智能服务收入同比增长70%以上；10月当月，Token（词元）的调用规模超过120万亿，比年初增长了15倍。据第一财经12月5日报道，这项收入已经突破80亿元。",
+   "Token是什么？用户每问大模型一个问题，大模型每做一件事，都要用掉一些Token。所以Token可以计算，可以定价，也可以卖到国外去。以前，中国电信卖的是流量；现在，它还想卖模型、卖Token。",
+   "要把这门生意做起来，先要有便宜的算力。柯瑞文在会上多次说到一条路线：用国产芯片训练国产模型。这次发布的新模型Xing4.1-Preview，就是在华为昇腾芯片的集群上训练出来的。",
+   "卖的方面，中国电信有一个叫星辰TokenHub的平台。据第一财经报道，平台上已经有140多个大模型，服务的客户超过7万家，累计调用超过200万亿Token。",
+   "下一步是出海。中国电信国际副总经理陈凯介绍，公司的思路是“算力不出境，服务出海”：算力留在国内，通过海缆把服务送到东南亚市场。11月13日，一个面向Token出海的智能算力集群已经启用。",
+   "陈凯还说，人工智能出海，只靠一家企业很难完成，要和伙伴一起做。"
+  ],
+  "points": [
+   {
+    "h": "I. 比A增长了X倍 — tăng X lần so với A",
+    "b": [
+     "Cách dùng:",
+     "比 + mốc so sánh + 增长了 + số + 倍: nói mức tăng thêm so với một mốc. Chú ý: 增长了15倍 là tăng THÊM 15 lần (tức bằng 16 lần mốc cũ); còn 是年初的15倍 mới là 'bằng 15 lần đầu năm'. Báo chí kinh tế phân biệt hai cách nói này. Mốc so sánh hay gặp: 年初 (đầu năm), 去年同期 (cùng kỳ năm ngoái).",
+     "会上，中国电信董事长柯瑞文公布了几个数字：截至10月，公司智能服务收入同比增长70%以上；10月当月，Token（词元）的调用规模超过120万亿，比年初增长了15倍。",
+     "Huì shang, Zhōngguó Diànxìn dǒngshìzhǎng Kē Ruìwén gōngbù le jǐ ge shùzì: jiézhì shí yuè, gōngsī zhìnéng fúwù shōurù tóngbǐ zēngzhǎng bǎi fēn zhī qīshí yǐshàng; shí yuè dàngyuè, Token (cíyuán) de diàoyòng guīmó chāoguò yìbǎi èrshí wàn yì, bǐ niánchū zēngzhǎng le shíwǔ bèi.",
+     "Tại hội nghị, Chủ tịch China Telecom Kha Thụy Văn công bố mấy con số: tính đến tháng 10, doanh thu dịch vụ thông minh của công ty tăng hơn 70% so với cùng kỳ; riêng trong tháng 10, quy mô gọi Token vượt 120 vạn ức (120 nghìn tỷ), tăng 15 lần so với đầu năm."
+    ]
+   },
+   {
+    "h": "II. 每…，都要… — cứ mỗi (lần)… là đều phải…",
+    "b": [
+     "Cách dùng:",
+     "每 + động từ + 一 + lượng từ + danh từ，都(要) + kết quả: mỗi lần việc A xảy ra thì B đều xảy ra theo. 每 ở đây đứng trước động từ (每问一个问题 = cứ hỏi một câu), không phải trước danh từ. Có thể xếp hai vế 每… song song rồi mới đến 都, như câu dưới.",
+     "用户每问大模型一个问题，大模型每做一件事，都要用掉一些Token。",
+     "Yònghù měi wèn dà móxíng yí ge wèntí, dà móxíng měi zuò yí jiàn shì, dōu yào yòngdiào yìxiē Token.",
+     "Người dùng cứ hỏi mô hình lớn một câu, mô hình lớn cứ làm một việc, là đều phải tiêu mất một ít Token."
+    ]
+   },
+   {
+    "h": "III. 只靠A很难B — chỉ dựa vào A thì khó mà B",
+    "b": [
+     "Cách dùng:",
+     "只靠 + người / nguồn lực + 很难 + động từ: nói một mình A là không đủ để làm được B; vế sau thường nêu cách làm đúng (要和…一起…). 靠 = dựa vào; 很难 + động từ = rất khó làm được. Hay dùng khi nói về hợp tác, liên minh, chuỗi cung ứng.",
+     "陈凯还说，人工智能出海，只靠一家企业很难完成，要和伙伴一起做。",
+     "Chén Kǎi hái shuō, réngōng zhìnéng chūhǎi, zhǐ kào yì jiā qǐyè hěn nán wánchéng, yào hé huǒbàn yìqǐ zuò.",
+     "Ông Trần Khải còn nói, đưa AI ra nước ngoài mà chỉ dựa vào một doanh nghiệp thì rất khó làm xong, phải làm cùng các đối tác."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "数智科技生态大会": {
+   "w": "数智科技生态大会",
+   "p": "Shùzhì Kējì Shēngtài Dàhuì",
+   "hv": "Số Trí Khoa Kỹ Sinh Thái Đại Hội",
+   "note": "Hội nghị Hệ sinh thái Công nghệ Số – Trí tuệ (Digital Intelligence Technology Ecosystem Conference) — hội nghị đối tác thường niên của China Telecom, năm 2026 tổ chức ở Quảng Châu"
+  },
+  "柯瑞文": {
+   "w": "柯瑞文",
+   "p": "Kē Ruìwén",
+   "hv": "Kha Thụy Văn",
+   "note": "Kha Thụy Văn — chủ tịch (董事长) của China Telecom"
+  },
+  "星辰": {
+   "w": "星辰",
+   "p": "Xīngchén",
+   "hv": "Tinh Thần",
+   "note": "Xingchen ('tinh tú') — thương hiệu AI của China Telecom: mô hình lớn 星辰, nền tảng 星辰TokenHub"
+  },
+  "陈凯": {
+   "w": "陈凯",
+   "p": "Chén Kǎi",
+   "hv": "Trần Khải",
+   "note": "Trần Khải — phó tổng giám đốc China Telecom Global (中国电信国际)"
+  },
+  "东南亚": {
+   "w": "东南亚",
+   "p": "Dōngnányà",
+   "hv": "Đông Nam Á",
+   "note": "Đông Nam Á"
+  }
+ },
+ "dict": {
+  "调用": {
+   "w": "调用",
+   "p": "diàoyòng",
+   "hv": "điều dụng",
+   "pos": "动",
+   "en": "to call, to invoke (a model, an API)",
+   "vn": "gọi, sử dụng (mô hình, API): Token调用规模 = quy mô lượng Token được gọi",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "突破": {
+   "w": "突破",
+   "p": "tūpò",
+   "hv": "đột phá",
+   "pos": "动",
+   "en": "to break through, to surpass (a threshold)",
+   "vn": "vượt mốc, đột phá: 突破80亿元 = vượt mốc 8 tỷ NDT",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "流量": {
+   "w": "流量",
+   "p": "liúliàng",
+   "hv": "lưu lượng",
+   "pos": "名",
+   "en": "data traffic; (mobile) data",
+   "vn": "lưu lượng; dung lượng data di động: 卖流量 = bán data",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "训练": {
+   "w": "训练",
+   "p": "xùnliàn",
+   "hv": "huấn luyện",
+   "pos": "动",
+   "en": "to train (a model; people)",
+   "vn": "huấn luyện, đào tạo: 训练模型 = huấn luyện mô hình",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "集群": {
+   "w": "集群",
+   "p": "jíqún",
+   "hv": "tập quần",
+   "pos": "名",
+   "en": "cluster (of servers, chips)",
+   "vn": "cụm (máy chủ, chip): 算力集群 = cụm tính toán",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "累计": {
+   "w": "累计",
+   "p": "lěijì",
+   "hv": "lũy kế",
+   "pos": "动",
+   "en": "to accumulate; cumulative",
+   "vn": "cộng dồn, lũy kế: 累计调用 = lượng gọi lũy kế",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "副总经理": {
+   "w": "副总经理",
+   "p": "fùzǒngjīnglǐ",
+   "hv": "phó tổng kinh lý",
+   "pos": "名",
+   "en": "deputy general manager",
+   "vn": "phó tổng giám đốc",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "思路": {
+   "w": "思路",
+   "p": "sīlù",
+   "hv": "tư lộ",
+   "pos": "名",
+   "en": "line of thinking, approach",
+   "vn": "hướng suy nghĩ, cách tiếp cận",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "出境": {
+   "w": "出境",
+   "p": "chūjìng",
+   "hv": "xuất cảnh",
+   "pos": "动",
+   "en": "to leave the country, to cross the border outward",
+   "vn": "xuất cảnh, ra khỏi biên giới: 算力不出境 = sức tính toán không ra khỏi nước",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "海缆": {
+   "w": "海缆",
+   "p": "hǎilǎn",
+   "hv": "hải lãm",
+   "pos": "名",
+   "en": "submarine cable",
+   "vn": "cáp biển, cáp quang biển (viết tắt của 海底光缆)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "启用": {
+   "w": "启用",
+   "p": "qǐyòng",
+   "hv": "khải dụng",
+   "pos": "动",
+   "en": "to put into use, to launch",
+   "vn": "đưa vào sử dụng, bắt đầu vận hành",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  },
+  "伙伴": {
+   "w": "伙伴",
+   "p": "huǒbàn",
+   "hv": "hỏa bạn",
+   "pos": "名",
+   "en": "partner",
+   "vn": "đối tác, bạn đồng hành: 合作伙伴 = đối tác hợp tác",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261205"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "宁佳彦",
+   "title": "中国电信的“Token 账本”：国芯训国模，出海抢增量",
+   "date": "2026-12-05",
+   "url": "https://www.yicai.com/news/103469301.html",
+   "accessed": "2026-12-05"
+  },
+  {
+   "role": "secondary",
+   "outlet": "每日经济新闻（搜狐转载）",
+   "author": "杨卉",
+   "title": "中国电信董事长柯瑞文：10月Token调用规模超120万亿",
+   "date": "2026-12-04",
+   "url": "https://www.sohu.com/a/1110190756_122014422",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261205",
+  "book": 4,
+  "no": 51,
+  "date": "2026-12-05",
+  "seq": 93,
+  "title": "以前卖流量，现在卖Token",
+  "py": "yǐqiánmàiliúliàng，xiànzàimàiToken",
+  "en": "From selling data to selling tokens: China Telecom's new ledger",
+  "vn": "Trước bán data, nay bán Token: sổ sách mới của China Telecom",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "4",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "数智科技生态大会",
+        "p": "Shùzhì Kējì Shēngtài Dàhuì",
+        "k": "name"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "广州",
+        "p": "Guǎngzhōu",
+        "k": "name"
+       },
+       {
+        "w": "举行",
+        "p": "jǔxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国电信",
+        "p": "Zhōngguó Diànxìn",
+        "k": "name"
+       },
+       {
+        "w": "董事长",
+        "p": "dǒngshìzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "柯瑞文",
+        "p": "Kē Ruìwén",
+        "k": "name"
+       },
+       {
+        "w": "公布",
+        "p": "gōngbù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "数字",
+        "p": "shùzì",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "截至",
+        "p": "jiézhì",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "智能",
+        "p": "zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "70%",
+        "k": "plain"
+       },
+       {
+        "w": "以上",
+        "p": "yǐshàng",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "当",
+        "p": "dāng",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "Token",
+        "k": "plain"
+       },
+       {
+        "w": "（",
+        "k": "punct"
+       },
+       {
+        "w": "词元",
+        "p": "cíyuán",
+        "k": "extra"
+       },
+       {
+        "w": "）",
+        "k": "punct"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "调用",
+        "p": "diàoyòng",
+        "k": "core"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "120",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "年初",
+        "p": "niánchū",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "15",
+        "k": "plain"
+       },
+       {
+        "w": "倍",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "项",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "突破",
+        "p": "tūpò",
+        "k": "core"
+       },
+       {
+        "w": "80",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "Token",
+        "k": "plain"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "什么",
+        "p": "shénme",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "问",
+        "p": "wèn",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "件",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "掉",
+        "p": "diào",
+        "k": "extra"
+       },
+       {
+        "w": "一些",
+        "p": "yìxiē",
+        "k": "extra"
+       },
+       {
+        "w": "Token",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "Token",
+        "k": "plain"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "计算",
+        "p": "jìsuàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "定价",
+        "p": "dìngjià",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "国外",
+        "p": "guówài",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国电信",
+        "p": "Zhōngguó Diànxìn",
+        "k": "name"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "流量",
+        "p": "liúliàng",
+        "k": "core"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "想",
+        "p": "xiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "Token",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "门",
+        "p": "Mén",
+        "k": "extra"
+       },
+       {
+        "w": "生意",
+        "p": "shēngyì",
+        "k": "extra"
+       },
+       {
+        "w": "做起来",
+        "p": "zuò qǐlái",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "便宜",
+        "p": "piányí",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "柯瑞文",
+        "p": "Kē Ruìwén",
+        "k": "name"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "说到",
+        "p": "shuōdào",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "条",
+        "p": "tiáo",
+        "k": "extra"
+       },
+       {
+        "w": "路线",
+        "p": "lùxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "国产",
+        "p": "guóchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "训练",
+        "p": "xùnliàn",
+        "k": "core"
+       },
+       {
+        "w": "国产",
+        "p": "guóchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "Xing4",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "1-Preview",
+        "k": "plain"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwéi",
+        "k": "name"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "集群",
+        "p": "jíqún",
+        "k": "core"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "训练",
+        "p": "xùnliàn",
+        "k": "core"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国电信",
+        "p": "Zhōngguó Diànxìn",
+        "k": "name"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "叫",
+        "p": "jiào",
+        "k": "extra"
+       },
+       {
+        "w": "星辰",
+        "p": "Xīngchén",
+        "k": "name"
+       },
+       {
+        "w": "TokenHub",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "140",
+        "k": "plain"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "7",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "累计",
+        "p": "lěijì",
+        "k": "core"
+       },
+       {
+        "w": "调用",
+        "p": "diàoyòng",
+        "k": "core"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "200",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "Token",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "下一步",
+        "p": "xià yí bù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "出海",
+        "p": "chūhǎi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "中国电信",
+        "p": "Zhōngguó Diànxìn",
+        "k": "name"
+       },
+       {
+        "w": "国际",
+        "p": "guójì",
+        "k": "extra"
+       },
+       {
+        "w": "副总经理",
+        "p": "fùzǒngjīnglǐ",
+        "k": "core"
+       },
+       {
+        "w": "陈凯",
+        "p": "Chén Kǎi",
+        "k": "name"
+       },
+       {
+        "w": "介绍",
+        "p": "jièshào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "思路",
+        "p": "sīlù",
+        "k": "core"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "出境",
+        "p": "chūjìng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "出海",
+        "p": "chūhǎi",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "留",
+        "p": "liú",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "国内",
+        "p": "guónèi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "海缆",
+        "p": "hǎilǎn",
+        "k": "core"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "送",
+        "p": "sòng",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "东南亚",
+        "p": "Dōngnányà",
+        "k": "name"
+       },
+       {
+        "w": "市场",
+        "p": "shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "13",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "面向",
+        "p": "miànxiàng",
+        "k": "extra"
+       },
+       {
+        "w": "Token",
+        "k": "plain"
+       },
+       {
+        "w": "出海",
+        "p": "chūhǎi",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "智能",
+        "p": "zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "集群",
+        "p": "jíqún",
+        "k": "core"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "启用",
+        "p": "qǐyòng",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "陈凯",
+        "p": "Chén Kǎi",
+        "k": "name"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "出海",
+        "p": "chūhǎi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "靠",
+        "p": "kào",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "难",
+        "p": "nán",
+        "k": "extra"
+       },
+       {
+        "w": "完成",
+        "p": "wánchéng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "伙伴",
+        "p": "huǒbàn",
+        "k": "core"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 比A增长了X倍 — tăng X lần so với A",
+    "b": [
+     "Cách dùng:",
+     "比 + mốc so sánh + 增长了 + số + 倍: nói mức tăng thêm so với một mốc. Chú ý: 增长了15倍 là tăng THÊM 15 lần (tức bằng 16 lần mốc cũ); còn 是年初的15倍 mới là 'bằng 15 lần đầu năm'. Báo chí kinh tế phân biệt hai cách nói này. Mốc so sánh hay gặp: 年初 (đầu năm), 去年同期 (cùng kỳ năm ngoái).",
+     "会上，中国电信董事长柯瑞文公布了几个数字：截至10月，公司智能服务收入同比增长70%以上；10月当月，Token（词元）的调用规模超过120万亿，比年初增长了15倍。",
+     "Huì shang, Zhōngguó Diànxìn dǒngshìzhǎng Kē Ruìwén gōngbù le jǐ ge shùzì: jiézhì shí yuè, gōngsī zhìnéng fúwù shōurù tóngbǐ zēngzhǎng bǎi fēn zhī qīshí yǐshàng; shí yuè dàngyuè, Token (cíyuán) de diàoyòng guīmó chāoguò yìbǎi èrshí wàn yì, bǐ niánchū zēngzhǎng le shíwǔ bèi.",
+     "Tại hội nghị, Chủ tịch China Telecom Kha Thụy Văn công bố mấy con số: tính đến tháng 10, doanh thu dịch vụ thông minh của công ty tăng hơn 70% so với cùng kỳ; riêng trong tháng 10, quy mô gọi Token vượt 120 vạn ức (120 nghìn tỷ), tăng 15 lần so với đầu năm."
+    ]
+   },
+   {
+    "h": "II. 每…，都要… — cứ mỗi (lần)… là đều phải…",
+    "b": [
+     "Cách dùng:",
+     "每 + động từ + 一 + lượng từ + danh từ，都(要) + kết quả: mỗi lần việc A xảy ra thì B đều xảy ra theo. 每 ở đây đứng trước động từ (每问一个问题 = cứ hỏi một câu), không phải trước danh từ. Có thể xếp hai vế 每… song song rồi mới đến 都, như câu dưới.",
+     "用户每问大模型一个问题，大模型每做一件事，都要用掉一些Token。",
+     "Yònghù měi wèn dà móxíng yí ge wèntí, dà móxíng měi zuò yí jiàn shì, dōu yào yòngdiào yìxiē Token.",
+     "Người dùng cứ hỏi mô hình lớn một câu, mô hình lớn cứ làm một việc, là đều phải tiêu mất một ít Token."
+    ]
+   },
+   {
+    "h": "III. 只靠A很难B — chỉ dựa vào A thì khó mà B",
+    "b": [
+     "Cách dùng:",
+     "只靠 + người / nguồn lực + 很难 + động từ: nói một mình A là không đủ để làm được B; vế sau thường nêu cách làm đúng (要和…一起…). 靠 = dựa vào; 很难 + động từ = rất khó làm được. Hay dùng khi nói về hợp tác, liên minh, chuỗi cung ứng.",
+     "陈凯还说，人工智能出海，只靠一家企业很难完成，要和伙伴一起做。",
+     "Chén Kǎi hái shuō, réngōng zhìnéng chūhǎi, zhǐ kào yì jiā qǐyè hěn nán wánchéng, yào hé huǒbàn yìqǐ zuò.",
+     "Ông Trần Khải còn nói, đưa AI ra nước ngoài mà chỉ dựa vào một doanh nghiệp thì rất khó làm xong, phải làm cùng các đối tác."
+    ]
+   }
+  ],
+  "vocab": [
+   "调用",
+   "突破",
+   "流量",
+   "训练",
+   "集群",
+   "累计",
+   "副总经理",
+   "思路",
+   "出境",
+   "海缆",
+   "启用",
+   "伙伴"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "宁佳彦",
+    "title": "中国电信的“Token 账本”：国芯训国模，出海抢增量",
+    "date": "2026-12-05",
+    "url": "https://www.yicai.com/news/103469301.html",
+    "accessed": "2026-12-05"
+   },
+   {
+    "role": "secondary",
+    "outlet": "每日经济新闻（搜狐转载）",
+    "author": "杨卉",
+    "title": "中国电信董事长柯瑞文：10月Token调用规模超120万亿",
+    "date": "2026-12-04",
+    "url": "https://www.sohu.com/a/1110190756_122014422",
+    "accessed": "2026-12-05"
+   }
+  ]
+ }
+}
