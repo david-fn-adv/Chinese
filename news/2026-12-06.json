@@ -1,0 +1,2106 @@
+{
+ "date": "2026-12-06",
+ "id": "N-20261206",
+ "draft": {
+  "title": "MiniMax：新模型只打50分",
+  "vn": "MiniMax: mô hình mới chỉ tự chấm 50 điểm",
+  "en": "MiniMax gives its new model only 50 out of 100",
+  "paras": [
+   "12月6日，MiniMax在上海举行伙伴日活动。创始人闫俊杰上台以后，没有先说新模型的成绩，而是先谈起过去的一年。他说，这一年“有点像一部短剧，可能演了好几集”：公司年初上市，后来股价大跌，上一代模型M3也做得不好。",
+   "12月3日晚上，MiniMax发布了新模型M4。据第一财经报道，它的参数有2.74万亿。闫俊杰认为，这可能是目前国内最好的模型，可是按照公司内部的标准，他只给它打50分。",
+   "M3为什么做得不好？他说，原因很简单：那时候，公司里只有一个部门在做语言模型。后来大家才明白，MiniMax首先是一家大模型公司，应该整个公司一起来做。过去五个月，公司的组织、技术和基础设施都改了。",
+   "算力是另一个问题。过去一年，MiniMax重新建了大约80%的基础设施，包括算力集群和存储系统。闫俊杰说，公司看起来是一家模型公司，其实也成了一家“AI原生基础设施公司”。",
+   "M4的预训练两个月以前就差不多完成了，后来的时间都用在强化学习上。这两个月，公司用上万张卡的算力，同时训练三四十个模型，强化学习系统的效率提高到原来的五倍左右。",
+   "现在，强化学习只用了公司20%的算力。做下一个模型的时候，MiniMax打算把这个比例提高到50%。据第一财经报道，M4已经能在华为昇腾等国产芯片上运行。闫俊杰说，还是要对国产芯片有信心。"
+  ],
+  "points": [
+   {
+    "h": "I. 没有A，而是B — không A, mà (lại) B",
+    "b": [
+     "Cách dùng:",
+     "没有 + việc người ta tưởng sẽ làm，而是 + việc thực sự đã làm: phủ định điều được chờ đợi rồi nêu điều thật sự xảy ra. 而是 luôn đi sau một vế phủ định (不是 / 没有 / 不). Hay gặp khi báo tường thuật một lựa chọn bất ngờ của công ty hoặc của người phát biểu.",
+     "创始人闫俊杰上台以后，没有先说新模型的成绩，而是先谈起过去的一年。",
+     "Chuàngshǐrén Yán Jùnjié shàngtái yǐhòu, méiyǒu xiān shuō xīn móxíng de chéngjì, ér shì xiān tánqǐ guòqù de yì nián.",
+     "Sau khi lên sân khấu, nhà sáng lập Diêm Tuấn Kiệt không nói về thành tích của mô hình mới trước, mà lại nhắc tới một năm vừa qua trước."
+    ]
+   },
+   {
+    "h": "II. 看起来A，其实B — trông thì A, thật ra B",
+    "b": [
+     "Cách dùng:",
+     "看起来 + ấn tượng bề ngoài，其实 + sự thật: đặt cái nhìn từ bên ngoài cạnh thực tế bên trong. 其实 thường đi với 也 / 是 / 并不. Dùng được khi mô tả mô hình kinh doanh thật của một công ty khác với cái tên của nó.",
+     "闫俊杰说，公司看起来是一家模型公司，其实也成了一家“AI原生基础设施公司”。",
+     "Yán Jùnjié shuō, gōngsī kàn qǐlái shì yì jiā móxíng gōngsī, qíshí yě chéng le yì jiā “AI yuánshēng jīchǔ shèshī gōngsī”.",
+     "Ông Diêm Tuấn Kiệt nói, công ty trông thì là một công ty mô hình, thật ra cũng đã thành một “công ty hạ tầng AI-native”."
+    ]
+   },
+   {
+    "h": "III. 把A提高到B — nâng A lên mức B",
+    "b": [
+     "Cách dùng:",
+     "把 + chỉ số + 提高到 + mức đích: 到 chỉ điểm đến, không phải lượng tăng thêm. So sánh: 提高到50% = nâng LÊN 50%; 提高了50% = tăng THÊM 50%. Cùng kiểu trong bài: 提高到原来的五倍 = lên bằng 5 lần trước đây. Đọc số liệu kinh tế phải phân biệt 到 và 了.",
+     "做下一个模型的时候，MiniMax打算把这个比例提高到50%。",
+     "Zuò xià yí ge móxíng de shíhou, MiniMax dǎsuàn bǎ zhège bǐlì tígāo dào bǎi fēn zhī wǔshí.",
+     "Khi làm mô hình tiếp theo, MiniMax định nâng tỷ lệ này lên 50%."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "闫俊杰": {
+   "w": "闫俊杰",
+   "p": "Yán Jùnjié",
+   "hv": "Diêm Tuấn Kiệt",
+   "note": "Diêm Tuấn Kiệt — nhà sáng lập kiêm CEO của MiniMax, công ty mô hình lớn ở Thượng Hải, niêm yết tại Hồng Kông"
+  }
+ },
+ "dict": {
+  "短剧": {
+   "w": "短剧",
+   "p": "duǎnjù",
+   "hv": "đoản kịch",
+   "pos": "名",
+   "en": "short drama, micro-drama (short-episode series)",
+   "vn": "phim ngắn tập, vi kịch (phim nhiều tập rất ngắn xem trên điện thoại)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "演": {
+   "w": "演",
+   "p": "yǎn",
+   "hv": "diễn",
+   "pos": "动",
+   "en": "to act, to perform, to play",
+   "vn": "diễn, đóng (phim, kịch): 演了好几集 = diễn mấy tập liền",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "集": {
+   "w": "集",
+   "p": "jí",
+   "hv": "tập",
+   "pos": "量",
+   "en": "episode (measure word for series)",
+   "vn": "tập (lượng từ cho phim nhiều tập): 好几集 = mấy tập liền",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "代": {
+   "w": "代",
+   "p": "dài",
+   "hv": "đại",
+   "pos": "量",
+   "en": "generation",
+   "vn": "thế hệ, đời: 上一代模型 = mô hình đời trước",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "参数": {
+   "w": "参数",
+   "p": "cānshù",
+   "hv": "tham số",
+   "pos": "名",
+   "en": "parameter",
+   "vn": "tham số: 模型参数 = tham số của mô hình",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "目前": {
+   "w": "目前",
+   "p": "mùqián",
+   "hv": "mục tiền",
+   "pos": "名",
+   "en": "at present, currently",
+   "vn": "hiện nay, trước mắt (văn viết, báo chí; gần nghĩa 现在)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "标准": {
+   "w": "标准",
+   "p": "biāozhǔn",
+   "hv": "tiêu chuẩn",
+   "pos": "名",
+   "en": "standard, criterion",
+   "vn": "tiêu chuẩn: 按照内部的标准 = theo tiêu chuẩn nội bộ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "首先": {
+   "w": "首先",
+   "p": "shǒuxiān",
+   "hv": "thủ tiên",
+   "pos": "副",
+   "en": "first of all, above all",
+   "vn": "trước hết, đầu tiên là",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "重新": {
+   "w": "重新",
+   "p": "chóngxīn",
+   "hv": "trùng tân",
+   "pos": "副",
+   "en": "again, anew, re-",
+   "vn": "lại từ đầu, làm lại: 重新建 = xây lại",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  },
+  "预训练": {
+   "w": "预训练",
+   "p": "yùxùnliàn",
+   "hv": "dự huấn luyện",
+   "pos": "名",
+   "en": "pre-training (of a model)",
+   "vn": "tiền huấn luyện, pre-training (giai đoạn huấn luyện nền của mô hình)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261206"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "刘晓洁",
+   "title": "MiniMax创始人复盘过去一年:像演短剧，无法控制股价波动",
+   "date": "2026-12-06",
+   "url": "https://www.yicai.com/news/103469752.html",
+   "accessed": "2026-12-06"
+  },
+  {
+   "role": "secondary",
+   "outlet": "InfoQ（新浪财经转载）",
+   "author": "InfoQ",
+   "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+   "date": "2026-12-06",
+   "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcerym7629234.shtml",
+   "accessed": "2026-12-06"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261206",
+  "book": 4,
+  "no": 52,
+  "date": "2026-12-06",
+  "seq": 94,
+  "title": "MiniMax：新模型只打50分",
+  "py": "MiniMax：xīnmóxíngzhǐdǎ50fēn",
+  "en": "MiniMax gives its new model only 50 out of 100",
+  "vn": "MiniMax: mô hình mới chỉ tự chấm 50 điểm",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "6",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "MiniMax",
+        "k": "plain"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "上海",
+        "p": "Shànghǎi",
+        "k": "name"
+       },
+       {
+        "w": "举行",
+        "p": "jǔxíng",
+        "k": "extra"
+       },
+       {
+        "w": "伙伴",
+        "p": "huǒbàn",
+        "k": "extra"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "活动",
+        "p": "huódòng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "创始人",
+        "p": "chuàngshǐrén",
+        "k": "extra"
+       },
+       {
+        "w": "闫俊杰",
+        "p": "Yán Jùnjié",
+        "k": "name"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "台",
+        "p": "(Tái) jīn",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "成绩",
+        "p": "chéngjī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "而",
+        "p": "ér",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "谈",
+        "p": "tán",
+        "k": "extra"
+       },
+       {
+        "w": "起",
+        "p": "qǐ",
+        "k": "extra"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "点",
+        "p": "diǎn",
+        "k": "extra"
+       },
+       {
+        "w": "像",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "短剧",
+        "p": "duǎnjù",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "演",
+        "p": "yǎn",
+        "k": "core"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "集",
+        "p": "jí",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "年初",
+        "p": "niánchū",
+        "k": "extra"
+       },
+       {
+        "w": "上市",
+        "p": "shàngshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "后来",
+        "p": "hòulái",
+        "k": "extra"
+       },
+       {
+        "w": "股价",
+        "p": "gǔjià",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "跌",
+        "p": "diē",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "代",
+        "p": "dài",
+        "k": "core"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "M3",
+        "k": "plain"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "不好",
+        "p": "bù hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "晚上",
+        "p": "wǎnshàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "MiniMax",
+        "k": "plain"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "M4",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "参数",
+        "p": "cānshù",
+        "k": "core"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "2",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "74",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "闫俊杰",
+        "p": "Yán Jùnjié",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "目前",
+        "p": "mùqián",
+        "k": "core"
+       },
+       {
+        "w": "国内",
+        "p": "guónèi",
+        "k": "extra"
+       },
+       {
+        "w": "最好",
+        "p": "zuì hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "按照",
+        "p": "ànzhào",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "内部",
+        "p": "nèibù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "标准",
+        "p": "biāozhǔn",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "打",
+        "p": "dǎ",
+        "k": "extra"
+       },
+       {
+        "w": "50",
+        "k": "plain"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "M3",
+        "k": "plain"
+       },
+       {
+        "w": "为什么",
+        "p": "wèishénme",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "不好",
+        "p": "bù hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "原因",
+        "p": "yuányīn",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "简单",
+        "p": "jiǎndān",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "那",
+        "p": "nà",
+        "k": "extra"
+       },
+       {
+        "w": "时候",
+        "p": "shíhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "门",
+        "p": "Mén",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "语言",
+        "p": "yǔyán",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "后来",
+        "p": "hòulái",
+        "k": "extra"
+       },
+       {
+        "w": "大家",
+        "p": "dàjiā",
+        "k": "extra"
+       },
+       {
+        "w": "才",
+        "p": "cái",
+        "k": "extra"
+       },
+       {
+        "w": "明白",
+        "p": "míngbái",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "MiniMax",
+        "k": "plain"
+       },
+       {
+        "w": "首先",
+        "p": "shǒuxiān",
+        "k": "core"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "应该",
+        "p": "yīnggāi",
+        "k": "extra"
+       },
+       {
+        "w": "整",
+        "p": "zhěng",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "五",
+        "p": "wǔ",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "基础设施",
+        "p": "jīchǔ shèshī",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "改",
+        "p": "gǎi",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "另",
+        "p": "lìng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "MiniMax",
+        "k": "plain"
+       },
+       {
+        "w": "重新",
+        "p": "chóngxīn",
+        "k": "core"
+       },
+       {
+        "w": "建",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "大约",
+        "p": "dàyuē",
+        "k": "extra"
+       },
+       {
+        "w": "80%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "基础设施",
+        "p": "jīchǔ shèshī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "包括",
+        "p": "bāokuò",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "集群",
+        "p": "jíqún",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "存储",
+        "p": "cúnchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "闫俊杰",
+        "p": "Yán Jùnjié",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "看起来",
+        "p": "kàn qǐlái",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "其实",
+        "p": "qíshí",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "成",
+        "p": "chéng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "原生",
+        "p": "yuánshēng",
+        "k": "extra"
+       },
+       {
+        "w": "基础设施",
+        "p": "jīchǔ shèshī",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "M4",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "预训练",
+        "p": "yùxùnliàn",
+        "k": "core"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "差不多",
+        "p": "chābùduō",
+        "k": "extra"
+       },
+       {
+        "w": "完成",
+        "p": "wánchéng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "后来",
+        "p": "hòulái",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "强",
+        "p": "qiáng",
+        "k": "extra"
+       },
+       {
+        "w": "化",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "学习",
+        "p": "xuéxí",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "张",
+        "p": "zhāng",
+        "k": "extra"
+       },
+       {
+        "w": "卡",
+        "p": "kǎ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "时",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "训练",
+        "p": "xùnliàn",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "十",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "强",
+        "p": "qiáng",
+        "k": "extra"
+       },
+       {
+        "w": "化",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "学习",
+        "p": "xuéxí",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "效率",
+        "p": "xiàolǜ",
+        "k": "extra"
+       },
+       {
+        "w": "提高",
+        "p": "tígāo",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "原来",
+        "p": "yuánlái",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "五",
+        "p": "wǔ",
+        "k": "extra"
+       },
+       {
+        "w": "倍",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "左右",
+        "p": "zuǒyòu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "强",
+        "p": "qiáng",
+        "k": "extra"
+       },
+       {
+        "w": "化",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "学习",
+        "p": "xuéxí",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "20%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时候",
+        "p": "shíhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "MiniMax",
+        "k": "plain"
+       },
+       {
+        "w": "打算",
+        "p": "dǎsuàn",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "比例",
+        "p": "bǐlì",
+        "k": "extra"
+       },
+       {
+        "w": "提高",
+        "p": "tígāo",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "50%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "M4",
+        "k": "plain"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwéi",
+        "k": "name"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "国产",
+        "p": "guóchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "运行",
+        "p": "yùnxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "闫俊杰",
+        "p": "Yán Jùnjié",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "国产",
+        "p": "guóchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "信心",
+        "p": "xìnxīn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 没有A，而是B — không A, mà (lại) B",
+    "b": [
+     "Cách dùng:",
+     "没有 + việc người ta tưởng sẽ làm，而是 + việc thực sự đã làm: phủ định điều được chờ đợi rồi nêu điều thật sự xảy ra. 而是 luôn đi sau một vế phủ định (不是 / 没有 / 不). Hay gặp khi báo tường thuật một lựa chọn bất ngờ của công ty hoặc của người phát biểu.",
+     "创始人闫俊杰上台以后，没有先说新模型的成绩，而是先谈起过去的一年。",
+     "Chuàngshǐrén Yán Jùnjié shàngtái yǐhòu, méiyǒu xiān shuō xīn móxíng de chéngjì, ér shì xiān tánqǐ guòqù de yì nián.",
+     "Sau khi lên sân khấu, nhà sáng lập Diêm Tuấn Kiệt không nói về thành tích của mô hình mới trước, mà lại nhắc tới một năm vừa qua trước."
+    ]
+   },
+   {
+    "h": "II. 看起来A，其实B — trông thì A, thật ra B",
+    "b": [
+     "Cách dùng:",
+     "看起来 + ấn tượng bề ngoài，其实 + sự thật: đặt cái nhìn từ bên ngoài cạnh thực tế bên trong. 其实 thường đi với 也 / 是 / 并不. Dùng được khi mô tả mô hình kinh doanh thật của một công ty khác với cái tên của nó.",
+     "闫俊杰说，公司看起来是一家模型公司，其实也成了一家“AI原生基础设施公司”。",
+     "Yán Jùnjié shuō, gōngsī kàn qǐlái shì yì jiā móxíng gōngsī, qíshí yě chéng le yì jiā “AI yuánshēng jīchǔ shèshī gōngsī”.",
+     "Ông Diêm Tuấn Kiệt nói, công ty trông thì là một công ty mô hình, thật ra cũng đã thành một “công ty hạ tầng AI-native”."
+    ]
+   },
+   {
+    "h": "III. 把A提高到B — nâng A lên mức B",
+    "b": [
+     "Cách dùng:",
+     "把 + chỉ số + 提高到 + mức đích: 到 chỉ điểm đến, không phải lượng tăng thêm. So sánh: 提高到50% = nâng LÊN 50%; 提高了50% = tăng THÊM 50%. Cùng kiểu trong bài: 提高到原来的五倍 = lên bằng 5 lần trước đây. Đọc số liệu kinh tế phải phân biệt 到 và 了.",
+     "做下一个模型的时候，MiniMax打算把这个比例提高到50%。",
+     "Zuò xià yí ge móxíng de shíhou, MiniMax dǎsuàn bǎ zhège bǐlì tígāo dào bǎi fēn zhī wǔshí.",
+     "Khi làm mô hình tiếp theo, MiniMax định nâng tỷ lệ này lên 50%."
+    ]
+   }
+  ],
+  "vocab": [
+   "短剧",
+   "演",
+   "集",
+   "代",
+   "参数",
+   "目前",
+   "标准",
+   "首先",
+   "重新",
+   "预训练"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "刘晓洁",
+    "title": "MiniMax创始人复盘过去一年:像演短剧，无法控制股价波动",
+    "date": "2026-12-06",
+    "url": "https://www.yicai.com/news/103469752.html",
+    "accessed": "2026-12-06"
+   },
+   {
+    "role": "secondary",
+    "outlet": "InfoQ（新浪财经转载）",
+    "author": "InfoQ",
+    "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+    "date": "2026-12-06",
+    "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcerym7629234.shtml",
+    "accessed": "2026-12-06"
+   }
+  ]
+ }
+}

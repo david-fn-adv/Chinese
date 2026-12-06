@@ -47,6 +47,7 @@ CHARS_EXT = """
 码:mã 延:diên 毫:hào 秒:miểu 梯:thê 署:thự 昇:thăng 腾:đằng 贝:bối 壳:xác
 柴:sài 互:hỗ
 伙:hỏa 抢:thưởng
+闫:diêm 俊:tuấn
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
@@ -66,5 +67,6 @@ WORD_EXT = {
     '重组': 'trùng tổ',         # 重 (chóng) = lại, đọc "trùng"
     '西藏': 'tây tạng',         # 藏 (zàng) trong địa danh đọc "tạng", không phải "tàng"
     '推理': 'suy lý',           # 推 trong 推理 đọc "suy" (suy luận), không phải "thôi"
+    '重新': 'trùng tân',        # 重 (chóng) = lại, đọc "trùng"
     '用处': 'dụng xứ',          # 处 = chỗ, chốn, đọc "xứ"          # 与 trong 参与 đọc "dự" (thanh 4), không phải "dữ"
 }
