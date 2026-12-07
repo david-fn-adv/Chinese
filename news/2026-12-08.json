@@ -1,0 +1,2203 @@
+{
+ "date": "2026-12-08",
+ "id": "N-20261208",
+ "draft": {
+  "title": "15家支付机构暂停新增商户",
+  "vn": "15 tổ chức thanh toán bị tạm dừng nhận thêm merchant mới",
+  "en": "15 payment firms barred from onboarding new merchants",
+  "paras": [
+   "最近，支付行业传出一个消息：15家支付机构被暂停了银行卡收单业务的新增商户，时间从15天到30天不等，其中也有拉卡拉这样的头部机构。所谓收单，就是商户用机器收顾客的银行卡，支付机构再把钱结算给商户。已经在用的存量商户不受影响。",
+   "第一财经为这件事问了中国银联。银联回应说，发现了这些机构的违规问题，已经按照规定处理，并要求它们全面整改。不过，名单上的一家支付公司说，还没有收到正式的通知。",
+   "据一位支付行业的人说，这次停的主要是小微商户，也就是没有执照的个人。有的新商户还可以办手续，但是现在还不能刷卡，只能扫码收钱。",
+   "这样的“停新”整改并不少见。2025年11月，就有7家支付机构被停了90天。这次的机构多，又有头部公司，所以大家特别关心。按照央行的“259号文”，一台刷卡的机器只能对应一个商户，商户的信息也不能随便改。",
+   "很多人认为，这件事跟鲲鹏支付有关。据第一财经报道，今年11月，很多用户发现鲲鹏支付的结算延迟了，网上有几千条投诉。到了11月下半月，用户才慢慢收到了钱。",
+   "分析师王蓬博认为，短期看，一些机构找新商户的速度会放慢；长期看，这能让收单行业更合规。他说，收单机构不能只靠刷卡的手续费赚钱，也应该做对账、会员这样的服务，或者去做跨境支付，找到新的增长。"
+  ],
+  "points": [
+   {
+    "h": "I. 所谓A，就是B — cái gọi là A, tức là B",
+    "b": [
+     "Cách dùng:",
+     "所谓 + thuật ngữ，就是 + lời giải thích: dùng để định nghĩa một từ chuyên môn ngay trong bài. Báo kinh tế rất hay dùng khi gặp thuật ngữ khó (收单, 存量, 杠杆…). 所谓 đứng đầu câu, 就是 mở phần giải thích.",
+     "所谓收单，就是商户用机器收顾客的银行卡，支付机构再把钱结算给商户。",
+     "Suǒwèi shōudān, jiù shì shānghù yòng jīqì shōu gùkè de yínhángkǎ, zhīfù jīgòu zài bǎ qián jiésuàn gěi shānghù.",
+     "Cái gọi là “thu đơn” (acquiring), tức là merchant dùng máy nhận thẻ ngân hàng của khách, rồi tổ chức thanh toán kết toán tiền cho merchant."
+    ]
+   },
+   {
+    "h": "II. A不受影响 — A không bị ảnh hưởng",
+    "b": [
+     "Cách dùng:",
+     "Chủ thể + 不受影响 / 受到影响 / 受…的影响: 受 = chịu, nhận. Thông cáo và tin tức hay dùng để khoanh vùng tác động: phần nào bị, phần nào không. Đi cặp tự nhiên với 存量 / 新增: cái mới bị chặn, cái đang có không bị ảnh hưởng.",
+     "已经在用的存量商户不受影响。",
+     "Yǐjīng zài yòng de cúnliàng shānghù bú shòu yǐngxiǎng.",
+     "Các merchant hiện hữu đang dùng thì không bị ảnh hưởng."
+    ]
+   },
+   {
+    "h": "III. 短期看…；长期看… — xét ngắn hạn…; xét dài hạn…",
+    "b": [
+     "Cách dùng:",
+     "短期看 + tác động trước mắt；长期看 + tác động lâu dài: khung câu quen thuộc của nhà phân tích để cân hai mặt của một chính sách. 看 ở đây = xét, nhìn từ góc độ. Thường vế ngắn hạn là cái giá, vế dài hạn là lợi ích.",
+     "分析师王蓬博认为，短期看，一些机构找新商户的速度会放慢；长期看，这能让收单行业更合规。",
+     "Fēnxīshī Wáng Péngbó rènwéi, duǎnqī kàn, yìxiē jīgòu zhǎo xīn shānghù de sùdù huì fàngmàn; chángqī kàn, zhè néng ràng shōudān hángyè gèng héguī.",
+     "Nhà phân tích Vương Bồng Bác cho rằng: xét ngắn hạn, tốc độ tìm merchant mới của một số tổ chức sẽ chậm lại; xét dài hạn, việc này giúp ngành acquiring tuân thủ hơn."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "中国银联": {
+   "w": "中国银联",
+   "p": "Zhōngguó Yínlián",
+   "hv": "Trung Quốc Ngân Liên",
+   "note": "China UnionPay — tổ chức chuyển mạch, bù trừ thẻ ngân hàng của Trung Quốc"
+  },
+  "银联": {
+   "w": "银联",
+   "p": "Yínlián",
+   "hv": "Ngân Liên",
+   "note": "UnionPay — gọi tắt của 中国银联"
+  },
+  "拉卡拉": {
+   "w": "拉卡拉",
+   "p": "Lākǎlā",
+   "hv": "Lạp Ca Lạp",
+   "note": "Lakala — tổ chức thanh toán thẻ (收单) hàng đầu Trung Quốc"
+  },
+  "鲲鹏支付": {
+   "w": "鲲鹏支付",
+   "p": "Kūnpéng Zhīfù",
+   "hv": "Côn Bằng Chi Phó",
+   "note": "Kunpeng Pay — công ty thanh toán bị chậm kết toán tiền cho merchant, vụ việc bùng lên tháng 11/2026"
+  },
+  "王蓬博": {
+   "w": "王蓬博",
+   "p": "Wáng Péngbó",
+   "hv": "Vương Bồng Bác",
+   "note": "Vương Bồng Bác — chuyên gia phân tích trưởng của công ty tư vấn 博通咨询, chuyên mảng thanh toán"
+  }
+ },
+ "dict": {
+  "支付": {
+   "w": "支付",
+   "p": "zhīfù",
+   "hv": "chi phó",
+   "pos": "动",
+   "en": "to pay; payment",
+   "vn": "thanh toán, chi trả: 支付机构 = tổ chức thanh toán (công ty trung gian thanh toán)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "收单": {
+   "w": "收单",
+   "p": "shōudān",
+   "hv": "thu đơn",
+   "pos": "名",
+   "en": "(card) acquiring",
+   "vn": "thanh toán thẻ tại điểm bán (acquiring): đơn vị nhận giao dịch thẻ cho merchant rồi kết toán tiền về: 收单业务, 收单机构",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "暂停": {
+   "w": "暂停",
+   "p": "zàntíng",
+   "hv": "tạm đình",
+   "pos": "动",
+   "en": "to suspend, to pause",
+   "vn": "tạm dừng, tạm ngừng: 被暂停 = bị tạm dừng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "新增": {
+   "w": "新增",
+   "p": "xīnzēng",
+   "hv": "tân tăng",
+   "pos": "动",
+   "en": "newly added; to add",
+   "vn": "mới thêm, phát sinh mới: 新增商户 = merchant mới; 新增贷款 = khoản vay mới",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "所谓": {
+   "w": "所谓",
+   "p": "suǒwèi",
+   "hv": "sở vị",
+   "pos": "形",
+   "en": "so-called; what is called",
+   "vn": "cái gọi là: 所谓A，就是B = cái gọi là A, tức là B (dùng để giải thích một thuật ngữ)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "机器": {
+   "w": "机器",
+   "p": "jīqì",
+   "hv": "cơ khí",
+   "pos": "名",
+   "en": "machine",
+   "vn": "máy, máy móc (ở bài này: máy quẹt thẻ POS)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "存量": {
+   "w": "存量",
+   "p": "cúnliàng",
+   "hv": "tồn lượng",
+   "pos": "名",
+   "en": "existing stock (vs. new increments)",
+   "vn": "phần hiện có, số tồn (đối lập với 新增/增量): 存量商户 = merchant đang có; 存量贷款 = dư nợ hiện hữu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "头部": {
+   "w": "头部",
+   "p": "tóubù",
+   "hv": "đầu bộ",
+   "pos": "名",
+   "en": "leading (players), top-tier",
+   "vn": "nhóm dẫn đầu, top đầu ngành: 头部机构 = các tổ chức hàng đầu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "回应": {
+   "w": "回应",
+   "p": "huíyìng",
+   "hv": "hồi ứng",
+   "pos": "动",
+   "en": "to respond (to)",
+   "vn": "phản hồi, trả lời (một câu hỏi, tin đồn): 银联回应说… = UnionPay phản hồi rằng…",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "整改": {
+   "w": "整改",
+   "p": "zhěnggǎi",
+   "hv": "chỉnh cải",
+   "pos": "动",
+   "en": "to rectify, to make corrective changes",
+   "vn": "chấn chỉnh, khắc phục sai phạm theo yêu cầu của cơ quan quản lý: 全面整改 = chấn chỉnh toàn diện",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "名单": {
+   "w": "名单",
+   "p": "míngdān",
+   "hv": "danh đơn",
+   "pos": "名",
+   "en": "list (of names)",
+   "vn": "danh sách (tên): 名单上的公司 = công ty có tên trong danh sách",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "执照": {
+   "w": "执照",
+   "p": "zhízhào",
+   "hv": "chấp chiếu",
+   "pos": "名",
+   "en": "license, permit",
+   "vn": "giấy phép: 营业执照 = giấy phép kinh doanh; 没有执照的个人 = cá nhân không có giấy phép",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "扫码": {
+   "w": "扫码",
+   "p": "sǎomǎ",
+   "hv": "tảo mã",
+   "pos": "动",
+   "en": "to scan a (QR) code",
+   "vn": "quét mã (QR): 扫码收钱 = thu tiền bằng quét mã",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  },
+  "投诉": {
+   "w": "投诉",
+   "p": "tóusù",
+   "hv": "đầu tố",
+   "pos": "名",
+   "en": "complaint",
+   "vn": "khiếu nại, phàn nàn (của khách hàng): 几千条投诉 = mấy nghìn lượt khiếu nại",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261208"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "安卓",
+   "title": "持续强化收单市场合规导向，15家支付机构被停新整改",
+   "date": "2026-12-07",
+   "url": "https://www.yicai.com/news/103471508.html",
+   "accessed": "2026-12-08"
+  },
+  {
+   "role": "secondary",
+   "outlet": "21世纪经济报道（据上证报中国证券网）",
+   "author": "未署名（页面未能直接访问，经搜索摘要核对：15家、拉卡拉、15至30天、存量与条码支付不受影响、王蓬博观点）",
+   "title": "15家支付机构被暂停新增银行卡收单商户入网",
+   "date": "2026-12-04",
+   "url": "https://m.sfccn.com/2026/12-4/xNMDE0MDZfMjMyODAxNA.html",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261208",
+  "book": 4,
+  "no": 53,
+  "date": "2026-12-08",
+  "seq": 95,
+  "title": "15家支付机构暂停新增商户",
+  "py": "15jiāzhīfùjīgòuzàntíngxīnzēngshānghù",
+  "en": "15 payment firms barred from onboarding new merchants",
+  "vn": "15 tổ chức thanh toán bị tạm dừng nhận thêm merchant mới",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "最近",
+        "p": "zuìjìn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "core"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "传",
+        "p": "chuán",
+        "k": "extra"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "消息",
+        "p": "xiāoxí",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "15",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "core"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "暂停",
+        "p": "zàntíng",
+        "k": "core"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "卡",
+        "p": "kǎ",
+        "k": "extra"
+       },
+       {
+        "w": "收单",
+        "p": "shōudān",
+        "k": "core"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "新增",
+        "p": "xīnzēng",
+        "k": "core"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "15",
+        "k": "plain"
+       },
+       {
+        "w": "天",
+        "p": "tiān",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "30",
+        "k": "plain"
+       },
+       {
+        "w": "天",
+        "p": "tiān",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "其中",
+        "p": "qízhōng",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "拉卡拉",
+        "p": "Lākǎlā",
+        "k": "name"
+       },
+       {
+        "w": "这样",
+        "p": "zhè yàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "头部",
+        "p": "tóubù",
+        "k": "core"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "所谓",
+        "p": "suǒwèi",
+        "k": "core"
+       },
+       {
+        "w": "收单",
+        "p": "shōudān",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "机器",
+        "p": "jīqì",
+        "k": "core"
+       },
+       {
+        "w": "收",
+        "p": "shōu",
+        "k": "extra"
+       },
+       {
+        "w": "顾客",
+        "p": "gùkè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "卡",
+        "p": "kǎ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "core"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "结算",
+        "p": "jiésuàn",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "存量",
+        "p": "cúnliàng",
+        "k": "core"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "受",
+        "p": "shòu",
+        "k": "extra"
+       },
+       {
+        "w": "影响",
+        "p": "yǐngxiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "为",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "件",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "问",
+        "p": "wèn",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "中国银联",
+        "p": "Zhōngguó Yínlián",
+        "k": "name"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "银联",
+        "p": "Yínlián",
+        "k": "name"
+       },
+       {
+        "w": "回应",
+        "p": "huíyìng",
+        "k": "core"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "发现",
+        "p": "fāxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "违规",
+        "p": "wéiguī",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "按照",
+        "p": "ànzhào",
+        "k": "extra"
+       },
+       {
+        "w": "规定",
+        "p": "guīdìng",
+        "k": "extra"
+       },
+       {
+        "w": "处理",
+        "p": "chǔlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "并",
+        "p": "bìng",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "求",
+        "p": "qiú",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "全面",
+        "p": "quánmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "整改",
+        "p": "zhěnggǎi",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "名单",
+        "p": "míngdān",
+        "k": "core"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "core"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "收到",
+        "p": "shōudào",
+        "k": "extra"
+       },
+       {
+        "w": "正式",
+        "p": "zhèngshì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "通知",
+        "p": "tōngzhī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "位",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "core"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "停",
+        "p": "tíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "小微",
+        "p": "xiǎowēi",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "执照",
+        "p": "zhízhào",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "个人",
+        "p": "gèrén",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "办",
+        "p": "bàn",
+        "k": "extra"
+       },
+       {
+        "w": "手续",
+        "p": "shǒuxù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "但是",
+        "p": "dànshì",
+        "k": "extra"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "刷卡",
+        "p": "shuākǎ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "扫码",
+        "p": "sǎomǎ",
+        "k": "core"
+       },
+       {
+        "w": "收",
+        "p": "shōu",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这样",
+        "p": "zhè yàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "停",
+        "p": "tíng",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "整改",
+        "p": "zhěnggǎi",
+        "k": "core"
+       },
+       {
+        "w": "并",
+        "p": "bìng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "少",
+        "p": "shǎo",
+        "k": "extra"
+       },
+       {
+        "w": "见",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2025",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "7",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "core"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "停",
+        "p": "tíng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "90",
+        "k": "plain"
+       },
+       {
+        "w": "天",
+        "p": "tiān",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "又",
+        "p": "yòu",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "头部",
+        "p": "tóubù",
+        "k": "core"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "大家",
+        "p": "dàjiā",
+        "k": "extra"
+       },
+       {
+        "w": "特别",
+        "p": "tèbié",
+        "k": "extra"
+       },
+       {
+        "w": "关心",
+        "p": "guānxīn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "按照",
+        "p": "ànzhào",
+        "k": "extra"
+       },
+       {
+        "w": "央行",
+        "p": "yāngháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "259",
+        "k": "plain"
+       },
+       {
+        "w": "号",
+        "p": "hào",
+        "k": "extra"
+       },
+       {
+        "w": "文",
+        "p": "wén",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "台",
+        "p": "(Tái) jīn",
+        "k": "extra"
+       },
+       {
+        "w": "刷卡",
+        "p": "shuākǎ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "机器",
+        "p": "jīqì",
+        "k": "core"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "应",
+        "p": "yīng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "信息",
+        "p": "xìnxī",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "随便",
+        "p": "suíbiàn",
+        "k": "extra"
+       },
+       {
+        "w": "改",
+        "p": "gǎi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "件",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "跟",
+        "p": "gēn",
+        "k": "extra"
+       },
+       {
+        "w": "鲲鹏支付",
+        "p": "Kūnpéng Zhīfù",
+        "k": "name"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "发现",
+        "p": "fāxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "鲲鹏支付",
+        "p": "Kūnpéng Zhīfù",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "结算",
+        "p": "jiésuàn",
+        "k": "extra"
+       },
+       {
+        "w": "延迟",
+        "p": "yánchí",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "网上",
+        "p": "wǎngshàng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "千",
+        "p": "qiān",
+        "k": "extra"
+       },
+       {
+        "w": "条",
+        "p": "tiáo",
+        "k": "extra"
+       },
+       {
+        "w": "投诉",
+        "p": "tóusù",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "半",
+        "p": "bàn",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "才",
+        "p": "cái",
+        "k": "extra"
+       },
+       {
+        "w": "慢",
+        "p": "màn",
+        "k": "extra"
+       },
+       {
+        "w": "慢",
+        "p": "màn",
+        "k": "extra"
+       },
+       {
+        "w": "收到",
+        "p": "shōudào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "分析师",
+        "p": "fēnxīshī",
+        "k": "extra"
+       },
+       {
+        "w": "王蓬博",
+        "p": "Wáng Péngbó",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "短期",
+        "p": "duǎnqī",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一些",
+        "p": "yìxiē",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "找",
+        "p": "zhǎo",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "速度",
+        "p": "sùdù",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "慢",
+        "p": "màn",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "长期",
+        "p": "chángqī",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "让",
+        "p": "ràng",
+        "k": "extra"
+       },
+       {
+        "w": "收单",
+        "p": "shōudān",
+        "k": "core"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "合规",
+        "p": "héguī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "收单",
+        "p": "shōudān",
+        "k": "core"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "靠",
+        "p": "kào",
+        "k": "extra"
+       },
+       {
+        "w": "刷卡",
+        "p": "shuākǎ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "手续费",
+        "p": "shǒuxùfèi",
+        "k": "extra"
+       },
+       {
+        "w": "赚",
+        "p": "zhuàn",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "应该",
+        "p": "yīnggāi",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "账",
+        "p": "zhàng",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "会员",
+        "p": "huìyuán",
+        "k": "extra"
+       },
+       {
+        "w": "这样",
+        "p": "zhè yàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "或者",
+        "p": "huòzhě",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "跨境",
+        "p": "kuàjìng",
+        "k": "extra"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "找",
+        "p": "zhǎo",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 所谓A，就是B — cái gọi là A, tức là B",
+    "b": [
+     "Cách dùng:",
+     "所谓 + thuật ngữ，就是 + lời giải thích: dùng để định nghĩa một từ chuyên môn ngay trong bài. Báo kinh tế rất hay dùng khi gặp thuật ngữ khó (收单, 存量, 杠杆…). 所谓 đứng đầu câu, 就是 mở phần giải thích.",
+     "所谓收单，就是商户用机器收顾客的银行卡，支付机构再把钱结算给商户。",
+     "Suǒwèi shōudān, jiù shì shānghù yòng jīqì shōu gùkè de yínhángkǎ, zhīfù jīgòu zài bǎ qián jiésuàn gěi shānghù.",
+     "Cái gọi là “thu đơn” (acquiring), tức là merchant dùng máy nhận thẻ ngân hàng của khách, rồi tổ chức thanh toán kết toán tiền cho merchant."
+    ]
+   },
+   {
+    "h": "II. A不受影响 — A không bị ảnh hưởng",
+    "b": [
+     "Cách dùng:",
+     "Chủ thể + 不受影响 / 受到影响 / 受…的影响: 受 = chịu, nhận. Thông cáo và tin tức hay dùng để khoanh vùng tác động: phần nào bị, phần nào không. Đi cặp tự nhiên với 存量 / 新增: cái mới bị chặn, cái đang có không bị ảnh hưởng.",
+     "已经在用的存量商户不受影响。",
+     "Yǐjīng zài yòng de cúnliàng shānghù bú shòu yǐngxiǎng.",
+     "Các merchant hiện hữu đang dùng thì không bị ảnh hưởng."
+    ]
+   },
+   {
+    "h": "III. 短期看…；长期看… — xét ngắn hạn…; xét dài hạn…",
+    "b": [
+     "Cách dùng:",
+     "短期看 + tác động trước mắt；长期看 + tác động lâu dài: khung câu quen thuộc của nhà phân tích để cân hai mặt của một chính sách. 看 ở đây = xét, nhìn từ góc độ. Thường vế ngắn hạn là cái giá, vế dài hạn là lợi ích.",
+     "分析师王蓬博认为，短期看，一些机构找新商户的速度会放慢；长期看，这能让收单行业更合规。",
+     "Fēnxīshī Wáng Péngbó rènwéi, duǎnqī kàn, yìxiē jīgòu zhǎo xīn shānghù de sùdù huì fàngmàn; chángqī kàn, zhè néng ràng shōudān hángyè gèng héguī.",
+     "Nhà phân tích Vương Bồng Bác cho rằng: xét ngắn hạn, tốc độ tìm merchant mới của một số tổ chức sẽ chậm lại; xét dài hạn, việc này giúp ngành acquiring tuân thủ hơn."
+    ]
+   }
+  ],
+  "vocab": [
+   "支付",
+   "收单",
+   "暂停",
+   "新增",
+   "所谓",
+   "机器",
+   "存量",
+   "头部",
+   "回应",
+   "整改",
+   "名单",
+   "执照",
+   "扫码",
+   "投诉"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "安卓",
+    "title": "持续强化收单市场合规导向，15家支付机构被停新整改",
+    "date": "2026-12-07",
+    "url": "https://www.yicai.com/news/103471508.html",
+    "accessed": "2026-12-08"
+   },
+   {
+    "role": "secondary",
+    "outlet": "21世纪经济报道（据上证报中国证券网）",
+    "author": "未署名（页面未能直接访问，经搜索摘要核对：15家、拉卡拉、15至30天、存量与条码支付不受影响、王蓬博观点）",
+    "title": "15家支付机构被暂停新增银行卡收单商户入网",
+    "date": "2026-12-04",
+    "url": "https://m.sfccn.com/2026/12-4/xNMDE0MDZfMjMyODAxNA.html",
+    "accessed": "2026-12-08"
+   }
+  ]
+ }
+}
