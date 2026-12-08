@@ -1,0 +1,2125 @@
+{
+ "date": "2026-12-09",
+ "id": "N-20261209",
+ "draft": {
+  "title": "芯片拉动出口：11月又涨30%",
+  "vn": "Chip kéo xuất khẩu: tháng 11 lại tăng 30%",
+  "en": "Chips pull China's exports: up 30% again in November",
+  "paras": [
+   "12月8日，海关总署公布了11月的外贸数据。按美元计算，11月中国出口4297.3亿美元，同比增长30.2%。这个增速比10月的35.2%低了5个百分点，不过还是在30%以上的高位。前11个月，中国出口同比增长23.4%。",
+   "出口增长主要还是靠人工智能。全世界都在建数据中心，需要很多芯片和电脑设备。11月，集成电路，也就是芯片，出口金额同比增长122.1%；电脑等设备和零部件增长82.3%。据银河宏观计算，这两种产品拉动出口增长11.1个百分点。",
+   "不过，金额涨得快，不一定是卖得多。芯片出口的数量只比去年多了一点，金额的增长主要来自价格上涨。",
+   "为什么11月的增速比10月低？东方金诚的分析师冯琳认为，主要原因是去年同期的基数高了。基数就是用来比较的去年的数字。去年的数字越大，今年的同比增速就越难做高。",
+   "汽车也是一个亮点。11月，汽车出口金额同比增长52.0%。从12月起，欧盟对从中国进口的混合动力汽车有了配额，所以一些汽车公司在11月抢着出口。同一个月，中国对美国的出口也增长了40.2%。",
+   "明年会怎么样？冯琳提醒，美国的半导体指数跟中国的芯片出口关系很大，它的变化常常早4个月左右。现在这个指数已经涨得没有以前快了，所以2027年芯片出口的增速可能会很快下来。不过，芯片公司纳芯微的王升杨对第一财经说，公司跟人工智能有关的订单已经排到了半年以后。"
+  ],
+  "points": [
+   {
+    "h": "I. A比B低了X个百分点 — A thấp hơn B X điểm phần trăm",
+    "b": [
+     "Cách dùng:",
+     "So sánh hai tỉ lệ (%) thì dùng 个百分点 (điểm phần trăm), không dùng %. 比…高/低了 + số + 个百分点. Câu sau thường bổ sung bằng 不过/但是 để nói mặt còn lại.",
+     "这个增速比10月的35.2%低了5个百分点，不过还是在30%以上的高位。",
+     "Zhège zēngsù bǐ shí yuè de bǎi fēn zhī sānshíwǔ diǎn èr dī le wǔ ge bǎifēndiǎn, búguò háishi zài bǎi fēn zhī sānshí yǐshàng de gāowèi.",
+     "Tốc độ tăng này thấp hơn mức 35,2% của tháng 10 là 5 điểm phần trăm, nhưng vẫn ở vùng cao trên 30%."
+    ]
+   },
+   {
+    "h": "II. A，也就是B — A, tức là B",
+    "b": [
+     "Cách dùng:",
+     "Đặt 也就是 + cách nói dễ hiểu ngay sau một thuật ngữ chính thức để giải thích. Báo kinh tế dùng khi tên trong số liệu (集成电路) khác tên thường ngày (芯片).",
+     "11月，集成电路，也就是芯片，出口金额同比增长122.1%。",
+     "Shíyī yuè, jíchéng diànlù, yě jiù shì xīnpiàn, chūkǒu jīn'é tóngbǐ zēngzhǎng bǎi fēn zhī yìbǎi èrshí'èr diǎn yī.",
+     "Tháng 11, mạch tích hợp, tức là chip, có kim ngạch xuất khẩu tăng 122,1% so với cùng kỳ."
+    ]
+   },
+   {
+    "h": "III. 越A，就越B — càng A thì càng B",
+    "b": [
+     "Cách dùng:",
+     "越 + điều kiện，就越 + kết quả: diễn tả hai thứ thay đổi cùng chiều. Ở đây dùng để giải thích hiệu ứng 基数 (mức nền): nền năm trước càng cao, tăng trưởng 同比 năm nay càng khó cao.",
+     "去年的数字越大，今年的同比增速就越难做高。",
+     "Qùnián de shùzì yuè dà, jīnnián de tóngbǐ zēngsù jiù yuè nán zuò gāo.",
+     "Con số năm ngoái càng lớn thì tốc độ tăng so với cùng kỳ năm nay càng khó đẩy lên cao."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "海关总署": {
+   "w": "海关总署",
+   "p": "Hǎiguān Zǒngshǔ",
+   "hv": "Hải Quan Tổng Thự",
+   "note": "Tổng cục Hải quan Trung Quốc (GACC) — nơi công bố số liệu xuất nhập khẩu hằng tháng"
+  },
+  "银河宏观": {
+   "w": "银河宏观",
+   "p": "Yínhé Hóngguān",
+   "hv": "Ngân Hà Hoằng Quan",
+   "note": "nhóm nghiên cứu kinh tế vĩ mô của Chứng khoán Ngân Hà (中国银河证券)"
+  },
+  "东方金诚": {
+   "w": "东方金诚",
+   "p": "Dōngfāng Jīnchéng",
+   "hv": "Đông Phương Kim Thành",
+   "note": "Golden Credit Rating — công ty xếp hạng tín nhiệm của Trung Quốc"
+  },
+  "冯琳": {
+   "w": "冯琳",
+   "p": "Féng Lín",
+   "hv": "Phùng Lâm",
+   "note": "Phùng Lâm — giám đốc điều hành bộ phận nghiên cứu của 东方金诚"
+  },
+  "欧盟": {
+   "w": "欧盟",
+   "p": "Ōuméng",
+   "hv": "Âu Minh",
+   "note": "Liên minh châu Âu (EU)"
+  },
+  "纳芯微": {
+   "w": "纳芯微",
+   "p": "Nàxīnwēi",
+   "hv": "Nạp Tâm Vi",
+   "note": "Novosense — công ty chip analog của Trung Quốc"
+  },
+  "王升杨": {
+   "w": "王升杨",
+   "p": "Wáng Shēngyáng",
+   "hv": "Vương Thăng Dương",
+   "note": "Vương Thăng Dương — đồng sáng lập, chủ tịch kiêm CEO của 纳芯微"
+  }
+ },
+ "dict": {
+  "高位": {
+   "w": "高位",
+   "p": "gāowèi",
+   "hv": "cao vị",
+   "pos": "名",
+   "en": "high level",
+   "vn": "mức cao, vùng cao: 保持在高位 = giữ ở mức cao; 高位回落 = giảm từ mức cao",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "集成电路": {
+   "w": "集成电路",
+   "p": "jíchéng diànlù",
+   "hv": "tập thành điện lộ",
+   "pos": "名",
+   "en": "integrated circuit (IC)",
+   "vn": "mạch tích hợp (IC) — cách gọi chính thức của chip trong số liệu hải quan, thống kê",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "拉动": {
+   "w": "拉动",
+   "p": "lādòng",
+   "hv": "lạp động",
+   "pos": "动",
+   "en": "to drive, to boost (growth)",
+   "vn": "kéo, thúc đẩy (tăng trưởng): 拉动出口增长X个百分点 = đóng góp X điểm % vào tăng trưởng xuất khẩu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "数量": {
+   "w": "数量",
+   "p": "shùliàng",
+   "hv": "số lượng",
+   "pos": "名",
+   "en": "quantity, volume",
+   "vn": "số lượng, sản lượng (đối lập với 金额 = giá trị tiền)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "基数": {
+   "w": "基数",
+   "p": "jīshù",
+   "hv": "cơ số",
+   "pos": "名",
+   "en": "base (for comparison)",
+   "vn": "mức nền, gốc so sánh: 基数高 = nền so sánh cao → tăng trưởng 同比 khó cao",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "进口": {
+   "w": "进口",
+   "p": "jìnkǒu",
+   "hv": "tiến khẩu",
+   "pos": "动",
+   "en": "to import; import",
+   "vn": "nhập khẩu (đối lập với 出口 = xuất khẩu)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "混合动力": {
+   "w": "混合动力",
+   "p": "hùnhé dònglì",
+   "hv": "hỗn hợp động lực",
+   "pos": "名",
+   "en": "hybrid (power)",
+   "vn": "hybrid, động cơ lai: 混合动力汽车 = xe hybrid (gọi tắt 混动)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "配额": {
+   "w": "配额",
+   "p": "pèi'é",
+   "hv": "phối ngạch",
+   "pos": "名",
+   "en": "quota",
+   "vn": "hạn ngạch, quota: 进口配额 = hạn ngạch nhập khẩu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  },
+  "半导体": {
+   "w": "半导体",
+   "p": "bàndǎotǐ",
+   "hv": "bán đạo thể",
+   "pos": "名",
+   "en": "semiconductor",
+   "vn": "chất bán dẫn, ngành bán dẫn: 半导体指数 = chỉ số cổ phiếu bán dẫn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261209"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "缪琦",
+   "title": "中国11月出口再涨30%，“AI投资热”还将带动多久？",
+   "date": "2026-12-08",
+   "url": "https://www.yicai.com/news/103473567.html",
+   "accessed": "2026-12-09"
+  },
+  {
+   "role": "secondary",
+   "outlet": "澎湃新闻",
+   "author": "澎湃新闻",
+   "title": "分析｜11月外贸数据出炉：进出口双高增，AI与能源产品为主要拉动力",
+   "date": "2026-12-08",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34654984",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261209",
+  "book": 4,
+  "no": 54,
+  "date": "2026-12-09",
+  "seq": 96,
+  "title": "芯片拉动出口：11月又涨30%",
+  "py": "xīnpiànlādòngchūkǒu：11yuèyòuzhǎng30%",
+  "en": "Chips pull China's exports: up 30% again in November",
+  "vn": "Chip kéo xuất khẩu: tháng 11 lại tăng 30%",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "8",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "海关总署",
+        "p": "Hǎiguān Zǒngshǔ",
+        "k": "name"
+       },
+       {
+        "w": "公布",
+        "p": "gōngbù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "外贸",
+        "p": "wàimào",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "按",
+        "p": "àn",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "计算",
+        "p": "jìsuàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "4297",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "30",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "2%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "增速",
+        "p": "zēngsù",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "35",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "2%",
+        "k": "plain"
+       },
+       {
+        "w": "低",
+        "p": "dī",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "百分点",
+        "p": "bǎifēndiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "30%",
+        "k": "plain"
+       },
+       {
+        "w": "以上",
+        "p": "yǐshàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "高位",
+        "p": "gāowèi",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "前",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "23",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "4%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "靠",
+        "p": "kào",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "世界",
+        "p": "shìjiè",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "建",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "需要",
+        "p": "xūyào",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "电",
+        "p": "diàn",
+        "k": "extra"
+       },
+       {
+        "w": "脑",
+        "p": "nǎo",
+        "k": "extra"
+       },
+       {
+        "w": "设备",
+        "p": "shèbèi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "集成电路",
+        "p": "jíchéng diànlù",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "金额",
+        "p": "jīn'é",
+        "k": "extra"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "122",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "1%",
+        "k": "plain"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "电",
+        "p": "diàn",
+        "k": "extra"
+       },
+       {
+        "w": "脑",
+        "p": "nǎo",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "设备",
+        "p": "shèbèi",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "零部件",
+        "p": "língbùjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "82",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "3%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "银河宏观",
+        "p": "Yínhé Hóngguān",
+        "k": "name"
+       },
+       {
+        "w": "计算",
+        "p": "jìsuàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "拉动",
+        "p": "lādòng",
+        "k": "core"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "百分点",
+        "p": "bǎifēndiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "金额",
+        "p": "jīn'é",
+        "k": "extra"
+       },
+       {
+        "w": "涨",
+        "p": "zhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "一定",
+        "p": "yídìng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "数量",
+        "p": "shùliàng",
+        "k": "core"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "去年",
+        "p": "qùnián",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一点",
+        "p": "yīdiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "金额",
+        "p": "jīn'é",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "来自",
+        "p": "láizì",
+        "k": "extra"
+       },
+       {
+        "w": "价格",
+        "p": "jiàgé",
+        "k": "extra"
+       },
+       {
+        "w": "上涨",
+        "p": "shàngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "为什么",
+        "p": "wèishénme",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "增速",
+        "p": "zēngsù",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "低",
+        "p": "dī",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "东方金诚",
+        "p": "Dōngfāng Jīnchéng",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "分析师",
+        "p": "fēnxīshī",
+        "k": "extra"
+       },
+       {
+        "w": "冯琳",
+        "p": "Féng Lín",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "原因",
+        "p": "yuányīn",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "去年",
+        "p": "qùnián",
+        "k": "extra"
+       },
+       {
+        "w": "同期",
+        "p": "tóngqī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "基数",
+        "p": "jīshù",
+        "k": "core"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "基数",
+        "p": "jīshù",
+        "k": "core"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "比较",
+        "p": "bǐjiào",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "去年",
+        "p": "qùnián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "数字",
+        "p": "shùzì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "去年",
+        "p": "qùnián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "数字",
+        "p": "shùzì",
+        "k": "extra"
+       },
+       {
+        "w": "越",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增速",
+        "p": "zēngsù",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "越",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "难",
+        "p": "nán",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "汽车",
+        "p": "qìchē",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "亮",
+        "p": "liàng",
+        "k": "extra"
+       },
+       {
+        "w": "点",
+        "p": "diǎn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "汽车",
+        "p": "qìchē",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "金额",
+        "p": "jīn'é",
+        "k": "extra"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "52",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "0%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "起",
+        "p": "qǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "欧盟",
+        "p": "Ōuméng",
+        "k": "name"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "进口",
+        "p": "jìnkǒu",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "混合动力",
+        "p": "hùnhé dònglì",
+        "k": "core"
+       },
+       {
+        "w": "汽车",
+        "p": "qìchē",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "配额",
+        "p": "pèi'é",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "一些",
+        "p": "yìxiē",
+        "k": "extra"
+       },
+       {
+        "w": "汽车",
+        "p": "qìchē",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "抢",
+        "p": "qiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "着",
+        "p": "zhe",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "美国",
+        "p": "Měiguó",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "40",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "2%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "明年",
+        "p": "míngnián",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "怎么样",
+        "p": "zěnmeyàng",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "冯琳",
+        "p": "Féng Lín",
+        "k": "name"
+       },
+       {
+        "w": "提醒",
+        "p": "tíxǐng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "美国",
+        "p": "Měiguó",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "半导体",
+        "p": "bàndǎotǐ",
+        "k": "core"
+       },
+       {
+        "w": "指数",
+        "p": "zhǐshù",
+        "k": "extra"
+       },
+       {
+        "w": "跟",
+        "p": "gēn",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "关系",
+        "p": "guānxi",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "变化",
+        "p": "biànhuà",
+        "k": "extra"
+       },
+       {
+        "w": "常",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "常",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "早",
+        "p": "zǎo",
+        "k": "extra"
+       },
+       {
+        "w": "4",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "左右",
+        "p": "zuǒyòu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "指数",
+        "p": "zhǐshù",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "涨",
+        "p": "zhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "2027",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "出口",
+        "p": "chūkǒu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "增速",
+        "p": "zēngsù",
+        "k": "extra"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "纳芯微",
+        "p": "Nàxīnwēi",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "王升杨",
+        "p": "Wáng Shēngyáng",
+        "k": "name"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "跟",
+        "p": "gēn",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "订单",
+        "p": "dìngdān",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "排",
+        "p": "pái",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "半",
+        "p": "bàn",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. A比B低了X个百分点 — A thấp hơn B X điểm phần trăm",
+    "b": [
+     "Cách dùng:",
+     "So sánh hai tỉ lệ (%) thì dùng 个百分点 (điểm phần trăm), không dùng %. 比…高/低了 + số + 个百分点. Câu sau thường bổ sung bằng 不过/但是 để nói mặt còn lại.",
+     "这个增速比10月的35.2%低了5个百分点，不过还是在30%以上的高位。",
+     "Zhège zēngsù bǐ shí yuè de bǎi fēn zhī sānshíwǔ diǎn èr dī le wǔ ge bǎifēndiǎn, búguò háishi zài bǎi fēn zhī sānshí yǐshàng de gāowèi.",
+     "Tốc độ tăng này thấp hơn mức 35,2% của tháng 10 là 5 điểm phần trăm, nhưng vẫn ở vùng cao trên 30%."
+    ]
+   },
+   {
+    "h": "II. A，也就是B — A, tức là B",
+    "b": [
+     "Cách dùng:",
+     "Đặt 也就是 + cách nói dễ hiểu ngay sau một thuật ngữ chính thức để giải thích. Báo kinh tế dùng khi tên trong số liệu (集成电路) khác tên thường ngày (芯片).",
+     "11月，集成电路，也就是芯片，出口金额同比增长122.1%。",
+     "Shíyī yuè, jíchéng diànlù, yě jiù shì xīnpiàn, chūkǒu jīn'é tóngbǐ zēngzhǎng bǎi fēn zhī yìbǎi èrshí'èr diǎn yī.",
+     "Tháng 11, mạch tích hợp, tức là chip, có kim ngạch xuất khẩu tăng 122,1% so với cùng kỳ."
+    ]
+   },
+   {
+    "h": "III. 越A，就越B — càng A thì càng B",
+    "b": [
+     "Cách dùng:",
+     "越 + điều kiện，就越 + kết quả: diễn tả hai thứ thay đổi cùng chiều. Ở đây dùng để giải thích hiệu ứng 基数 (mức nền): nền năm trước càng cao, tăng trưởng 同比 năm nay càng khó cao.",
+     "去年的数字越大，今年的同比增速就越难做高。",
+     "Qùnián de shùzì yuè dà, jīnnián de tóngbǐ zēngsù jiù yuè nán zuò gāo.",
+     "Con số năm ngoái càng lớn thì tốc độ tăng so với cùng kỳ năm nay càng khó đẩy lên cao."
+    ]
+   }
+  ],
+  "vocab": [
+   "高位",
+   "集成电路",
+   "拉动",
+   "数量",
+   "基数",
+   "进口",
+   "混合动力",
+   "配额",
+   "半导体"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "缪琦",
+    "title": "中国11月出口再涨30%，“AI投资热”还将带动多久？",
+    "date": "2026-12-08",
+    "url": "https://www.yicai.com/news/103473567.html",
+    "accessed": "2026-12-09"
+   },
+   {
+    "role": "secondary",
+    "outlet": "澎湃新闻",
+    "author": "澎湃新闻",
+    "title": "分析｜11月外贸数据出炉：进出口双高增，AI与能源产品为主要拉动力",
+    "date": "2026-12-08",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34654984",
+    "accessed": "2026-12-09"
+   }
+  ]
+ }
+}

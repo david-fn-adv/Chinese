@@ -48,6 +48,7 @@ CHARS_EXT = """
 码:mã 延:diên 毫:hào 秒:miểu 梯:thê 署:thự 昇:thăng 腾:đằng 贝:bối 壳:xác
 柴:sài 互:hỗ
 伙:hỏa 抢:thưởng
+混:hỗn 导:đạo 盟:minh 纳:nạp 冯:phùng 琳:lâm 宏:hoằng
 闫:diêm 俊:tuấn
 """
 
