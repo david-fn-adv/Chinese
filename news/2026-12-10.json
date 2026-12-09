@@ -1,0 +1,2080 @@
+{
+ "date": "2026-12-10",
+ "id": "N-20261210",
+ "draft": {
+  "title": "阿里成立企业AI事业部",
+  "vn": "Alibaba lập khối AI doanh nghiệp: gom bốn đội về một mối",
+  "en": "Alibaba sets up an Enterprise AI business unit",
+  "paras": [
+   "12月9日，阿里巴巴宣布成立“企业AI事业部”，客户主要是企业。阿里把四个团队整合到了一起：千问办公、钉钉、Qoder和瓴羊。以前，它们各做各的产品；以后，它们要一起给企业客户做统一的AI产品和服务。",
+   "新事业部的负责人是陈宇森。他1992年出生，今年6月开始当钉钉的CEO。在新的安排里，丁宇和朋新宇都向陈宇森汇报。丁宇负责千问办公和Qoder的产品研发，在技术方面还要向阿里的CTO吴泽明汇报；朋新宇要为新事业部建一个技术服务团队。",
+   "这四个产品做的事情不一样。千问办公是用AI帮人办公的产品，Qoder是用AI写代码的工具，瓴羊做企业数据服务，钉钉是很多中国公司在用的办公软件。",
+   "为什么要整合？阿里认为，大模型写代码和做智能体的能力有了很大的突破，以前一个软件只做一件事的样子会有很大的变化。企业的工作流程，也会由很多个智能体一起来完成。",
+   "丁宇最近说，企业大规模用AI的速度，比AI能力发展的速度慢很多。他认为，问题不是让每个员工多用一个AI工具，而是要让工具和智能体为同一项任务一起工作。企业愿意花钱，看的是整个组织的效率有没有提高。",
+   "前一天，字节跳动也调整了自己的组织。不过，四个产品放进一个部门以后，能不能在客户的流程里真正合作起来，还要再看。"
+  ],
+  "points": [
+   {
+    "h": "I. 把A整合到一起 — gom A lại thành một khối",
+    "b": [
+     "Cách dùng:",
+     "把 + tân ngữ + 整合到(了)一起: đưa nhiều đơn vị/sản phẩm về chung một khối. Câu sau thường liệt kê bằng dấu hai chấm và dấu 、.",
+     "阿里把四个团队整合到了一起：千问办公、钉钉、Qoder和瓴羊。",
+     "Ālǐ bǎ sì ge tuánduì zhěnghé dào le yìqǐ: Qiānwèn Bàngōng, Dīngding, Qoder hé Língyáng.",
+     "Alibaba gom bốn đội lại với nhau: Qwen Office, DingTalk, Qoder và Lingyang."
+    ]
+   },
+   {
+    "h": "II. A向B汇报 — A báo cáo cho B",
+    "b": [
+     "Cách dùng:",
+     "向 + cấp trên + 汇报: chỉ quan hệ báo cáo trong sơ đồ tổ chức. Tin nhân sự dùng cấu trúc này để nói ai là sếp trực tiếp của ai.",
+     "在新的安排里，丁宇和朋新宇都向陈宇森汇报。",
+     "Zài xīn de ānpái lǐ, Dīng Yǔ hé Péng Xīnyǔ dōu xiàng Chén Yǔsēn huìbào.",
+     "Theo sắp xếp mới, Đinh Vũ và Bằng Tân Vũ đều báo cáo cho Trần Vũ Sâm."
+    ]
+   },
+   {
+    "h": "III. 不是A，而是B — không phải A, mà là B",
+    "b": [
+     "Cách dùng:",
+     "Phủ định một cách hiểu phổ biến (A) rồi nêu điều thật sự quan trọng (B). Hay gặp trong lời bình luận, phỏng vấn.",
+     "问题不是让每个员工多用一个AI工具，而是要让工具和智能体为同一项任务一起工作。",
+     "Wèntí bú shì ràng měi ge yuángōng duō yòng yí ge AI gōngjù, ér shì yào ràng gōngjù hé zhìnéngtǐ wèi tóng yí xiàng rènwu yìqǐ gōngzuò.",
+     "Vấn đề không phải là để mỗi nhân viên dùng thêm một công cụ AI, mà là làm cho công cụ và tác tử AI cùng làm việc cho một nhiệm vụ chung."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "阿里": {
+   "w": "阿里",
+   "p": "Ālǐ",
+   "hv": "A Lý",
+   "note": "cách gọi tắt của 阿里巴巴 (tập đoàn Alibaba)"
+  },
+  "千问办公": {
+   "w": "千问办公",
+   "p": "Qiānwèn Bàngōng",
+   "hv": "Thiên Vấn Biện Công",
+   "note": "Qwen Office — sản phẩm AI cho công việc văn phòng của Alibaba"
+  },
+  "钉钉": {
+   "w": "钉钉",
+   "p": "Dīngding",
+   "hv": "Đinh Đinh",
+   "note": "DingTalk — phần mềm văn phòng, nhắn tin công việc của Alibaba"
+  },
+  "瓴羊": {
+   "w": "瓴羊",
+   "p": "Língyáng",
+   "hv": "Linh Dương",
+   "note": "Lingyang — đơn vị dịch vụ dữ liệu doanh nghiệp thuộc Alibaba Cloud"
+  },
+  "陈宇森": {
+   "w": "陈宇森",
+   "p": "Chén Yǔsēn",
+   "hv": "Trần Vũ Sâm",
+   "note": "Trần Vũ Sâm — sinh năm 1992, CEO DingTalk từ 6/2026, phụ trách khối AI doanh nghiệp"
+  },
+  "丁宇": {
+   "w": "丁宇",
+   "p": "Dīng Yǔ",
+   "hv": "Đinh Vũ",
+   "note": "Đinh Vũ — chủ tịch dòng sản phẩm Qoder của Alibaba"
+  },
+  "朋新宇": {
+   "w": "朋新宇",
+   "p": "Péng Xīnyǔ",
+   "hv": "Bằng Tân Vũ",
+   "note": "Bằng Tân Vũ — CEO của 瓴羊 (Lingyang)"
+  },
+  "吴泽明": {
+   "w": "吴泽明",
+   "p": "Wú Zémíng",
+   "hv": "Ngô Trạch Minh",
+   "note": "Ngô Trạch Minh — CTO tập đoàn Alibaba"
+  }
+ },
+ "dict": {
+  "事业部": {
+   "w": "事业部",
+   "p": "shìyèbù",
+   "hv": "sự nghiệp bộ",
+   "pos": "名",
+   "en": "business unit, division",
+   "vn": "khối kinh doanh, bộ phận kinh doanh (business unit) trong tập đoàn lớn: 成立事业部 = lập khối kinh doanh",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "整合": {
+   "w": "整合",
+   "p": "zhěnghé",
+   "hv": "chỉnh hợp",
+   "pos": "动",
+   "en": "to integrate, to consolidate",
+   "vn": "hợp nhất, gom lại thành một khối: 把A和B整合到一起 = gom A và B lại với nhau",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "统一": {
+   "w": "统一",
+   "p": "tǒngyī",
+   "hv": "thống nhất",
+   "pos": "形",
+   "en": "unified; to unify",
+   "vn": "thống nhất, chung một mối: 统一的产品 = sản phẩm dùng chung một chuẩn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "汇报": {
+   "w": "汇报",
+   "p": "huìbào",
+   "hv": "hối báo",
+   "pos": "动",
+   "en": "to report (to a superior)",
+   "vn": "báo cáo lên cấp trên: A向B汇报 = A báo cáo cho B (B là cấp trên trực tiếp của A)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "办公": {
+   "w": "办公",
+   "p": "bàngōng",
+   "hv": "biện công",
+   "pos": "动",
+   "en": "to do office work",
+   "vn": "làm việc văn phòng: 办公软件 = phần mềm văn phòng; AI办公 = AI cho công việc văn phòng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "大模型": {
+   "w": "大模型",
+   "p": "dàmóxíng",
+   "hv": "đại mô hình",
+   "pos": "名",
+   "en": "large (AI) model, LLM",
+   "vn": "mô hình lớn, mô hình AI lớn (LLM)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "流程": {
+   "w": "流程",
+   "p": "liúchéng",
+   "hv": "lưu trình",
+   "pos": "名",
+   "en": "process, workflow",
+   "vn": "quy trình: 工作流程 = quy trình làm việc; 业务流程 = quy trình nghiệp vụ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "员工": {
+   "w": "员工",
+   "p": "yuángōng",
+   "hv": "viên công",
+   "pos": "名",
+   "en": "employee, staff",
+   "vn": "nhân viên",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "任务": {
+   "w": "任务",
+   "p": "rènwu",
+   "hv": "nhiệm vụ",
+   "pos": "名",
+   "en": "task",
+   "vn": "nhiệm vụ, đầu việc",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "部门": {
+   "w": "部门",
+   "p": "bùmén",
+   "hv": "bộ môn",
+   "pos": "名",
+   "en": "department",
+   "vn": "phòng ban, bộ phận",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  },
+  "向": {
+   "w": "向",
+   "p": "xiàng",
+   "hv": "hướng",
+   "pos": "介",
+   "en": "towards, to",
+   "vn": "hướng về, với (giới từ): 向B汇报 = báo cáo cho B; 向银行借钱 = vay tiền ngân hàng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261210"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "陈杨园",
+   "title": "阿里成立企业AI事业部，90后高管陈宇森再扩权",
+   "date": "2026-12-09",
+   "url": "https://www.yicai.com/news/103475178.html",
+   "accessed": "2026-12-10"
+  },
+  {
+   "role": "secondary",
+   "outlet": "澎湃新闻",
+   "author": "胡含嫣",
+   "title": "阿里成立企业AI事业部，陈宇森负责",
+   "date": "2026-12-09",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34659404",
+   "accessed": "2026-12-10"
+  },
+  {
+   "role": "secondary",
+   "outlet": "第一财经",
+   "author": "吕倩",
+   "title": "争夺机场广告牌，字节、阿里、腾讯“激战”企业办公",
+   "date": "2026-12-09",
+   "url": "https://www.yicai.com/news/103475296.html",
+   "accessed": "2026-12-10"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261210",
+  "book": 4,
+  "no": 55,
+  "date": "2026-12-10",
+  "seq": 97,
+  "title": "阿里成立企业AI事业部",
+  "py": "ālǐchénglìqǐyèAIshìyèbù",
+  "en": "Alibaba sets up an Enterprise AI business unit",
+  "vn": "Alibaba lập khối AI doanh nghiệp: gom bốn đội về một mối",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "9",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "阿里巴巴",
+        "p": "Ālǐbābā",
+        "k": "name"
+       },
+       {
+        "w": "宣布",
+        "p": "xuānbù",
+        "k": "extra"
+       },
+       {
+        "w": "成立",
+        "p": "chénglì",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "事业部",
+        "p": "shìyèbù",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "阿里",
+        "p": "Ālǐ",
+        "k": "name"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "团队",
+        "p": "tuánduì",
+        "k": "extra"
+       },
+       {
+        "w": "整合",
+        "p": "zhěnghé",
+        "k": "core"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "千问办公",
+        "p": "Qiānwèn Bàngōng",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "钉钉",
+        "p": "Dīngding",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "Qoder",
+        "k": "plain"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "瓴羊",
+        "p": "Língyáng",
+        "k": "name"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "各",
+        "p": "gè",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "各",
+        "p": "gè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "统一",
+        "p": "tǒngyī",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "事业部",
+        "p": "shìyèbù",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "负责",
+        "p": "fùzé",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "陈宇森",
+        "p": "Chén Yǔsēn",
+        "k": "name"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "1992",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "出生",
+        "p": "chūshēng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "6",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "当",
+        "p": "dāng",
+        "k": "extra"
+       },
+       {
+        "w": "钉钉",
+        "p": "Dīngding",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "CEO",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "安排",
+        "p": "ānpái",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "丁宇",
+        "p": "Dīng Yǔ",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "朋新宇",
+        "p": "Péng Xīnyǔ",
+        "k": "name"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "core"
+       },
+       {
+        "w": "陈宇森",
+        "p": "Chén Yǔsēn",
+        "k": "name"
+       },
+       {
+        "w": "汇报",
+        "p": "huìbào",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "丁宇",
+        "p": "Dīng Yǔ",
+        "k": "name"
+       },
+       {
+        "w": "负责",
+        "p": "fùzé",
+        "k": "extra"
+       },
+       {
+        "w": "千问办公",
+        "p": "Qiānwèn Bàngōng",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "Qoder",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "研发",
+        "p": "yánfā",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "core"
+       },
+       {
+        "w": "阿里",
+        "p": "Ālǐ",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "CTO",
+        "k": "plain"
+       },
+       {
+        "w": "吴泽明",
+        "p": "Wú Zémíng",
+        "k": "name"
+       },
+       {
+        "w": "汇报",
+        "p": "huìbào",
+        "k": "core"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "朋新宇",
+        "p": "Péng Xīnyǔ",
+        "k": "name"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "为",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "事业部",
+        "p": "shìyèbù",
+        "k": "core"
+       },
+       {
+        "w": "建",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "团队",
+        "p": "tuánduì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "事情",
+        "p": "shìqíng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "一样",
+        "p": "yíyàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "千问办公",
+        "p": "Qiānwèn Bàngōng",
+        "k": "name"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "帮",
+        "p": "bāng",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "办公",
+        "p": "bàngōng",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "Qoder",
+        "k": "plain"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "写",
+        "p": "xiě",
+        "k": "extra"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "工具",
+        "p": "gōngjù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "瓴羊",
+        "p": "Língyáng",
+        "k": "name"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "钉钉",
+        "p": "Dīngding",
+        "k": "name"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "办公",
+        "p": "bàngōng",
+        "k": "core"
+       },
+       {
+        "w": "软件",
+        "p": "ruǎnjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "为什么",
+        "p": "wèishénme",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "整合",
+        "p": "zhěnghé",
+        "k": "core"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "阿里",
+        "p": "Ālǐ",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "大模型",
+        "p": "dàmóxíng",
+        "k": "core"
+       },
+       {
+        "w": "写",
+        "p": "xiě",
+        "k": "extra"
+       },
+       {
+        "w": "代码",
+        "p": "dàimǎ",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "智能体",
+        "p": "zhìnéngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "能力",
+        "p": "nénglì",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "突破",
+        "p": "tūpò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "软件",
+        "p": "ruǎnjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "件",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "样子",
+        "p": "yàngzi",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "变化",
+        "p": "biànhuà",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "工作",
+        "p": "gōngzuò",
+        "k": "extra"
+       },
+       {
+        "w": "流程",
+        "p": "liúchéng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "由",
+        "p": "yóu",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "智能体",
+        "p": "zhìnéngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "完成",
+        "p": "wánchéng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "丁宇",
+        "p": "Dīng Yǔ",
+        "k": "name"
+       },
+       {
+        "w": "最近",
+        "p": "zuìjìn",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "速度",
+        "p": "sùdù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "能力",
+        "p": "nénglì",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "速度",
+        "p": "sùdù",
+        "k": "extra"
+       },
+       {
+        "w": "慢",
+        "p": "màn",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "让",
+        "p": "ràng",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "员工",
+        "p": "yuángōng",
+        "k": "core"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "工具",
+        "p": "gōngjù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "而",
+        "p": "ér",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "让",
+        "p": "ràng",
+        "k": "extra"
+       },
+       {
+        "w": "工具",
+        "p": "gōngjù",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "智能体",
+        "p": "zhìnéngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "为",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "项",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "任务",
+        "p": "rènwu",
+        "k": "core"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "工作",
+        "p": "gōngzuò",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "愿意",
+        "p": "yuànyì",
+        "k": "extra"
+       },
+       {
+        "w": "花",
+        "p": "huā",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "整",
+        "p": "zhěng",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "效率",
+        "p": "xiàolǜ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "提高",
+        "p": "tígāo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "前",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "天",
+        "p": "tiān",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "字节跳动",
+        "p": "Zìjié Tiàodòng",
+        "k": "name"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "调整",
+        "p": "tiáozhěng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "进",
+        "p": "jìn",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "部门",
+        "p": "bùmén",
+        "k": "core"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "流程",
+        "p": "liúchéng",
+        "k": "core"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "真正",
+        "p": "zhēnzhèng",
+        "k": "extra"
+       },
+       {
+        "w": "合作",
+        "p": "hézuò",
+        "k": "extra"
+       },
+       {
+        "w": "起来",
+        "p": "qǐlái",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 把A整合到一起 — gom A lại thành một khối",
+    "b": [
+     "Cách dùng:",
+     "把 + tân ngữ + 整合到(了)一起: đưa nhiều đơn vị/sản phẩm về chung một khối. Câu sau thường liệt kê bằng dấu hai chấm và dấu 、.",
+     "阿里把四个团队整合到了一起：千问办公、钉钉、Qoder和瓴羊。",
+     "Ālǐ bǎ sì ge tuánduì zhěnghé dào le yìqǐ: Qiānwèn Bàngōng, Dīngding, Qoder hé Língyáng.",
+     "Alibaba gom bốn đội lại với nhau: Qwen Office, DingTalk, Qoder và Lingyang."
+    ]
+   },
+   {
+    "h": "II. A向B汇报 — A báo cáo cho B",
+    "b": [
+     "Cách dùng:",
+     "向 + cấp trên + 汇报: chỉ quan hệ báo cáo trong sơ đồ tổ chức. Tin nhân sự dùng cấu trúc này để nói ai là sếp trực tiếp của ai.",
+     "在新的安排里，丁宇和朋新宇都向陈宇森汇报。",
+     "Zài xīn de ānpái lǐ, Dīng Yǔ hé Péng Xīnyǔ dōu xiàng Chén Yǔsēn huìbào.",
+     "Theo sắp xếp mới, Đinh Vũ và Bằng Tân Vũ đều báo cáo cho Trần Vũ Sâm."
+    ]
+   },
+   {
+    "h": "III. 不是A，而是B — không phải A, mà là B",
+    "b": [
+     "Cách dùng:",
+     "Phủ định một cách hiểu phổ biến (A) rồi nêu điều thật sự quan trọng (B). Hay gặp trong lời bình luận, phỏng vấn.",
+     "问题不是让每个员工多用一个AI工具，而是要让工具和智能体为同一项任务一起工作。",
+     "Wèntí bú shì ràng měi ge yuángōng duō yòng yí ge AI gōngjù, ér shì yào ràng gōngjù hé zhìnéngtǐ wèi tóng yí xiàng rènwu yìqǐ gōngzuò.",
+     "Vấn đề không phải là để mỗi nhân viên dùng thêm một công cụ AI, mà là làm cho công cụ và tác tử AI cùng làm việc cho một nhiệm vụ chung."
+    ]
+   }
+  ],
+  "vocab": [
+   "事业部",
+   "整合",
+   "统一",
+   "汇报",
+   "办公",
+   "大模型",
+   "流程",
+   "员工",
+   "任务",
+   "部门",
+   "向"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "陈杨园",
+    "title": "阿里成立企业AI事业部，90后高管陈宇森再扩权",
+    "date": "2026-12-09",
+    "url": "https://www.yicai.com/news/103475178.html",
+    "accessed": "2026-12-10"
+   },
+   {
+    "role": "secondary",
+    "outlet": "澎湃新闻",
+    "author": "胡含嫣",
+    "title": "阿里成立企业AI事业部，陈宇森负责",
+    "date": "2026-12-09",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34659404",
+    "accessed": "2026-12-10"
+   },
+   {
+    "role": "secondary",
+    "outlet": "第一财经",
+    "author": "吕倩",
+    "title": "争夺机场广告牌，字节、阿里、腾讯“激战”企业办公",
+    "date": "2026-12-09",
+    "url": "https://www.yicai.com/news/103475296.html",
+    "accessed": "2026-12-10"
+   }
+  ]
+ }
+}

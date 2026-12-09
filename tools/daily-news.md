@@ -51,6 +51,8 @@ Nguồn đã thử, đọc được toàn văn kèm ngày đăng:
 | 36氪 `36kr.com` | AI · startup · công nghệ | nhiều bài/ngày, có mốc giờ |
 | 零壹财经 `01caijing.com` | fintech · ngân hàng số | nhịp chậm hơn, phân tích sâu |
 | 新华网 `news.cn` | công bố chính thức | dùng để **đối chiếu số liệu** |
+| 第一财经 `yicai.com` | kinh doanh · AI · vĩ mô | trang `/news/` có danh sách theo giờ, toàn văn đọc được |
+| 澎湃新闻 `thepaper.cn` | tin nhanh doanh nghiệp | dùng để **đối chiếu** |
 
 Thêm nguồn mới thì ghi vào bảng này trước khi dùng.
 
