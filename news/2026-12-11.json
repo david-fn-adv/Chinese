@@ -1,0 +1,2220 @@
+{
+ "date": "2026-12-11",
+ "id": "N-20261211",
+ "draft": {
+  "title": "百度第一次给股东分红",
+  "vn": "Baidu lần đầu chia cổ tức tiền mặt cho cổ đông",
+  "en": "Baidu pays its first cash dividend",
+  "paras": [
+   "12月10日，百度集团发布公告：董事会已经批准第一次现金分红，总额大约是1.5亿美元，每股普通股分0.055美元。这笔钱来自公司已经有的现金。百度上市已经21年，这是它第一次给股东分现金。",
+   "这件事并不突然。今年2月，百度宣布了一个最多50亿美元的股票回购计划，到2028年底有效，同时第一次有了分红政策。以前，百度主要用回购的方式把钱还给股东；以后，回购和分红会一起进行。",
+   "为什么现在分红？过去二十多年，百度一直在说技术和增长的故事。现在，AI业务慢慢成了收入的重要来源，传统的搜索广告却在变小。今年第三季度，百度的收入一共是308亿元，同比下降1%。其中，在线营销收入119亿元，同比下降22%；AI新业务占一般性业务收入的53%。增长最快的是AI云基础设施，收入82亿元，同比增长94%。",
+   "不过，百度还在大量投入AI。云业务要买芯片、服务器，还要建数据中心，钱花得很多，回本也要时间。所以，以后能不能每年都分红，分多少，还要看AI业务能不能赚钱。百度也说，以后的分红由董事会根据公司的情况和需要来决定。",
+   "在全球，一边分红一边投入AI的公司并不少。2024年，谷歌的母公司Alphabet和Meta都开始了第一次现金分红，后来还在继续加大AI投资。分红可能会吸引更多看重现金回报的长期投资者。但是百度的广告利润没有它们那么强，这条路能不能走好，还要再看。"
+  ],
+  "points": [
+   {
+    "h": "I. 以前…；以后… — trước đây…; sau này…",
+    "b": [
+     "Cách dùng:",
+     "Đặt 以前 và 以后 ở đầu hai vế, ngăn bằng dấu chấm phẩy, để so sánh cách làm cũ và cách làm mới. Tin doanh nghiệp hay dùng khi công ty đổi chính sách.",
+     "以前，百度主要用回购的方式把钱还给股东；以后，回购和分红会一起进行。",
+     "Yǐqián, Bǎidù zhǔyào yòng huígòu de fāngshì bǎ qián huán gěi gǔdōng; yǐhòu, huígòu hé fēnhóng huì yìqǐ jìnxíng.",
+     "Trước đây, Baidu chủ yếu trả tiền cho cổ đông bằng cách mua lại cổ phiếu; sau này, mua lại và chia cổ tức sẽ được làm song song."
+    ]
+   },
+   {
+    "h": "II. 一边A一边B — vừa A vừa B",
+    "b": [
+     "Cách dùng:",
+     "Hai hành động diễn ra cùng lúc, cùng một chủ thể. Ở đây cả cụm 一边分红一边投入AI làm định ngữ cho 公司 (nhờ 的).",
+     "在全球，一边分红一边投入AI的公司并不少。",
+     "Zài quánqiú, yìbiān fēnhóng yìbiān tóurù AI de gōngsī bìng bù shǎo.",
+     "Trên thế giới, những công ty vừa chia cổ tức vừa rót tiền vào AI không hề ít."
+    ]
+   },
+   {
+    "h": "III. 由A根据B来决定 — do A quyết định dựa trên B",
+    "b": [
+     "Cách dùng:",
+     "由 chỉ người/cơ quan có quyền quyết; 根据 nêu căn cứ. Cấu trúc trang trọng, rất hay gặp trong thông cáo và công bố của công ty niêm yết.",
+     "以后的分红由董事会根据公司的情况和需要来决定。",
+     "Yǐhòu de fēnhóng yóu dǒngshìhuì gēnjù gōngsī de qíngkuàng hé xūyào lái juédìng.",
+     "Việc chia cổ tức sau này sẽ do hội đồng quản trị quyết định dựa trên tình hình và nhu cầu của công ty."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "谷歌": {
+   "w": "谷歌",
+   "p": "Gǔgē",
+   "hv": "Cốc Ca",
+   "note": "Google — công ty con lớn nhất của Alphabet"
+  }
+ },
+ "dict": {
+  "批准": {
+   "w": "批准",
+   "p": "pīzhǔn",
+   "hv": "phê chuẩn",
+   "pos": "动",
+   "en": "to approve",
+   "vn": "phê duyệt, chấp thuận: 董事会批准 = hội đồng quản trị phê duyệt",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "分红": {
+   "w": "分红",
+   "p": "fēnhóng",
+   "hv": "phân hồng",
+   "pos": "动",
+   "en": "to pay dividends; dividend",
+   "vn": "chia cổ tức, chia lợi nhuận cho cổ đông: 现金分红 = chia cổ tức bằng tiền mặt",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "总额": {
+   "w": "总额",
+   "p": "zǒng'é",
+   "hv": "tổng ngạch",
+   "pos": "名",
+   "en": "total amount",
+   "vn": "tổng số tiền: 分红总额 = tổng số tiền cổ tức",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "突然": {
+   "w": "突然",
+   "p": "tūrán",
+   "hv": "đột nhiên",
+   "pos": "形",
+   "en": "sudden; suddenly",
+   "vn": "đột ngột, bất ngờ: 并不突然 = không hề đột ngột",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "有效": {
+   "w": "有效",
+   "p": "yǒuxiào",
+   "hv": "hữu hiệu",
+   "pos": "形",
+   "en": "valid, effective",
+   "vn": "có hiệu lực; hiệu quả: 到2028年底有效 = có hiệu lực đến cuối năm 2028",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "来源": {
+   "w": "来源",
+   "p": "láiyuán",
+   "hv": "lai nguyên",
+   "pos": "名",
+   "en": "source",
+   "vn": "nguồn, nguồn gốc: 收入来源 = nguồn thu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "大量": {
+   "w": "大量",
+   "p": "dàliàng",
+   "hv": "đại lượng",
+   "pos": "形",
+   "en": "large amount of, massively",
+   "vn": "số lượng lớn, ồ ạt: 大量投入 = rót vào rất nhiều",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "服务器": {
+   "w": "服务器",
+   "p": "fúwùqì",
+   "hv": "phục vụ khí",
+   "pos": "名",
+   "en": "server (computer)",
+   "vn": "máy chủ (server)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "母公司": {
+   "w": "母公司",
+   "p": "mǔgōngsī",
+   "hv": "mẫu công ty",
+   "pos": "名",
+   "en": "parent company",
+   "vn": "công ty mẹ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "看重": {
+   "w": "看重",
+   "p": "kànzhòng",
+   "hv": "khán trọng",
+   "pos": "动",
+   "en": "to value, to attach importance to",
+   "vn": "coi trọng, chú trọng: 看重现金回报 = coi trọng lợi tức bằng tiền mặt",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  },
+  "回报": {
+   "w": "回报",
+   "p": "huíbào",
+   "hv": "hồi báo",
+   "pos": "名",
+   "en": "return (on investment)",
+   "vn": "lợi tức, khoản thu lại (từ đầu tư): 股东回报 = lợi ích trả lại cho cổ đông",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261211"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "刘佳",
+   "title": "上市21年首次现金分红，百度拿出1.5亿美元给股东发“红包”",
+   "date": "2026-12-10",
+   "url": "https://www.yicai.com/news/103477132.html",
+   "accessed": "2026-12-11"
+  },
+  {
+   "role": "secondary",
+   "outlet": "网易科技",
+   "author": "袁宁",
+   "title": "百度宣布上市以来首次现金分红，总额约1.5亿美元",
+   "date": "2026-12-10",
+   "url": "https://www.163.com/tech/article/LDQJVL8L00098IEO.html",
+   "accessed": "2026-12-11"
+  },
+  {
+   "role": "secondary",
+   "outlet": "澎湃新闻",
+   "author": "吴雨欣",
+   "title": "百度三季度营收同比下降1%至308亿元，昆仑芯M100年底前具备量产条件",
+   "date": "2026-11-16",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34490330",
+   "accessed": "2026-12-11"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261211",
+  "book": 4,
+  "no": 56,
+  "date": "2026-12-11",
+  "seq": 98,
+  "title": "百度第一次给股东分红",
+  "py": "bǎidùdìyīcìgěigǔdōngfēnhóng",
+  "en": "Baidu pays its first cash dividend",
+  "vn": "Baidu lần đầu chia cổ tức tiền mặt cho cổ đông",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "集团",
+        "p": "jítuán",
+        "k": "extra"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "公告",
+        "p": "gōnggào",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "董事会",
+        "p": "dǒngshìhuì",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "批准",
+        "p": "pīzhǔn",
+        "k": "core"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "现金",
+        "p": "xiànjīn",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "总额",
+        "p": "zǒng'é",
+        "k": "core"
+       },
+       {
+        "w": "大约",
+        "p": "dàyuē",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "股",
+        "p": "gǔ",
+        "k": "extra"
+       },
+       {
+        "w": "普通",
+        "p": "pǔtōng",
+        "k": "extra"
+       },
+       {
+        "w": "股",
+        "p": "gǔ",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "0",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "055",
+        "k": "plain"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "笔",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "来自",
+        "p": "láizì",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "现金",
+        "p": "xiànjīn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "上市",
+        "p": "shàngshì",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "21",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "股东",
+        "p": "gǔdōng",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "现金",
+        "p": "xiànjīn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "件",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "并",
+        "p": "bìng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "突然",
+        "p": "tūrán",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "2",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "宣布",
+        "p": "xuānbù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "50",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "股票",
+        "p": "gǔpiào",
+        "k": "extra"
+       },
+       {
+        "w": "回购",
+        "p": "huígòu",
+        "k": "extra"
+       },
+       {
+        "w": "计划",
+        "p": "jìhuà",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "2028",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "底",
+        "p": "dǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有效",
+        "p": "yǒuxiào",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "时",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "政策",
+        "p": "zhèngcè",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "回购",
+        "p": "huígòu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "方式",
+        "p": "fāngshì",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "股东",
+        "p": "gǔdōng",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "回购",
+        "p": "huígòu",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "进",
+        "p": "jìn",
+        "k": "extra"
+       },
+       {
+        "w": "行",
+        "p": "xíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "为什么",
+        "p": "wèishénme",
+        "k": "extra"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "十",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "一直",
+        "p": "yìzhí",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "故事",
+        "p": "gùshì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "慢",
+        "p": "màn",
+        "k": "extra"
+       },
+       {
+        "w": "慢",
+        "p": "màn",
+        "k": "extra"
+       },
+       {
+        "w": "成",
+        "p": "chéng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "重要",
+        "p": "zhòngyào",
+        "k": "extra"
+       },
+       {
+        "w": "来源",
+        "p": "láiyuán",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "传统",
+        "p": "chuántǒng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "搜索",
+        "p": "sōusuǒ",
+        "k": "extra"
+       },
+       {
+        "w": "广告",
+        "p": "guǎnggào",
+        "k": "extra"
+       },
+       {
+        "w": "却",
+        "p": "què",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "变",
+        "p": "biàn",
+        "k": "extra"
+       },
+       {
+        "w": "小",
+        "p": "xiǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "季度",
+        "p": "jìdù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "308",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "下降",
+        "p": "xiàjiàng",
+        "k": "extra"
+       },
+       {
+        "w": "1%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "其中",
+        "p": "qízhōng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "线",
+        "p": "xiàn",
+        "k": "extra"
+       },
+       {
+        "w": "营销",
+        "p": "yíngxiāo",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "119",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "下降",
+        "p": "xiàjiàng",
+        "k": "extra"
+       },
+       {
+        "w": "22%",
+        "k": "plain"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "占",
+        "p": "zhàn",
+        "k": "extra"
+       },
+       {
+        "w": "一般性",
+        "p": "yìbānxìng",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "53%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "云",
+        "p": "yún",
+        "k": "extra"
+       },
+       {
+        "w": "基础设施",
+        "p": "jīchǔ shèshī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "82",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同比",
+        "p": "tóngbǐ",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "94%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "大量",
+        "p": "dàliàng",
+        "k": "core"
+       },
+       {
+        "w": "投入",
+        "p": "tóurù",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "云",
+        "p": "yún",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "服务器",
+        "p": "fúwùqì",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "建",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "数据中心",
+        "p": "shùjù zhōngxīn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "花",
+        "p": "huā",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "回",
+        "p": "huí",
+        "k": "extra"
+       },
+       {
+        "w": "本",
+        "p": "běn",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "多少",
+        "p": "duōshǎo",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "赚",
+        "p": "zhuàn",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "由",
+        "p": "yóu",
+        "k": "extra"
+       },
+       {
+        "w": "董事会",
+        "p": "dǒngshìhuì",
+        "k": "extra"
+       },
+       {
+        "w": "根据",
+        "p": "gēnjù",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "情况",
+        "p": "qíngkuàng",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "需要",
+        "p": "xūyào",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "决定",
+        "p": "juédìng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一边",
+        "p": "yìbiān",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "一边",
+        "p": "yìbiān",
+        "k": "extra"
+       },
+       {
+        "w": "投入",
+        "p": "tóurù",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "并",
+        "p": "bìng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "少",
+        "p": "shǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2024",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "谷歌",
+        "p": "Gǔgē",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "母公司",
+        "p": "mǔgōngsī",
+        "k": "core"
+       },
+       {
+        "w": "Alphabet",
+        "k": "plain"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "Meta",
+        "k": "plain"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "现金",
+        "p": "xiànjīn",
+        "k": "extra"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "后来",
+        "p": "hòulái",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "继续",
+        "p": "jìxù",
+        "k": "extra"
+       },
+       {
+        "w": "加",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "分红",
+        "p": "fēnhóng",
+        "k": "core"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "吸引",
+        "p": "xīyǐn",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "看重",
+        "p": "kànzhòng",
+        "k": "core"
+       },
+       {
+        "w": "现金",
+        "p": "xiànjīn",
+        "k": "extra"
+       },
+       {
+        "w": "回报",
+        "p": "huíbào",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "长期",
+        "p": "chángqī",
+        "k": "extra"
+       },
+       {
+        "w": "投资者",
+        "p": "tóuzīzhě",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "但是",
+        "p": "dànshì",
+        "k": "extra"
+       },
+       {
+        "w": "百度",
+        "p": "Bǎidù",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "广告",
+        "p": "guǎnggào",
+        "k": "extra"
+       },
+       {
+        "w": "利润",
+        "p": "lìrùn",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "那么",
+        "p": "nàme",
+        "k": "extra"
+       },
+       {
+        "w": "强",
+        "p": "qiáng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "条",
+        "p": "tiáo",
+        "k": "extra"
+       },
+       {
+        "w": "路",
+        "p": "lù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "走",
+        "p": "zǒu",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 以前…；以后… — trước đây…; sau này…",
+    "b": [
+     "Cách dùng:",
+     "Đặt 以前 và 以后 ở đầu hai vế, ngăn bằng dấu chấm phẩy, để so sánh cách làm cũ và cách làm mới. Tin doanh nghiệp hay dùng khi công ty đổi chính sách.",
+     "以前，百度主要用回购的方式把钱还给股东；以后，回购和分红会一起进行。",
+     "Yǐqián, Bǎidù zhǔyào yòng huígòu de fāngshì bǎ qián huán gěi gǔdōng; yǐhòu, huígòu hé fēnhóng huì yìqǐ jìnxíng.",
+     "Trước đây, Baidu chủ yếu trả tiền cho cổ đông bằng cách mua lại cổ phiếu; sau này, mua lại và chia cổ tức sẽ được làm song song."
+    ]
+   },
+   {
+    "h": "II. 一边A一边B — vừa A vừa B",
+    "b": [
+     "Cách dùng:",
+     "Hai hành động diễn ra cùng lúc, cùng một chủ thể. Ở đây cả cụm 一边分红一边投入AI làm định ngữ cho 公司 (nhờ 的).",
+     "在全球，一边分红一边投入AI的公司并不少。",
+     "Zài quánqiú, yìbiān fēnhóng yìbiān tóurù AI de gōngsī bìng bù shǎo.",
+     "Trên thế giới, những công ty vừa chia cổ tức vừa rót tiền vào AI không hề ít."
+    ]
+   },
+   {
+    "h": "III. 由A根据B来决定 — do A quyết định dựa trên B",
+    "b": [
+     "Cách dùng:",
+     "由 chỉ người/cơ quan có quyền quyết; 根据 nêu căn cứ. Cấu trúc trang trọng, rất hay gặp trong thông cáo và công bố của công ty niêm yết.",
+     "以后的分红由董事会根据公司的情况和需要来决定。",
+     "Yǐhòu de fēnhóng yóu dǒngshìhuì gēnjù gōngsī de qíngkuàng hé xūyào lái juédìng.",
+     "Việc chia cổ tức sau này sẽ do hội đồng quản trị quyết định dựa trên tình hình và nhu cầu của công ty."
+    ]
+   }
+  ],
+  "vocab": [
+   "批准",
+   "分红",
+   "总额",
+   "突然",
+   "有效",
+   "来源",
+   "大量",
+   "服务器",
+   "母公司",
+   "看重",
+   "回报"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "刘佳",
+    "title": "上市21年首次现金分红，百度拿出1.5亿美元给股东发“红包”",
+    "date": "2026-12-10",
+    "url": "https://www.yicai.com/news/103477132.html",
+    "accessed": "2026-12-11"
+   },
+   {
+    "role": "secondary",
+    "outlet": "网易科技",
+    "author": "袁宁",
+    "title": "百度宣布上市以来首次现金分红，总额约1.5亿美元",
+    "date": "2026-12-10",
+    "url": "https://www.163.com/tech/article/LDQJVL8L00098IEO.html",
+    "accessed": "2026-12-11"
+   },
+   {
+    "role": "secondary",
+    "outlet": "澎湃新闻",
+    "author": "吴雨欣",
+    "title": "百度三季度营收同比下降1%至308亿元，昆仑芯M100年底前具备量产条件",
+    "date": "2026-11-16",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34490330",
+    "accessed": "2026-12-11"
+   }
+  ]
+ }
+}
