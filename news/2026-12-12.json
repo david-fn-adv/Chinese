@@ -1,0 +1,2025 @@
+{
+ "date": "2026-12-12",
+ "id": "N-20261212",
+ "draft": {
+  "title": "欧洲的中企：生意在涨，评分在降",
+  "vn": "Doanh nghiệp Trung Quốc ở EU: làm ăn vẫn tăng, điểm chấm môi trường kinh doanh vẫn giảm",
+  "en": "Chinese firms in the EU: sales up, business-climate score down",
+  "paras": [
+   "12月11日，欧盟中国商会和罗兰贝格公司在比利时布鲁塞尔发布了一份年度报告，说的是中国企业在欧盟的发展情况。这份报告调查了大约300家在欧洲的中国企业和机构，包括汽车、金融、物流等行业。",
+   "先看好消息。2025年，60%的受访企业在欧洲的营收比上一年增加了，49%的企业利润也有增长。对2026年，57%的企业预计营收会继续增长，51%预计利润会提高。从长期看，56%的企业认为，未来一到三年，欧洲市场在公司全球战略中会变得更重要。",
+   "但是，企业给欧盟营商环境的评分却一直在下降。2026年的评分只有60分，这已经是连续第七年下降。72%的受访机构认为，过去一年，欧盟营商环境的政治化更严重了，政治因素越来越多地影响投资、公共采购和客户合作。所以，很多企业虽然还想在欧洲发展，投资的时候却比以前更小心。",
+   "报告还提到，营收增长得比利润快。第一财经的报道认为，这说明合规、能源、物流等成本正在吃掉一部分利润。",
+   "报告认为，中国和欧洲之间的贸易和产业链合作基础还很深，“脱钩”既不现实，对双方也没有好处。欧盟中国商会会长刘坚东表示，在欧洲的中企一直坚持“在欧洲、为欧洲”，希望双方一起建立公平、透明、可预期的营商环境。罗兰贝格的戴璞也表示，深化本地化和合规能力，是中国企业在欧洲长期发展的重要基础。"
+  ],
+  "points": [
+   {
+    "h": "I. 虽然…，却… — tuy… nhưng lại…",
+    "b": [
+     "Cách dùng:",
+     "虽然 mở vế nhượng bộ; vế sau dùng 却 (đặt sau chủ ngữ/trạng ngữ, trước động từ) để nhấn sự trái ngược. Văn báo hay dùng 却 thay cho 但是 ở đầu câu.",
+     "所以，很多企业虽然还想在欧洲发展，投资的时候却比以前更小心。",
+     "Suǒyǐ, hěn duō qǐyè suīrán hái xiǎng zài Ōuzhōu fāzhǎn, tóuzī de shíhou què bǐ yǐqián gèng xiǎoxīn.",
+     "Vì vậy, nhiều doanh nghiệp tuy vẫn muốn phát triển ở châu Âu, nhưng khi đầu tư lại thận trọng hơn trước."
+    ]
+   },
+   {
+    "h": "II. A + V得 + 比B + Adj — A làm V … hơn B",
+    "b": [
+     "Cách dùng:",
+     "So sánh mức độ của cùng một hành động: 增长得比利润快 = tăng nhanh hơn lợi nhuận. Rất hay gặp khi so tốc độ tăng của hai chỉ số (营收 và 利润, 收入 và 成本).",
+     "报告还提到，营收增长得比利润快。",
+     "Bàogào hái tídào, yíngshōu zēngzhǎng de bǐ lìrùn kuài.",
+     "Báo cáo còn nhắc tới: doanh thu tăng nhanh hơn lợi nhuận."
+    ]
+   },
+   {
+    "h": "III. 既…，也… — vừa…, cũng…",
+    "b": [
+     "Cách dùng:",
+     "Nối hai nhận định cùng chiều về một chủ thể. Ở dạng phủ định 既不…，也不/没有… thì cả hai vế đều phủ định: vừa không…, cũng không….",
+     "“脱钩”既不现实，对双方也没有好处。",
+     "“Tuōgōu” jì bù xiànshí, duì shuāngfāng yě méiyǒu hǎochù.",
+     "'Tách rời' vừa không thực tế, cũng chẳng có lợi gì cho cả hai bên."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "欧盟中国商会": {
+   "w": "欧盟中国商会",
+   "p": "Ōuméng Zhōngguó Shānghuì",
+   "hv": "Âu Minh Trung Quốc Thương Hội",
+   "note": "Phòng Thương mại Trung Quốc tại EU (CCCEU), trụ sở ở Brussels"
+  },
+  "罗兰贝格": {
+   "w": "罗兰贝格",
+   "p": "Luólán Bèigé",
+   "hv": "La Lan Bối Cách",
+   "note": "Roland Berger — công ty tư vấn quản trị toàn cầu gốc Đức"
+  },
+  "比利时": {
+   "w": "比利时",
+   "p": "Bǐlìshí",
+   "hv": "Tỉ Lợi Thời",
+   "note": "Bỉ (Belgium)"
+  },
+  "布鲁塞尔": {
+   "w": "布鲁塞尔",
+   "p": "Bùlǔsài'ěr",
+   "hv": "Bố Lỗ Tái Nhĩ",
+   "note": "Brussels — thủ đô nước Bỉ, nơi đặt trụ sở các cơ quan EU"
+  },
+  "欧盟": {
+   "w": "欧盟",
+   "p": "Ōuméng",
+   "hv": "Âu Minh",
+   "note": "Liên minh châu Âu (EU)"
+  },
+  "刘坚东": {
+   "w": "刘坚东",
+   "p": "Liú Jiāndōng",
+   "hv": "Lưu Kiên Đông",
+   "note": "Chủ tịch Phòng Thương mại Trung Quốc tại EU"
+  },
+  "戴璞": {
+   "w": "戴璞",
+   "p": "Dài Pú",
+   "hv": "Đái Phác",
+   "note": "Denis Depoux — đồng chủ tịch Ban điều hành toàn cầu của Roland Berger"
+  }
+ },
+ "dict": {
+  "受访": {
+   "w": "受访",
+   "p": "shòufǎng",
+   "hv": "thụ phỏng",
+   "pos": "动",
+   "en": "to be interviewed / surveyed",
+   "vn": "được phỏng vấn, được khảo sát: 受访企业 = doanh nghiệp được khảo sát",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "未来": {
+   "w": "未来",
+   "p": "wèilái",
+   "hv": "vị lai",
+   "pos": "名",
+   "en": "future; coming",
+   "vn": "tương lai; sắp tới: 未来一到三年 = một đến ba năm tới",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "战略": {
+   "w": "战略",
+   "p": "zhànlüè",
+   "hv": "chiến lược",
+   "pos": "名",
+   "en": "strategy",
+   "vn": "chiến lược: 全球战略 = chiến lược toàn cầu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "营商环境": {
+   "w": "营商环境",
+   "p": "yíngshāng huánjìng",
+   "hv": "doanh thương hoàn cảnh",
+   "pos": "名",
+   "en": "business environment",
+   "vn": "môi trường kinh doanh (của một nước, một khu vực)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "评分": {
+   "w": "评分",
+   "p": "píngfēn",
+   "hv": "bình phân",
+   "pos": "名",
+   "en": "score, rating; to score",
+   "vn": "điểm chấm, điểm đánh giá; chấm điểm",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "政治化": {
+   "w": "政治化",
+   "p": "zhèngzhìhuà",
+   "hv": "chính trị hóa",
+   "pos": "动",
+   "en": "to become politicized",
+   "vn": "bị chính trị hóa",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "脱钩": {
+   "w": "脱钩",
+   "p": "tuōgōu",
+   "hv": "thoát câu",
+   "pos": "动",
+   "en": "to decouple",
+   "vn": "tách rời, 'tháo móc' — chỉ hai nền kinh tế cắt đứt liên kết",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "现实": {
+   "w": "现实",
+   "p": "xiànshí",
+   "hv": "hiện thực",
+   "pos": "形",
+   "en": "realistic; reality",
+   "vn": "thực tế, khả thi; hiện thực: 不现实 = không thực tế",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "双方": {
+   "w": "双方",
+   "p": "shuāngfāng",
+   "hv": "song phương",
+   "pos": "名",
+   "en": "both sides",
+   "vn": "hai bên, cả hai phía",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "坚持": {
+   "w": "坚持",
+   "p": "jiānchí",
+   "hv": "kiên trì",
+   "pos": "动",
+   "en": "to persist in, to stick to",
+   "vn": "kiên trì, giữ vững (một cách làm, một nguyên tắc)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "透明": {
+   "w": "透明",
+   "p": "tòumíng",
+   "hv": "thấu minh",
+   "pos": "形",
+   "en": "transparent",
+   "vn": "minh bạch, trong suốt",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  },
+  "中企": {
+   "w": "中企",
+   "p": "zhōngqǐ",
+   "hv": "Trung xí",
+   "pos": "名",
+   "en": "Chinese enterprise (abbr. of 中国企业)",
+   "vn": "doanh nghiệp Trung Quốc (viết tắt của 中国企业): 在欧中企 = doanh nghiệp Trung Quốc ở châu Âu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261212"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "高雅",
+   "title": "欧盟中国商会：六成在欧中企营收增长，但营商环境评分连续七年下行",
+   "date": "2026-12-11",
+   "url": "https://www.yicai.com/news/103478972.html",
+   "accessed": "2026-12-12"
+  },
+  {
+   "role": "secondary",
+   "outlet": "新华网",
+   "author": "康逸",
+   "title": "报告显示在欧中企经营保持较强韧性",
+   "date": "2026-12-11",
+   "url": "https://www.news.cn/world/20261211/15d9333ad4fb4fa1b15f9d0117967db0/c.html",
+   "accessed": "2026-12-12"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261212",
+  "book": 4,
+  "no": 57,
+  "date": "2026-12-12",
+  "seq": 99,
+  "title": "欧洲的中企：生意在涨，评分在降",
+  "py": "ōuzhōudezhōngqǐ：shēngyìzàizhǎng，píngfēnzàijiàng",
+  "en": "Chinese firms in the EU: sales up, business-climate score down",
+  "vn": "Doanh nghiệp Trung Quốc ở EU: làm ăn vẫn tăng, điểm chấm môi trường kinh doanh vẫn giảm",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "欧盟中国商会",
+        "p": "Ōuméng Zhōngguó Shānghuì",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "罗兰贝格",
+        "p": "Luólán Bèigé",
+        "k": "name"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "比利时",
+        "p": "Bǐlìshí",
+        "k": "name"
+       },
+       {
+        "w": "布鲁塞尔",
+        "p": "Bùlǔsài'ěr",
+        "k": "name"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "份",
+        "p": "fèn",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "度",
+        "p": "dù",
+        "k": "extra"
+       },
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "欧盟",
+        "p": "Ōuméng",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "情况",
+        "p": "qíngkuàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "份",
+        "p": "fèn",
+        "k": "extra"
+       },
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "调查",
+        "p": "diàochá",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "大约",
+        "p": "dàyuē",
+        "k": "extra"
+       },
+       {
+        "w": "300",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "包括",
+        "p": "bāokuò",
+        "k": "extra"
+       },
+       {
+        "w": "汽车",
+        "p": "qìchē",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "物流",
+        "p": "wùliú",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "看好",
+        "p": "kànhǎo",
+        "k": "extra"
+       },
+       {
+        "w": "消息",
+        "p": "xiāoxí",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2025",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "60%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "受访",
+        "p": "shòufǎng",
+        "k": "core"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "营收",
+        "p": "yíngshōu",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "增加",
+        "p": "zēngjiā",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "49%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "利润",
+        "p": "lìrùn",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "57%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "预计",
+        "p": "yùjì",
+        "k": "extra"
+       },
+       {
+        "w": "营收",
+        "p": "yíngshōu",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "继续",
+        "p": "jìxù",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "51%",
+        "k": "plain"
+       },
+       {
+        "w": "预计",
+        "p": "yùjì",
+        "k": "extra"
+       },
+       {
+        "w": "利润",
+        "p": "lìrùn",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "提高",
+        "p": "tígāo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "长期",
+        "p": "chángqī",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "56%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "未来",
+        "p": "wèilái",
+        "k": "core"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "市场",
+        "p": "shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "战略",
+        "p": "zhànlüè",
+        "k": "core"
+       },
+       {
+        "w": "中",
+        "p": "zhōng",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "变",
+        "p": "biàn",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "重要",
+        "p": "zhòngyào",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "但是",
+        "p": "dànshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "欧盟",
+        "p": "Ōuméng",
+        "k": "name"
+       },
+       {
+        "w": "营商环境",
+        "p": "yíngshāng huánjìng",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "评分",
+        "p": "píngfēn",
+        "k": "core"
+       },
+       {
+        "w": "却",
+        "p": "què",
+        "k": "extra"
+       },
+       {
+        "w": "一直",
+        "p": "yìzhí",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "下降",
+        "p": "xiàjiàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "评分",
+        "p": "píngfēn",
+        "k": "core"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "60",
+        "k": "plain"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "连续",
+        "p": "liánxù",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "七",
+        "p": "qī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "下降",
+        "p": "xiàjiàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "72%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "受访",
+        "p": "shòufǎng",
+        "k": "core"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "欧盟",
+        "p": "Ōuméng",
+        "k": "name"
+       },
+       {
+        "w": "营商环境",
+        "p": "yíngshāng huánjìng",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "政治化",
+        "p": "zhèngzhìhuà",
+        "k": "core"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "严重",
+        "p": "yánzhòng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "政治",
+        "p": "zhèngzhì",
+        "k": "extra"
+       },
+       {
+        "w": "因素",
+        "p": "yīnsù",
+        "k": "extra"
+       },
+       {
+        "w": "越来越",
+        "p": "yuèláiyuè",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "影响",
+        "p": "yǐngxiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "公共",
+        "p": "gōnggòng",
+        "k": "extra"
+       },
+       {
+        "w": "采购",
+        "p": "cǎigòu",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "合作",
+        "p": "hézuò",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "虽然",
+        "p": "suīrán",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "想",
+        "p": "xiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时候",
+        "p": "shíhòu",
+        "k": "extra"
+       },
+       {
+        "w": "却",
+        "p": "què",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "小心",
+        "p": "xiǎoxīn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "提",
+        "p": "tí",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "营收",
+        "p": "yíngshōu",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "利润",
+        "p": "lìrùn",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "说明",
+        "p": "shuōmíng",
+        "k": "extra"
+       },
+       {
+        "w": "合规",
+        "p": "héguī",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "能源",
+        "p": "néngyuán",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "物流",
+        "p": "wùliú",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "成本",
+        "p": "chéngběn",
+        "k": "extra"
+       },
+       {
+        "w": "正在",
+        "p": "zhèngzài",
+        "k": "extra"
+       },
+       {
+        "w": "吃",
+        "p": "chī",
+        "k": "extra"
+       },
+       {
+        "w": "掉",
+        "p": "diào",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "利润",
+        "p": "lìrùn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "之间",
+        "p": "zhījiān",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "贸易",
+        "p": "màoyì",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "产业链",
+        "p": "chǎnyèliàn",
+        "k": "extra"
+       },
+       {
+        "w": "合作",
+        "p": "hézuò",
+        "k": "extra"
+       },
+       {
+        "w": "基础",
+        "p": "jīchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "深",
+        "p": "shēn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "脱钩",
+        "p": "tuōgōu",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "既",
+        "p": "jì",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "现实",
+        "p": "xiànshí",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "双方",
+        "p": "shuāngfāng",
+        "k": "core"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "好处",
+        "p": "hǎochù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "欧盟中国商会",
+        "p": "Ōuméng Zhōngguó Shānghuì",
+        "k": "name"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "长",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "刘坚东",
+        "p": "Liú Jiāndōng",
+        "k": "name"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "中企",
+        "p": "zhōngqǐ",
+        "k": "core"
+       },
+       {
+        "w": "一直",
+        "p": "yìzhí",
+        "k": "extra"
+       },
+       {
+        "w": "坚持",
+        "p": "jiānchí",
+        "k": "core"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "为",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "希望",
+        "p": "xīwàng",
+        "k": "extra"
+       },
+       {
+        "w": "双方",
+        "p": "shuāngfāng",
+        "k": "core"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "建立",
+        "p": "jiànlì",
+        "k": "extra"
+       },
+       {
+        "w": "公平",
+        "p": "gōngpíng",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "透明",
+        "p": "tòumíng",
+        "k": "core"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "可",
+        "p": "kě",
+        "k": "extra"
+       },
+       {
+        "w": "预期",
+        "p": "yùqí",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "营商环境",
+        "p": "yíngshāng huánjìng",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "罗兰贝格",
+        "p": "Luólán Bèigé",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "戴璞",
+        "p": "Dài Pú",
+        "k": "name"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "深",
+        "p": "shēn",
+        "k": "extra"
+       },
+       {
+        "w": "化",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "本",
+        "p": "běn",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "化",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "合规",
+        "p": "héguī",
+        "k": "extra"
+       },
+       {
+        "w": "能力",
+        "p": "nénglì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "欧洲",
+        "p": "Ōuzhōu",
+        "k": "extra"
+       },
+       {
+        "w": "长期",
+        "p": "chángqī",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "重要",
+        "p": "zhòngyào",
+        "k": "extra"
+       },
+       {
+        "w": "基础",
+        "p": "jīchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 虽然…，却… — tuy… nhưng lại…",
+    "b": [
+     "Cách dùng:",
+     "虽然 mở vế nhượng bộ; vế sau dùng 却 (đặt sau chủ ngữ/trạng ngữ, trước động từ) để nhấn sự trái ngược. Văn báo hay dùng 却 thay cho 但是 ở đầu câu.",
+     "所以，很多企业虽然还想在欧洲发展，投资的时候却比以前更小心。",
+     "Suǒyǐ, hěn duō qǐyè suīrán hái xiǎng zài Ōuzhōu fāzhǎn, tóuzī de shíhou què bǐ yǐqián gèng xiǎoxīn.",
+     "Vì vậy, nhiều doanh nghiệp tuy vẫn muốn phát triển ở châu Âu, nhưng khi đầu tư lại thận trọng hơn trước."
+    ]
+   },
+   {
+    "h": "II. A + V得 + 比B + Adj — A làm V … hơn B",
+    "b": [
+     "Cách dùng:",
+     "So sánh mức độ của cùng một hành động: 增长得比利润快 = tăng nhanh hơn lợi nhuận. Rất hay gặp khi so tốc độ tăng của hai chỉ số (营收 và 利润, 收入 và 成本).",
+     "报告还提到，营收增长得比利润快。",
+     "Bàogào hái tídào, yíngshōu zēngzhǎng de bǐ lìrùn kuài.",
+     "Báo cáo còn nhắc tới: doanh thu tăng nhanh hơn lợi nhuận."
+    ]
+   },
+   {
+    "h": "III. 既…，也… — vừa…, cũng…",
+    "b": [
+     "Cách dùng:",
+     "Nối hai nhận định cùng chiều về một chủ thể. Ở dạng phủ định 既不…，也不/没有… thì cả hai vế đều phủ định: vừa không…, cũng không….",
+     "“脱钩”既不现实，对双方也没有好处。",
+     "“Tuōgōu” jì bù xiànshí, duì shuāngfāng yě méiyǒu hǎochù.",
+     "'Tách rời' vừa không thực tế, cũng chẳng có lợi gì cho cả hai bên."
+    ]
+   }
+  ],
+  "vocab": [
+   "受访",
+   "未来",
+   "战略",
+   "营商环境",
+   "评分",
+   "政治化",
+   "脱钩",
+   "现实",
+   "双方",
+   "坚持",
+   "透明",
+   "中企"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "高雅",
+    "title": "欧盟中国商会：六成在欧中企营收增长，但营商环境评分连续七年下行",
+    "date": "2026-12-11",
+    "url": "https://www.yicai.com/news/103478972.html",
+    "accessed": "2026-12-12"
+   },
+   {
+    "role": "secondary",
+    "outlet": "新华网",
+    "author": "康逸",
+    "title": "报告显示在欧中企经营保持较强韧性",
+    "date": "2026-12-11",
+    "url": "https://www.news.cn/world/20261211/15d9333ad4fb4fa1b15f9d0117967db0/c.html",
+    "accessed": "2026-12-12"
+   }
+  ]
+ }
+}
