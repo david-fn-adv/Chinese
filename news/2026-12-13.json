@@ -1,0 +1,1969 @@
+{
+ "date": "2026-12-13",
+ "id": "N-20261213",
+ "names": {
+  "华为": {
+   "w": "华为",
+   "p": "Huáwèi",
+   "hv": "Hoa Vi",
+   "note": "Huawei — tập đoàn công nghệ viễn thông Trung Quốc, trụ sở ở Thâm Quyến"
+  },
+  "徐直军": {
+   "w": "徐直军",
+   "p": "Xú Zhíjūn",
+   "hv": "Từ Trực Quân",
+   "note": "Eric Xu — phó chủ tịch HĐQT kiêm chủ tịch luân phiên (轮值董事长) của Huawei"
+  },
+  "鸿蒙": {
+   "w": "鸿蒙",
+   "p": "Hóngméng",
+   "hv": "Hồng Mông",
+   "note": "HarmonyOS — hệ điều hành của Huawei cho điện thoại và thiết bị đầu cuối"
+  }
+ },
+ "dict": {
+  "副董事长": {
+   "w": "副董事长",
+   "p": "fù dǒngshìzhǎng",
+   "hv": "phó đổng sự trường",
+   "pos": "名",
+   "en": "vice chairman",
+   "vn": "phó chủ tịch hội đồng quản trị",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "供应": {
+   "w": "供应",
+   "p": "gōngyìng",
+   "hv": "cung ứng",
+   "pos": "动/名",
+   "en": "to supply; supply",
+   "vn": "cung ứng, cung cấp; nguồn cung: 供应不够 = thiếu nguồn cung",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "发货量": {
+   "w": "发货量",
+   "p": "fāhuòliàng",
+   "hv": "phát hóa lượng",
+   "pos": "名",
+   "en": "shipment volume",
+   "vn": "lượng hàng xuất giao, lượng hàng đã giao (发货 = giao hàng, gửi hàng)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "短板": {
+   "w": "短板",
+   "p": "duǎnbǎn",
+   "hv": "đoản bản",
+   "pos": "名",
+   "en": "weak spot, shortcoming",
+   "vn": "điểm yếu, \"tấm ván ngắn\" (khâu yếu nhất kéo cả hệ thống xuống): 主要短板 = điểm yếu chính",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "制造": {
+   "w": "制造",
+   "p": "zhìzào",
+   "hv": "chế tạo",
+   "pos": "动",
+   "en": "to manufacture",
+   "vn": "chế tạo, sản xuất: 制造工艺 = công nghệ chế tạo",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "工艺": {
+   "w": "工艺",
+   "p": "gōngyì",
+   "hv": "công nghệ",
+   "pos": "名",
+   "en": "process, technology (manufacturing)",
+   "vn": "quy trình công nghệ, công nghệ sản xuất (trong chip: tiến trình chế tạo)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "产能": {
+   "w": "产能",
+   "p": "chǎnnéng",
+   "hv": "sản năng",
+   "pos": "名",
+   "en": "production capacity",
+   "vn": "năng lực sản xuất, công suất: 准备产能 = chuẩn bị sẵn công suất",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "管制": {
+   "w": "管制",
+   "p": "guǎnzhì",
+   "hv": "quản chế",
+   "pos": "动/名",
+   "en": "to control, restrict; controls",
+   "vn": "quản chế, kiểm soát hạn chế (của nhà nước): 出口管制 = kiểm soát xuất khẩu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "落后": {
+   "w": "落后",
+   "p": "luòhòu",
+   "hv": "lạc hậu",
+   "pos": "形",
+   "en": "to lag behind; backward",
+   "vn": "lạc hậu, tụt lại phía sau",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  },
+  "终端": {
+   "w": "终端",
+   "p": "zhōngduān",
+   "hv": "chung đoan",
+   "pos": "名",
+   "en": "terminal device, end device",
+   "vn": "thiết bị đầu cuối (điện thoại, máy tính bảng, thiết bị người dùng)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261213"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "李娜",
+   "title": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
+   "date": "2026-12-12",
+   "url": "https://www.yicai.com/news/103479632.html",
+   "accessed": "2026-12-13"
+  },
+  {
+   "role": "secondary",
+   "outlet": "南方都市报（搜狐转载）",
+   "author": "程洋",
+   "title": "徐直军：华为2026年营收有望破万亿，昇腾五年或增十倍",
+   "date": "2026-12-12",
+   "url": "https://www.sohu.com/a/1113960130_161795",
+   "accessed": "2026-12-13"
+  }
+ ],
+ "draft": {
+  "title": "华为昇腾：发货过百万，短板在供应",
+  "vn": "Chip Ascend của Huawei: giao hơn một triệu, điểm yếu nằm ở nguồn cung",
+  "en": "Huawei's Ascend: over a million shipped, supply is the weak spot",
+  "points": [
+   {
+    "h": "I. 不管…还是…，都… — dù là… hay…, đều…",
+    "b": [
+     "Cách dùng:",
+     "不管 nêu ra các khả năng (thường nối bằng 还是), vế sau dùng 都 để nói kết quả không đổi trong mọi trường hợp. Văn báo cũng hay dùng 无论…都… với cùng nghĩa.",
+     "在徐直军看来，不管是全球还是中国，算力基础设施都是未来十年最确定的机会。",
+     "Zài Xú Zhíjūn kànlái, bùguǎn shì quánqiú háishi Zhōngguó, suànlì jīchǔ shèshī dōu shì wèilái shí nián zuì quèdìng de jīhuì.",
+     "Theo Từ Trực Quân, dù là toàn cầu hay Trung Quốc, hạ tầng sức tính toán đều là cơ hội chắc chắn nhất trong mười năm tới."
+    ]
+   },
+   {
+    "h": "II. 不在A，而在B — không nằm ở A, mà nằm ở B",
+    "b": [
+     "Cách dùng:",
+     "Chỉ ra đúng chỗ của vấn đề: phủ định một chỗ (不在A) rồi khẳng định chỗ thật (而在B). Hay đi với 问题、关键、原因 làm chủ ngữ: 关键不在价格，而在质量.",
+     "但是，真正的问题不在需求，而在供应。",
+     "Dànshì, zhēnzhèng de wèntí bú zài xūqiú, ér zài gōngyìng.",
+     "Nhưng vấn đề thật sự không nằm ở nhu cầu, mà nằm ở nguồn cung."
+    ]
+   },
+   {
+    "h": "III. A + 在…上 + 比不上 + B — A về mặt… không bằng B",
+    "b": [
+     "Cách dùng:",
+     "比不上 = không sánh được, kém hơn; nhẹ nhàng hơn 不如 một chút trong khẩu ngữ. Cụm 在…上 đặt trước để nói so sánh về mặt nào (规模、能力、管理).",
+     "徐直军也说，中国企业在规模、能力和管理上还比不上西方的大公司。",
+     "Xú Zhíjūn yě shuō, Zhōngguó qǐyè zài guīmó、nénglì hé guǎnlǐ shang hái bǐ bu shàng xīfāng de dà gōngsī.",
+     "Từ Trực Quân cũng nói, doanh nghiệp Trung Quốc về quy mô, năng lực và quản lý vẫn chưa sánh được với các công ty lớn phương Tây."
+    ]
+   }
+  ],
+  "paras": [
+   "华为副董事长徐直军最近在“2026全球核心供应伙伴大会”上说，今年华为的经营规模可能会超过一万亿元人民币，达到历史最高水平，整体比预期好。",
+   "大家最关心的是人工智能芯片。徐直军表示，2026年昇腾的发货量突破一百万，超过年初的预期。他还说，未来五年，昇腾可能会增长十倍；芯片几乎一年换一代，每一代的算力都会增加一倍。不过，第一财经的报道说，华为没有说明这一百万是哪些产品，也没有说明是怎么统计的。",
+   "在徐直军看来，不管是全球还是中国，算力基础设施都是未来十年最确定的机会。但是，真正的问题不在需求，而在供应。他说，未来几年华为的主要短板还是供应不够。因为人工智能的需求增长得太快，关键材料、先进的制造工艺和设备都很紧张。所以，他希望供应商提前准备好产能，也要做好国产替代。",
+   "徐直军也说，中国企业在规模、能力和管理上还比不上西方的大公司。高端工艺、关键设备和材料都受到管制，中国的半导体制造工艺在相当长的时间里会比较落后。不过，他认为大家还可以一起想办法，不断提高产品的质量。",
+   "手机等终端方面，消息就没那么好了。鸿蒙终端的数量已经超过一亿，可是因为存储价格大涨，全球消费也比较低迷，华为认为明后年这部分业务可能会困难一段时间。"
+  ]
+ },
+ "lesson": {
+  "id": "N-20261213",
+  "book": 4,
+  "no": 58,
+  "date": "2026-12-13",
+  "seq": 100,
+  "title": "华为昇腾：发货过百万，短板在供应",
+  "py": "huáwèishēngténg：fāhuòguòbǎiwàn，duǎnbǎnzàigōngyìng",
+  "en": "Huawei's Ascend: over a million shipped, supply is the weak spot",
+  "vn": "Chip Ascend của Huawei: giao hơn một triệu, điểm yếu nằm ở nguồn cung",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "华为",
+        "p": "Huáwèi",
+        "k": "name"
+       },
+       {
+        "w": "副董事长",
+        "p": "fù dǒngshìzhǎng",
+        "k": "core"
+       },
+       {
+        "w": "徐直军",
+        "p": "Xú Zhíjūn",
+        "k": "name"
+       },
+       {
+        "w": "最近",
+        "p": "zuìjìn",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "核心",
+        "p": "héxīn",
+        "k": "extra"
+       },
+       {
+        "w": "供应",
+        "p": "gōngyìng",
+        "k": "core"
+       },
+       {
+        "w": "伙伴",
+        "p": "huǒbàn",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwèi",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "经营",
+        "p": "jīngyíng",
+        "k": "extra"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "人民币",
+        "p": "rénmínbì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "达到",
+        "p": "dádào",
+        "k": "extra"
+       },
+       {
+        "w": "历史",
+        "p": "lìshǐ",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "水平",
+        "p": "shuǐpíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "整体",
+        "p": "zhěngtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "预期",
+        "p": "yùqí",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "大家",
+        "p": "dàjiā",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "关心",
+        "p": "guānxīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "徐直军",
+        "p": "Xú Zhíjūn",
+        "k": "name"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "发货量",
+        "p": "fāhuòliàng",
+        "k": "core"
+       },
+       {
+        "w": "突破",
+        "p": "tūpò",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "百",
+        "p": "bǎi",
+        "k": "extra"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "年初",
+        "p": "niánchū",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "预期",
+        "p": "yùqí",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "未来",
+        "p": "wèilái",
+        "k": "extra"
+       },
+       {
+        "w": "五",
+        "p": "wǔ",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "昇腾",
+        "p": "Shēngténg",
+        "k": "name"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "十",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "倍",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "芯片",
+        "p": "xīnpiàn",
+        "k": "extra"
+       },
+       {
+        "w": "几乎",
+        "p": "jīhū",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "换",
+        "p": "huàn",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "代",
+        "p": "dài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "代",
+        "p": "dài",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "增加",
+        "p": "zēngjiā",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "倍",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwèi",
+        "k": "name"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "说明",
+        "p": "shuōmíng",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "百",
+        "p": "bǎi",
+        "k": "extra"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "哪",
+        "p": "nǎ",
+        "k": "extra"
+       },
+       {
+        "w": "些",
+        "p": "xiē",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "说明",
+        "p": "shuōmíng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "怎么",
+        "p": "zěnme",
+        "k": "extra"
+       },
+       {
+        "w": "统计",
+        "p": "tǒngjì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "徐直军",
+        "p": "Xú Zhíjūn",
+        "k": "name"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不管",
+        "p": "bùguǎn",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "基础设施",
+        "p": "jīchǔ shèshī",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "未来",
+        "p": "wèilái",
+        "k": "extra"
+       },
+       {
+        "w": "十",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "确定",
+        "p": "quèdìng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "机会",
+        "p": "jīhuì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "但是",
+        "p": "dànshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "真正",
+        "p": "zhēnzhèng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "需求",
+        "p": "xūqiú",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "而",
+        "p": "ér",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "供应",
+        "p": "gōngyìng",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "未来",
+        "p": "wèilái",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwèi",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "短板",
+        "p": "duǎnbǎn",
+        "k": "core"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "供应",
+        "p": "gōngyìng",
+        "k": "core"
+       },
+       {
+        "w": "不够",
+        "p": "bú gòu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "因为",
+        "p": "yīnwèi",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "需求",
+        "p": "xūqiú",
+        "k": "extra"
+       },
+       {
+        "w": "增长",
+        "p": "zēngzhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "太",
+        "p": "tài",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "关键",
+        "p": "guānjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "材料",
+        "p": "cáiliào",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "进",
+        "p": "jìn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "制造",
+        "p": "zhìzào",
+        "k": "core"
+       },
+       {
+        "w": "工艺",
+        "p": "gōngyì",
+        "k": "core"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "设备",
+        "p": "shèbèi",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "紧张",
+        "p": "jǐnzhāng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "希望",
+        "p": "xīwàng",
+        "k": "extra"
+       },
+       {
+        "w": "供应",
+        "p": "gōngyìng",
+        "k": "core"
+       },
+       {
+        "w": "商",
+        "p": "shāng",
+        "k": "extra"
+       },
+       {
+        "w": "提前",
+        "p": "tíqián",
+        "k": "extra"
+       },
+       {
+        "w": "准备",
+        "p": "zhǔnbèi",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "产能",
+        "p": "chǎnnéng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "国产",
+        "p": "guóchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "替",
+        "p": "tì",
+        "k": "extra"
+       },
+       {
+        "w": "代",
+        "p": "dài",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "徐直军",
+        "p": "Xú Zhíjūn",
+        "k": "name"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "能力",
+        "p": "nénglì",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "管理",
+        "p": "guǎnlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "西方",
+        "p": "xīfāng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "高端",
+        "p": "gāoduān",
+        "k": "extra"
+       },
+       {
+        "w": "工艺",
+        "p": "gōngyì",
+        "k": "core"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "关键",
+        "p": "guānjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "设备",
+        "p": "shèbèi",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "材料",
+        "p": "cáiliào",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "受到",
+        "p": "shòu dào",
+        "k": "extra"
+       },
+       {
+        "w": "管制",
+        "p": "guǎnzhì",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "半导体",
+        "p": "bàndǎotǐ",
+        "k": "extra"
+       },
+       {
+        "w": "制造",
+        "p": "zhìzào",
+        "k": "core"
+       },
+       {
+        "w": "工艺",
+        "p": "gōngyì",
+        "k": "core"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "相当",
+        "p": "xiāngdāng",
+        "k": "extra"
+       },
+       {
+        "w": "长",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "比较",
+        "p": "bǐjiào",
+        "k": "extra"
+       },
+       {
+        "w": "落后",
+        "p": "luòhòu",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "大家",
+        "p": "dàjiā",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "想",
+        "p": "xiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不断",
+        "p": "búduàn",
+        "k": "extra"
+       },
+       {
+        "w": "提高",
+        "p": "tígāo",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "质量",
+        "p": "zhìliàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "手机",
+        "p": "shǒujī",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "终端",
+        "p": "zhōngduān",
+        "k": "core"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "消息",
+        "p": "xiāoxí",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "那么",
+        "p": "nàme",
+        "k": "extra"
+       },
+       {
+        "w": "好了",
+        "p": "hǎo le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "鸿蒙",
+        "p": "Hóngméng",
+        "k": "name"
+       },
+       {
+        "w": "终端",
+        "p": "zhōngduān",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "数量",
+        "p": "shùliàng",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "因为",
+        "p": "yīnwèi",
+        "k": "extra"
+       },
+       {
+        "w": "存储",
+        "p": "cúnchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "价格",
+        "p": "jiàgé",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "涨",
+        "p": "zhǎng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "消费",
+        "p": "xiāofèi",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "比较",
+        "p": "bǐjiào",
+        "k": "extra"
+       },
+       {
+        "w": "低",
+        "p": "dī",
+        "k": "extra"
+       },
+       {
+        "w": "迷",
+        "p": "mí",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "华为",
+        "p": "Huáwèi",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "明",
+        "p": "míng",
+        "k": "extra"
+       },
+       {
+        "w": "后",
+        "p": "hòu",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "困难",
+        "p": "kùnnán",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "段",
+        "p": "duàn",
+        "k": "extra"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 不管…还是…，都… — dù là… hay…, đều…",
+    "b": [
+     "Cách dùng:",
+     "不管 nêu ra các khả năng (thường nối bằng 还是), vế sau dùng 都 để nói kết quả không đổi trong mọi trường hợp. Văn báo cũng hay dùng 无论…都… với cùng nghĩa.",
+     "在徐直军看来，不管是全球还是中国，算力基础设施都是未来十年最确定的机会。",
+     "Zài Xú Zhíjūn kànlái, bùguǎn shì quánqiú háishi Zhōngguó, suànlì jīchǔ shèshī dōu shì wèilái shí nián zuì quèdìng de jīhuì.",
+     "Theo Từ Trực Quân, dù là toàn cầu hay Trung Quốc, hạ tầng sức tính toán đều là cơ hội chắc chắn nhất trong mười năm tới."
+    ]
+   },
+   {
+    "h": "II. 不在A，而在B — không nằm ở A, mà nằm ở B",
+    "b": [
+     "Cách dùng:",
+     "Chỉ ra đúng chỗ của vấn đề: phủ định một chỗ (不在A) rồi khẳng định chỗ thật (而在B). Hay đi với 问题、关键、原因 làm chủ ngữ: 关键不在价格，而在质量.",
+     "但是，真正的问题不在需求，而在供应。",
+     "Dànshì, zhēnzhèng de wèntí bú zài xūqiú, ér zài gōngyìng.",
+     "Nhưng vấn đề thật sự không nằm ở nhu cầu, mà nằm ở nguồn cung."
+    ]
+   },
+   {
+    "h": "III. A + 在…上 + 比不上 + B — A về mặt… không bằng B",
+    "b": [
+     "Cách dùng:",
+     "比不上 = không sánh được, kém hơn; nhẹ nhàng hơn 不如 một chút trong khẩu ngữ. Cụm 在…上 đặt trước để nói so sánh về mặt nào (规模、能力、管理).",
+     "徐直军也说，中国企业在规模、能力和管理上还比不上西方的大公司。",
+     "Xú Zhíjūn yě shuō, Zhōngguó qǐyè zài guīmó、nénglì hé guǎnlǐ shang hái bǐ bu shàng xīfāng de dà gōngsī.",
+     "Từ Trực Quân cũng nói, doanh nghiệp Trung Quốc về quy mô, năng lực và quản lý vẫn chưa sánh được với các công ty lớn phương Tây."
+    ]
+   }
+  ],
+  "vocab": [
+   "副董事长",
+   "供应",
+   "发货量",
+   "短板",
+   "制造",
+   "工艺",
+   "产能",
+   "管制",
+   "落后",
+   "终端"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "李娜",
+    "title": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
+    "date": "2026-12-12",
+    "url": "https://www.yicai.com/news/103479632.html",
+    "accessed": "2026-12-13"
+   },
+   {
+    "role": "secondary",
+    "outlet": "南方都市报（搜狐转载）",
+    "author": "程洋",
+    "title": "徐直军：华为2026年营收有望破万亿，昇腾五年或增十倍",
+    "date": "2026-12-12",
+    "url": "https://www.sohu.com/a/1113960130_161795",
+    "accessed": "2026-12-13"
+   }
+  ]
+ }
+}

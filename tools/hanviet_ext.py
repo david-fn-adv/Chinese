@@ -50,7 +50,7 @@ CHARS_EXT = """
 柴:sài 互:hỗ
 伙:hỏa 抢:thưởng
 混:hỗn 导:đạo 盟:minh 纳:nạp 冯:phùng 琳:lâm 宏:hoằng
-闫:diêm 俊:tuấn
+闫:diêm 俊:tuấn 鸿:hồng 徐:từ
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
