@@ -54,6 +54,7 @@ Nguồn đã thử, đọc được toàn văn kèm ngày đăng:
 | 第一财经 `yicai.com` | kinh doanh · AI · vĩ mô | trang `/news/` có danh sách theo giờ, toàn văn đọc được |
 | 澎湃新闻 `thepaper.cn` | tin nhanh doanh nghiệp | dùng để **đối chiếu** |
 | 南方都市报 (bản đăng lại trên `sohu.com`) | doanh nghiệp · công nghệ | dùng để **đối chiếu**; ghi rõ "搜狐转载" trong `outlet` |
+| 科创板日报 (bản đăng lại trên `finance.sina.com.cn`) | thị trường vốn · doanh nghiệp | dùng để **đối chiếu**; ghi rõ "新浪财经转载" trong `outlet` |
 
 Thêm nguồn mới thì ghi vào bảng này trước khi dùng.
 

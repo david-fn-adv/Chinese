@@ -51,6 +51,7 @@ CHARS_EXT = """
 伙:hỏa 抢:thưởng
 混:hỗn 导:đạo 盟:minh 纳:nạp 冯:phùng 琳:lâm 宏:hoằng
 闫:diêm 俊:tuấn 鸿:hồng 徐:từ
+售:thụ
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
@@ -71,5 +72,6 @@ WORD_EXT = {
     '西藏': 'tây tạng',         # 藏 (zàng) trong địa danh đọc "tạng", không phải "tàng"
     '推理': 'suy lý',           # 推 trong 推理 đọc "suy" (suy luận), không phải "thôi"
     '重新': 'trùng tân',        # 重 (chóng) = lại, đọc "trùng"
+    '创办': 'sáng biện',        # 办 (辦) đọc "biện" như 办法 biện pháp
     '用处': 'dụng xứ',          # 处 = chỗ, chốn, đọc "xứ"          # 与 trong 参与 đọc "dự" (thanh 4), không phải "dữ"
 }
