@@ -1,0 +1,2043 @@
+{
+ "date": "2026-12-15",
+ "id": "N-20261215",
+ "draft": {
+  "title": "外汇局新政：企业跨境投融资更方便",
+  "vn": "Chính sách mới của Cục Ngoại hối: doanh nghiệp đầu tư, vay vốn xuyên biên giới thuận tiện hơn",
+  "en": "SAFE's new rules make cross-border investment and financing easier",
+  "paras": [
+   "12月14日，国家外汇管理局发布了一份新通知，目的是让企业的跨境投资和融资更方便。通知一共有11项措施，分成三个方面：直接投资、跨境融资和外汇登记。新政策从2027年1月15日开始执行。其实，早在10月，外汇局就公布过这份通知，向社会征求意见，现在才正式发布。",
+   "第一个方面是直接投资。外资企业的资本金和外债资金，以后可以直接结汇，支付到国内的人民币账户，每月不超过等值50万美元。据第一财经报道，以前这种支付每月最多只有20万美元。另外，中国企业到海外投资以后，境外公司每个月都要付房租、水电等小开支。新政策规定，企业向银行承诺资金的用途，就能把钱付到境外，每月不超过等值20万美元。",
+   "第二个方面是跨境融资，简单地说，就是向境外借钱。根据通知，创新型中小企业等科技企业，可以借用不超过等值1000万美元的外债；其中，有关部门选出来的一部分企业，上限可以到2000万美元。对需要资金的科技公司来说，这又多了一个融资的办法。",
+   "第三个方面是外汇登记。现在，企业到海外投资，只能在本地的银行办理登记。以后，在同一个省里，企业也可以去别的城市的银行办理。另外，更多业务可以在网上办理。外汇局的负责人表示，这样能减少企业的时间成本。通知还说，这些政策也可以用在跨境人民币业务上。"
+  ],
+  "points": [
+   {
+    "h": "I. 不超过 + 等值 X — không vượt quá (khoản) tương đương X",
+    "b": [
+     "Cách dùng:",
+     "不超过 + con số/hạn mức đặt mức trần; thêm 等值 trước số tiền ngoại tệ khi khoản đó có thể bằng đồng tiền khác nhưng tính quy đổi. Rất hay gặp trong văn bản chính sách tài chính: 每月不超过等值50万美元.",
+     "外资企业的资本金和外债资金，以后可以直接结汇，支付到国内的人民币账户，每月不超过等值50万美元。",
+     "Wàizī qǐyè de zīběnjīn hé wàizhài zījīn, yǐhòu kěyǐ zhíjiē jiéhuì, zhīfù dào guónèi de rénmínbì zhànghù, měi yuè bù chāoguò děngzhí wǔshí wàn měiyuán.",
+     "Vốn điều lệ và vốn vay nước ngoài của doanh nghiệp FDI sau này có thể kết hối trực tiếp, chi trả vào tài khoản nhân dân tệ trong nước, mỗi tháng không quá khoản tương đương 500 nghìn USD."
+    ]
+   },
+   {
+    "h": "II. 简单地说，就是… — nói đơn giản, tức là…",
+    "b": [
+     "Cách dùng:",
+     "Dùng sau một thuật ngữ để giải thích lại bằng lời thường. 就是 nối thuật ngữ với nghĩa giản dị của nó.",
+     "第二个方面是跨境融资，简单地说，就是向境外借钱。",
+     "Dì-èr ge fāngmiàn shì kuàjìng róngzī, jiǎndān de shuō, jiù shì xiàng jìngwài jiè qián.",
+     "Mặt thứ hai là huy động vốn xuyên biên giới, nói đơn giản tức là vay tiền từ nước ngoài."
+    ]
+   },
+   {
+    "h": "III. 对…来说 — đối với…mà nói",
+    "b": [
+     "Cách dùng:",
+     "对 + đối tượng + 来说 đặt đầu câu, nêu góc nhìn của ai đó; vế sau là đánh giá hoặc tác động lên đối tượng ấy.",
+     "对需要资金的科技公司来说，这又多了一个融资的办法。",
+     "Duì xūyào zījīn de kējì gōngsī lái shuō, zhè yòu duō le yí ge róngzī de bànfǎ.",
+     "Đối với các công ty công nghệ cần vốn, đây lại có thêm một cách huy động vốn."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "国家外汇管理局": {
+   "w": "国家外汇管理局",
+   "p": "Guójiā Wàihuì Guǎnlǐjú",
+   "hv": "Quốc Gia Ngoại Hối Quản Lý Cục",
+   "note": "Cục Quản lý Ngoại hối Nhà nước Trung Quốc (SAFE) — cơ quan quản lý ngoại hối, trực thuộc Ngân hàng Nhân dân Trung Quốc"
+  },
+  "外汇局": {
+   "w": "外汇局",
+   "p": "Wàihuìjú",
+   "hv": "Ngoại Hối Cục",
+   "note": "cách gọi tắt của 国家外汇管理局 (SAFE)"
+  }
+ },
+ "dict": {
+  "措施": {
+   "w": "措施",
+   "p": "cuòshī",
+   "hv": "thố thi",
+   "pos": "名",
+   "en": "measure; step",
+   "vn": "biện pháp: 出台措施 = đưa ra biện pháp",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "外资": {
+   "w": "外资",
+   "p": "wàizī",
+   "hv": "ngoại tư",
+   "pos": "名",
+   "en": "foreign capital",
+   "vn": "vốn nước ngoài, vốn FDI: 外资企业 = doanh nghiệp FDI",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "资本金": {
+   "w": "资本金",
+   "p": "zīběnjīn",
+   "hv": "tư bản kim",
+   "pos": "名",
+   "en": "registered capital; equity capital",
+   "vn": "vốn điều lệ, vốn chủ sở hữu góp vào doanh nghiệp",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "外债": {
+   "w": "外债",
+   "p": "wàizhài",
+   "hv": "ngoại trái",
+   "pos": "名",
+   "en": "foreign debt",
+   "vn": "nợ nước ngoài, khoản vay từ nước ngoài: 借用外债 = vay nợ nước ngoài",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "账户": {
+   "w": "账户",
+   "p": "zhànghù",
+   "hv": "trướng hộ",
+   "pos": "名",
+   "en": "(bank) account",
+   "vn": "tài khoản: 人民币账户 = tài khoản nhân dân tệ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "等值": {
+   "w": "等值",
+   "p": "děngzhí",
+   "hv": "đẳng trị",
+   "pos": "形",
+   "en": "equivalent in value",
+   "vn": "có giá trị tương đương: 等值50万美元 = tương đương 500 nghìn USD",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "承诺": {
+   "w": "承诺",
+   "p": "chéngnuò",
+   "hv": "thừa nặc",
+   "pos": "动",
+   "en": "to promise; to commit",
+   "vn": "cam kết, hứa: 向银行承诺 = cam kết với ngân hàng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "用途": {
+   "w": "用途",
+   "p": "yòngtú",
+   "hv": "dụng đồ",
+   "pos": "名",
+   "en": "use; purpose",
+   "vn": "mục đích sử dụng: 资金用途 = mục đích sử dụng vốn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "办理": {
+   "w": "办理",
+   "p": "bànlǐ",
+   "hv": "biện lý",
+   "pos": "动",
+   "en": "to handle; to process (procedures)",
+   "vn": "làm, xử lý (thủ tục): 办理登记 = làm thủ tục đăng ký",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  },
+  "上限": {
+   "w": "上限",
+   "p": "shàngxiàn",
+   "hv": "thượng hạn",
+   "pos": "名",
+   "en": "upper limit; cap",
+   "vn": "mức trần, giới hạn trên",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261215"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "杜川",
+   "title": "外汇局一揽子新政正式落地，11项举措提升跨境投融资便利化",
+   "date": "2026-12-14",
+   "url": "https://www.yicai.com/news/103482042.html",
+   "accessed": "2026-12-15"
+  },
+  {
+   "role": "secondary",
+   "outlet": "新浪科技",
+   "author": "新浪网记者（未署名）",
+   "title": "更好服务实体经济 跨境投融资便利化新政出台",
+   "date": "2026-12-14",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkecisi2380203.shtml",
+   "accessed": "2026-12-15"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261215",
+  "book": 4,
+  "no": 60,
+  "date": "2026-12-15",
+  "seq": 102,
+  "title": "外汇局新政：企业跨境投融资更方便",
+  "py": "wàihuìjúxīnzhèng：qǐyèkuàjìngtóuróngzīgèngfāngbiàn",
+  "en": "SAFE's new rules make cross-border investment and financing easier",
+  "vn": "Chính sách mới của Cục Ngoại hối: doanh nghiệp đầu tư, vay vốn xuyên biên giới thuận tiện hơn",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "14",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "国家外汇管理局",
+        "p": "Guójiā Wàihuì Guǎnlǐjú",
+        "k": "name"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "份",
+        "p": "fèn",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "通知",
+        "p": "tōngzhī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "目的",
+        "p": "mùdì",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "让",
+        "p": "ràng",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "跨境",
+        "p": "kuàjìng",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "融资",
+        "p": "róngzī",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "方便",
+        "p": "fāngbiàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "通知",
+        "p": "tōngzhī",
+        "k": "extra"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "项",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "措施",
+        "p": "cuòshī",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "成",
+        "p": "chéng",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "直接",
+        "p": "zhíjiē",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "跨境",
+        "p": "kuàjìng",
+        "k": "extra"
+       },
+       {
+        "w": "融资",
+        "p": "róngzī",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "外汇",
+        "p": "wàihuì",
+        "k": "extra"
+       },
+       {
+        "w": "登记",
+        "p": "dēngjì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "政策",
+        "p": "zhèngcè",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "2027",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "15",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "执行",
+        "p": "zhíxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "其实",
+        "p": "qíshí",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "早",
+        "p": "zǎo",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "10",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "外汇局",
+        "p": "Wàihuìjú",
+        "k": "name"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "公布",
+        "p": "gōngbù",
+        "k": "extra"
+       },
+       {
+        "w": "过",
+        "p": "guò",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "份",
+        "p": "fèn",
+        "k": "extra"
+       },
+       {
+        "w": "通知",
+        "p": "tōngzhī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "社会",
+        "p": "shèhuì",
+        "k": "extra"
+       },
+       {
+        "w": "征求",
+        "p": "zhēngqiú",
+        "k": "extra"
+       },
+       {
+        "w": "意见",
+        "p": "yìjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "才",
+        "p": "cái",
+        "k": "extra"
+       },
+       {
+        "w": "正式",
+        "p": "zhèngshì",
+        "k": "extra"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "直接",
+        "p": "zhíjiē",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "外资",
+        "p": "wàizī",
+        "k": "core"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "资本金",
+        "p": "zīběnjīn",
+        "k": "core"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "外债",
+        "p": "wàizhài",
+        "k": "core"
+       },
+       {
+        "w": "资金",
+        "p": "zījīn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "直接",
+        "p": "zhíjiē",
+        "k": "extra"
+       },
+       {
+        "w": "结汇",
+        "p": "jiéhuì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "国内",
+        "p": "guónèi",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "人民币",
+        "p": "rénmínbì",
+        "k": "extra"
+       },
+       {
+        "w": "账户",
+        "p": "zhànghù",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "等值",
+        "p": "děngzhí",
+        "k": "core"
+       },
+       {
+        "w": "50",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "20",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "另外",
+        "p": "lìngwài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "海外",
+        "p": "hǎiwài",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "境外",
+        "p": "jìngwài",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "付",
+        "p": "fù",
+        "k": "extra"
+       },
+       {
+        "w": "房租",
+        "p": "fángzū",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "水",
+        "p": "shuǐ",
+        "k": "extra"
+       },
+       {
+        "w": "电",
+        "p": "diàn",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "小",
+        "p": "xiǎo",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "支",
+        "p": "zhī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "政策",
+        "p": "zhèngcè",
+        "k": "extra"
+       },
+       {
+        "w": "规定",
+        "p": "guīdìng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "承诺",
+        "p": "chéngnuò",
+        "k": "core"
+       },
+       {
+        "w": "资金",
+        "p": "zījīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "用途",
+        "p": "yòngtú",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "付",
+        "p": "fù",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "境外",
+        "p": "jìngwài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "等值",
+        "p": "děngzhí",
+        "k": "core"
+       },
+       {
+        "w": "20",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "跨境",
+        "p": "kuàjìng",
+        "k": "extra"
+       },
+       {
+        "w": "融资",
+        "p": "róngzī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "简单",
+        "p": "jiǎndān",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "境外",
+        "p": "jìngwài",
+        "k": "extra"
+       },
+       {
+        "w": "借",
+        "p": "jiè",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "根据",
+        "p": "gēnjù",
+        "k": "extra"
+       },
+       {
+        "w": "通知",
+        "p": "tōngzhī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "创新型",
+        "p": "chuàngxīnxíng",
+        "k": "extra"
+       },
+       {
+        "w": "中",
+        "p": "zhōng",
+        "k": "extra"
+       },
+       {
+        "w": "小",
+        "p": "xiǎo",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "科技",
+        "p": "kējì",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "借",
+        "p": "jiè",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "等值",
+        "p": "děngzhí",
+        "k": "core"
+       },
+       {
+        "w": "1000",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "外债",
+        "p": "wàizhài",
+        "k": "core"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "其中",
+        "p": "qízhōng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "部门",
+        "p": "bùmén",
+        "k": "extra"
+       },
+       {
+        "w": "选",
+        "p": "xuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "上限",
+        "p": "shàngxiàn",
+        "k": "core"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "2000",
+        "k": "plain"
+       },
+       {
+        "w": "万",
+        "p": "wàn",
+        "k": "extra"
+       },
+       {
+        "w": "美元",
+        "p": "měiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "需要",
+        "p": "xūyào",
+        "k": "extra"
+       },
+       {
+        "w": "资金",
+        "p": "zījīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "科技",
+        "p": "kējì",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "又",
+        "p": "yòu",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "融资",
+        "p": "róngzī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "外汇",
+        "p": "wàihuì",
+        "k": "extra"
+       },
+       {
+        "w": "登记",
+        "p": "dēngjì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "海外",
+        "p": "hǎiwài",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "本",
+        "p": "běn",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "办理",
+        "p": "bànlǐ",
+        "k": "core"
+       },
+       {
+        "w": "登记",
+        "p": "dēngjì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "省",
+        "p": "shěng",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "别的",
+        "p": "biéde",
+        "k": "extra"
+       },
+       {
+        "w": "城市",
+        "p": "chéngshì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "办理",
+        "p": "bànlǐ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "另外",
+        "p": "lìngwài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "网上",
+        "p": "wǎngshàng",
+        "k": "extra"
+       },
+       {
+        "w": "办理",
+        "p": "bànlǐ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "外汇局",
+        "p": "Wàihuìjú",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "负责",
+        "p": "fùzé",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这样",
+        "p": "zhè yàng",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "减少",
+        "p": "jiǎnshǎo",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "成本",
+        "p": "chéngběn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "通知",
+        "p": "tōngzhī",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "政策",
+        "p": "zhèngcè",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "跨境",
+        "p": "kuàjìng",
+        "k": "extra"
+       },
+       {
+        "w": "人民币",
+        "p": "rénmínbì",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 不超过 + 等值 X — không vượt quá (khoản) tương đương X",
+    "b": [
+     "Cách dùng:",
+     "不超过 + con số/hạn mức đặt mức trần; thêm 等值 trước số tiền ngoại tệ khi khoản đó có thể bằng đồng tiền khác nhưng tính quy đổi. Rất hay gặp trong văn bản chính sách tài chính: 每月不超过等值50万美元.",
+     "外资企业的资本金和外债资金，以后可以直接结汇，支付到国内的人民币账户，每月不超过等值50万美元。",
+     "Wàizī qǐyè de zīběnjīn hé wàizhài zījīn, yǐhòu kěyǐ zhíjiē jiéhuì, zhīfù dào guónèi de rénmínbì zhànghù, měi yuè bù chāoguò děngzhí wǔshí wàn měiyuán.",
+     "Vốn điều lệ và vốn vay nước ngoài của doanh nghiệp FDI sau này có thể kết hối trực tiếp, chi trả vào tài khoản nhân dân tệ trong nước, mỗi tháng không quá khoản tương đương 500 nghìn USD."
+    ]
+   },
+   {
+    "h": "II. 简单地说，就是… — nói đơn giản, tức là…",
+    "b": [
+     "Cách dùng:",
+     "Dùng sau một thuật ngữ để giải thích lại bằng lời thường. 就是 nối thuật ngữ với nghĩa giản dị của nó.",
+     "第二个方面是跨境融资，简单地说，就是向境外借钱。",
+     "Dì-èr ge fāngmiàn shì kuàjìng róngzī, jiǎndān de shuō, jiù shì xiàng jìngwài jiè qián.",
+     "Mặt thứ hai là huy động vốn xuyên biên giới, nói đơn giản tức là vay tiền từ nước ngoài."
+    ]
+   },
+   {
+    "h": "III. 对…来说 — đối với…mà nói",
+    "b": [
+     "Cách dùng:",
+     "对 + đối tượng + 来说 đặt đầu câu, nêu góc nhìn của ai đó; vế sau là đánh giá hoặc tác động lên đối tượng ấy.",
+     "对需要资金的科技公司来说，这又多了一个融资的办法。",
+     "Duì xūyào zījīn de kējì gōngsī lái shuō, zhè yòu duō le yí ge róngzī de bànfǎ.",
+     "Đối với các công ty công nghệ cần vốn, đây lại có thêm một cách huy động vốn."
+    ]
+   }
+  ],
+  "vocab": [
+   "措施",
+   "外资",
+   "资本金",
+   "外债",
+   "账户",
+   "等值",
+   "承诺",
+   "用途",
+   "办理",
+   "上限"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "杜川",
+    "title": "外汇局一揽子新政正式落地，11项举措提升跨境投融资便利化",
+    "date": "2026-12-14",
+    "url": "https://www.yicai.com/news/103482042.html",
+    "accessed": "2026-12-15"
+   },
+   {
+    "role": "secondary",
+    "outlet": "新浪科技",
+    "author": "新浪网记者（未署名）",
+    "title": "更好服务实体经济 跨境投融资便利化新政出台",
+    "date": "2026-12-14",
+    "url": "https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkecisi2380203.shtml",
+    "accessed": "2026-12-15"
+   }
+  ]
+ }
+}

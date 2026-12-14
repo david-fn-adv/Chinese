@@ -28,6 +28,7 @@ CHARS_EXT = """
 债:trái 涛:đào
 峡:hiệp 杰:kiệt
 仓:thương 库:khố 案:án 赔:bồi 忧:ưu
+承:thừa 诺:nặc 措:thố 施:thi
 略:lược 钩:câu 璞:phác
 谓:vị 鲲:côn 鹏:bằng
 恶:ác 冲:xung 击:kích
