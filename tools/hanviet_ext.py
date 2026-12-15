@@ -53,6 +53,7 @@ CHARS_EXT = """
 混:hỗn 导:đạo 盟:minh 纳:nạp 冯:phùng 琳:lâm 宏:hoằng
 闫:diêm 俊:tuấn 鸿:hồng 徐:từ
 售:thụ
+障:chướng 硬:ngạnh 唐:đường 劲:kính 草:thảo 琬:uyển 吕:lữ 彤:đồng
 """
 
 # Từ ghép có âm khác cách ghép từng chữ

@@ -1,0 +1,2154 @@
+{
+ "date": "2026-12-16",
+ "id": "N-20261216",
+ "draft": {
+  "title": "长期资金进了创投，退出还是难",
+  "vn": "“Tiền dài hạn” đổ vào đầu tư mạo hiểm, thoái vốn vẫn khó",
+  "en": "Long-term money pours into venture capital, but exits remain hard",
+  "paras": [
+   "12月7日，财政部和人力资源社会保障部发布了《全国社会保障基金境内投资管理办法》。办法规定，社保基金的直接股权投资和非上市公司优先股，比例合计不能超过20%；产业投资基金和股权投资基金，比例合计不能超过10%。社保基金这种可以放很多年的钱，被叫做“长钱”。",
+   "12月12日到13日，2026第八届中国母基金50人论坛举行。据第一财经报道，母基金研究中心的创始人唐劲草说，今年一级市场的一个重要变化，是长钱越来越多：保险资金、社保基金和银行的投资公司都在进来。现在，政府资金和国有资本占创投基金规模的90%以上。今年前11个月新成立的母基金里，国资的有53只，注册资本2779.80亿元；民营的只有7只，注册资本22.68亿元。",
+   "钱多了，问题也来了。第一个问题是怎么投。人保资本的舒琬婷说，大家都在找好的科技项目，竞争很大。有的技术还不清楚哪条路对，投得太早，可能投错；等看清楚了再投，机会可能已经没有了。",
+   "第二个问题是退出，就是怎么把投出去的钱拿回来。今年前11个月，新成立的并购基金和S基金一共只有68只，只占同期备案基金数量的0.93%。唐劲草说：“退不出去，就不敢投远的。”",
+   "国家绿色发展基金的吕彤轩认为，硬科技项目从技术验证到盈利，往往需要5到8年。对政府的基金，考核的办法也应该变化，“不要看单个项目的短期盈亏”。"
+  ],
+  "points": [
+   {
+    "h": "I. 被叫做… — được gọi là…",
+    "b": [
+     "Cách dùng:",
+     "A + 被叫做 + B: câu bị động không nêu ai gọi, dùng để giới thiệu một tên gọi hay thuật ngữ. Thuật ngữ mới thường đặt trong ngoặc kép.",
+     "社保基金这种可以放很多年的钱，被叫做“长钱”。",
+     "Shèbǎo jījīn zhè zhǒng kěyǐ fàng hěn duō nián de qián, bèi jiàozuò “cháng qián”.",
+     "Loại tiền có thể để nhiều năm như quỹ an sinh xã hội được gọi là “tiền dài hạn”."
+    ]
+   },
+   {
+    "h": "II. 等…了再… — đợi… rồi mới…",
+    "b": [
+     "Cách dùng:",
+     "等 + việc A + 了 + 再 + việc B: làm B sau khi A đã xong. 再 ở đây nghĩa là “rồi mới”, không phải “lại”. Vế sau thường nêu hậu quả của việc chờ.",
+     "有的技术还不清楚哪条路对，投得太早，可能投错；等看清楚了再投，机会可能已经没有了。",
+     "Yǒude jìshù hái bù qīngchu nǎ tiáo lù duì, tóu de tài zǎo, kěnéng tóu cuò; děng kàn qīngchu le zài tóu, jīhuì kěnéng yǐjīng méiyǒu le.",
+     "Có công nghệ còn chưa rõ hướng nào đúng, đầu tư quá sớm thì có thể đầu tư sai; đợi nhìn rõ rồi mới đầu tư thì cơ hội có thể đã không còn."
+    ]
+   },
+   {
+    "h": "III. V不出去，就不敢… — không V ra được thì không dám…",
+    "b": [
+     "Cách dùng:",
+     "Động từ + 不 + bổ ngữ xu hướng (出去) diễn tả “không làm được”: 退不出去 = không thoái vốn ra được. Vế đầu là điều kiện ngầm (không cần 如果), vế sau dùng 就 nêu kết quả.",
+     "唐劲草说：“退不出去，就不敢投远的。”",
+     "Táng Jìngcǎo shuō: “Tuì bu chūqù, jiù bù gǎn tóu yuǎn de.”",
+     "Đường Kính Thảo nói: “Không thoái vốn ra được thì không dám đầu tư vào những thứ xa.”"
+    ]
+   }
+  ]
+ },
+ "names": {
+  "财政部": {
+   "w": "财政部",
+   "p": "Cáizhèngbù",
+   "hv": "Tài Chính Bộ",
+   "note": "Bộ Tài chính Trung Quốc"
+  },
+  "人力资源社会保障部": {
+   "w": "人力资源社会保障部",
+   "p": "Rénlì Zīyuán Shèhuì Bǎozhàngbù",
+   "hv": "Nhân Lực Tư Nguyên Xã Hội Bảo Chướng Bộ",
+   "note": "Bộ Nguồn nhân lực và An sinh xã hội Trung Quốc"
+  },
+  "第一财经": {
+   "w": "第一财经",
+   "p": "Dìyī Cáijīng",
+   "hv": "Đệ Nhất Tài Kinh",
+   "note": "Yicai — tập đoàn truyền thông tài chính ở Thượng Hải"
+  },
+  "母基金研究中心": {
+   "w": "母基金研究中心",
+   "p": "Mǔjījīn Yánjiū Zhōngxīn",
+   "hv": "Mẫu Cơ Kim Nghiên Cứu Trung Tâm",
+   "note": "China FOF Research Center — đơn vị nghiên cứu về quỹ mẹ, tổ chức 中国母基金50人论坛"
+  },
+  "唐劲草": {
+   "w": "唐劲草",
+   "p": "Táng Jìngcǎo",
+   "hv": "Đường Kính Thảo",
+   "note": "Đường Kính Thảo — người sáng lập 母基金研究中心, chủ tịch 水木资本"
+  },
+  "人保资本": {
+   "w": "人保资本",
+   "p": "Rénbǎo Zīběn",
+   "hv": "Nhân Bảo Tư Bản",
+   "note": "PICC Capital — công ty đầu tư thuộc tập đoàn bảo hiểm PICC (中国人保)"
+  },
+  "舒琬婷": {
+   "w": "舒琬婷",
+   "p": "Shū Wǎntíng",
+   "hv": "Thư Uyển Đình",
+   "note": "Thư Uyển Đình — trợ lý tổng giám đốc mảng cổ phần (股权) của 人保资本"
+  },
+  "国家绿色发展基金": {
+   "w": "国家绿色发展基金",
+   "p": "Guójiā Lǜsè Fāzhǎn Jījīn",
+   "hv": "Quốc Gia Lục Sắc Phát Triển Cơ Kim",
+   "note": "Quỹ Phát triển Xanh Quốc gia Trung Quốc — quỹ cấp nhà nước"
+  },
+  "吕彤轩": {
+   "w": "吕彤轩",
+   "p": "Lǚ Tóngxuān",
+   "hv": "Lữ Đồng Hiên",
+   "note": "Lữ Đồng Hiên — phó tổng giám đốc 国家绿色发展基金"
+  }
+ },
+ "dict": {
+  "保障": {
+   "w": "保障",
+   "p": "bǎozhàng",
+   "hv": "bảo chướng",
+   "pos": "动/名",
+   "en": "to guarantee; security",
+   "vn": "bảo đảm; sự bảo đảm: 社会保障 = an sinh xã hội",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "社保": {
+   "w": "社保",
+   "p": "shèbǎo",
+   "hv": "xã bảo",
+   "pos": "名",
+   "en": "social security (short form)",
+   "vn": "an sinh xã hội, bảo hiểm xã hội (gọi tắt của 社会保障): 社保基金 = quỹ an sinh xã hội",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "优先股": {
+   "w": "优先股",
+   "p": "yōuxiāngǔ",
+   "hv": "ưu tiên cổ",
+   "pos": "名",
+   "en": "preferred shares",
+   "vn": "cổ phiếu ưu đãi",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "合计": {
+   "w": "合计",
+   "p": "héjì",
+   "hv": "hợp kế",
+   "pos": "动",
+   "en": "to total; combined",
+   "vn": "tính gộp, tổng cộng: 合计不能超过20% = gộp lại không được quá 20%",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "母基金": {
+   "w": "母基金",
+   "p": "mǔjījīn",
+   "hv": "mẫu cơ kim",
+   "pos": "名",
+   "en": "fund of funds",
+   "vn": "quỹ mẹ, quỹ của các quỹ (FoF) — quỹ rót vốn vào các quỹ khác",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "论坛": {
+   "w": "论坛",
+   "p": "lùntán",
+   "hv": "luận đàn",
+   "pos": "名",
+   "en": "forum",
+   "vn": "diễn đàn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "退出": {
+   "w": "退出",
+   "p": "tuìchū",
+   "hv": "thoái xuất",
+   "pos": "动/名",
+   "en": "to exit; exit",
+   "vn": "rút ra; (đầu tư) thoái vốn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "并购": {
+   "w": "并购",
+   "p": "bìnggòu",
+   "hv": "tịnh cấu",
+   "pos": "动/名",
+   "en": "mergers and acquisitions",
+   "vn": "mua bán – sáp nhập (M&A): 并购基金 = quỹ M&A",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "备案": {
+   "w": "备案",
+   "p": "bèi'àn",
+   "hv": "bị án",
+   "pos": "动",
+   "en": "to file for the record; to register",
+   "vn": "đăng ký lưu hồ sơ (với cơ quan quản lý): 备案基金 = quỹ đã đăng ký",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "硬科技": {
+   "w": "硬科技",
+   "p": "yìngkējì",
+   "hv": "ngạnh khoa kĩ",
+   "pos": "名",
+   "en": "hard tech; deep tech",
+   "vn": "công nghệ lõi, công nghệ “cứng” (chip, vật liệu, hàng không vũ trụ…)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "考核": {
+   "w": "考核",
+   "p": "kǎohé",
+   "hv": "khảo hạch",
+   "pos": "动/名",
+   "en": "to assess; performance evaluation",
+   "vn": "đánh giá, sát hạch kết quả công việc",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  },
+  "盈亏": {
+   "w": "盈亏",
+   "p": "yíngkuī",
+   "hv": "doanh khuy",
+   "pos": "名",
+   "en": "profit and loss",
+   "vn": "lãi lỗ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261216"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "梁晓璇",
+   "title": "“长钱”加码一级市场，投早投小还有哪些顾虑",
+   "date": "2026-12-15",
+   "url": "https://www.yicai.com/news/103483837.html",
+   "accessed": "2026-12-16"
+  },
+  {
+   "role": "secondary",
+   "outlet": "财联社",
+   "author": "财联社（未署名）",
+   "title": "两部门：全国社会保障基金投资股票、存托凭证、混合型证券投资基金等合计不得高于40%",
+   "date": "2026-12-07",
+   "url": "https://www.cls.cn/detail/2555116",
+   "accessed": "2026-12-16"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261216",
+  "book": 4,
+  "no": 61,
+  "date": "2026-12-16",
+  "seq": 103,
+  "title": "长期资金进了创投，退出还是难",
+  "py": "chángqīzījīnjìnlechuàngtóu，tuìchūháishìnán",
+  "en": "Long-term money pours into venture capital, but exits remain hard",
+  "vn": "“Tiền dài hạn” đổ vào đầu tư mạo hiểm, thoái vốn vẫn khó",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "7",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "财政部",
+        "p": "Cáizhèngbù",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "人力资源社会保障部",
+        "p": "Rénlì Zīyuán Shèhuì Bǎozhàngbù",
+        "k": "name"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "《",
+        "k": "punct"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "社会",
+        "p": "shèhuì",
+        "k": "extra"
+       },
+       {
+        "w": "保障",
+        "p": "bǎozhàng",
+        "k": "core"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "境内",
+        "p": "jìngnèi",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "管理",
+        "p": "guǎnlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "》",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "规定",
+        "p": "guīdìng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "社保",
+        "p": "shèbǎo",
+        "k": "core"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "直接",
+        "p": "zhíjiē",
+        "k": "extra"
+       },
+       {
+        "w": "股权",
+        "p": "gǔquán",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "非",
+        "p": "fēi",
+        "k": "extra"
+       },
+       {
+        "w": "上市",
+        "p": "shàngshì",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "优先股",
+        "p": "yōuxiāngǔ",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "比例",
+        "p": "bǐlì",
+        "k": "extra"
+       },
+       {
+        "w": "合计",
+        "p": "héjì",
+        "k": "core"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "20%",
+        "k": "plain"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "产业",
+        "p": "chǎnyè",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "股权",
+        "p": "gǔquán",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "比例",
+        "p": "bǐlì",
+        "k": "extra"
+       },
+       {
+        "w": "合计",
+        "p": "héjì",
+        "k": "core"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "10%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "社保",
+        "p": "shèbǎo",
+        "k": "core"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "叫",
+        "p": "jiào",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "长",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "13",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2026",
+        "k": "plain"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "八",
+        "p": "bā",
+        "k": "extra"
+       },
+       {
+        "w": "届",
+        "p": "jiè",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "母基金",
+        "p": "mǔjījīn",
+        "k": "core"
+       },
+       {
+        "w": "50",
+        "k": "plain"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "论坛",
+        "p": "lùntán",
+        "k": "core"
+       },
+       {
+        "w": "举行",
+        "p": "jǔxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dìyī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "母基金研究中心",
+        "p": "Mǔjījīn Yánjiū Zhōngxīn",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "创始人",
+        "p": "chuàngshǐrén",
+        "k": "extra"
+       },
+       {
+        "w": "唐劲草",
+        "p": "Táng Jìngcǎo",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "一级市场",
+        "p": "yījí shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "重要",
+        "p": "zhòngyào",
+        "k": "extra"
+       },
+       {
+        "w": "变化",
+        "p": "biànhuà",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "长",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "越来越",
+        "p": "yuèláiyuè",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "保险",
+        "p": "bǎoxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "资金",
+        "p": "zījīn",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "社保",
+        "p": "shèbǎo",
+        "k": "core"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "进",
+        "p": "jìn",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "政府",
+        "p": "zhèngfǔ",
+        "k": "extra"
+       },
+       {
+        "w": "资金",
+        "p": "zījīn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "国有",
+        "p": "guóyǒu",
+        "k": "extra"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "占",
+        "p": "zhàn",
+        "k": "extra"
+       },
+       {
+        "w": "创投",
+        "p": "chuàngtóu",
+        "k": "extra"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "90%",
+        "k": "plain"
+       },
+       {
+        "w": "以上",
+        "p": "yǐshàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "前",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "成立",
+        "p": "chénglì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "母基金",
+        "p": "mǔjījīn",
+        "k": "core"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "国资",
+        "p": "guózī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "53",
+        "k": "plain"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "注册",
+        "p": "zhùcè",
+        "k": "extra"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "2779",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "80",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "民营",
+        "p": "mínyíng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "7",
+        "k": "plain"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "注册",
+        "p": "zhùcè",
+        "k": "extra"
+       },
+       {
+        "w": "资本",
+        "p": "zīběn",
+        "k": "extra"
+       },
+       {
+        "w": "22",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "68",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "怎么",
+        "p": "zěnme",
+        "k": "extra"
+       },
+       {
+        "w": "投",
+        "p": "tóu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "人保资本",
+        "p": "Rénbǎo Zīběn",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "舒琬婷",
+        "p": "Shū Wǎntíng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "大家",
+        "p": "dàjiā",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "找",
+        "p": "zhǎo",
+        "k": "extra"
+       },
+       {
+        "w": "好的",
+        "p": "hǎode",
+        "k": "extra"
+       },
+       {
+        "w": "科技",
+        "p": "kējì",
+        "k": "extra"
+       },
+       {
+        "w": "项目",
+        "p": "xiàngmù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "竞争",
+        "p": "jìngzhēng",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "哪",
+        "p": "nǎ",
+        "k": "extra"
+       },
+       {
+        "w": "条",
+        "p": "tiáo",
+        "k": "extra"
+       },
+       {
+        "w": "路",
+        "p": "lù",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "投",
+        "p": "tóu",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "太",
+        "p": "tài",
+        "k": "extra"
+       },
+       {
+        "w": "早",
+        "p": "zǎo",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "投",
+        "p": "tóu",
+        "k": "extra"
+       },
+       {
+        "w": "错",
+        "p": "cuò",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "投",
+        "p": "tóu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "机会",
+        "p": "jīhuì",
+        "k": "extra"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "退出",
+        "p": "tuìchū",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "怎么",
+        "p": "zěnme",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "投",
+        "p": "tóu",
+        "k": "extra"
+       },
+       {
+        "w": "出去",
+        "p": "chūqù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "拿",
+        "p": "ná",
+        "k": "extra"
+       },
+       {
+        "w": "回来",
+        "p": "huílái",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "前",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "成立",
+        "p": "chénglì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "并购",
+        "p": "bìnggòu",
+        "k": "core"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "S",
+        "k": "plain"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "68",
+        "k": "plain"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "占",
+        "p": "zhàn",
+        "k": "extra"
+       },
+       {
+        "w": "同期",
+        "p": "tóngqī",
+        "k": "extra"
+       },
+       {
+        "w": "备案",
+        "p": "bèi'àn",
+        "k": "core"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "数量",
+        "p": "shùliàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "0",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "93%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "唐劲草",
+        "p": "Táng Jìngcǎo",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "退",
+        "p": "tuì",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "出去",
+        "p": "chūqù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "敢",
+        "p": "gǎn",
+        "k": "extra"
+       },
+       {
+        "w": "投",
+        "p": "tóu",
+        "k": "extra"
+       },
+       {
+        "w": "远",
+        "p": "yuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "国家绿色发展基金",
+        "p": "Guójiā Lǜsè Fāzhǎn Jījīn",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "吕彤轩",
+        "p": "Lǚ Tóngxuān",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "硬科技",
+        "p": "yìngkējì",
+        "k": "core"
+       },
+       {
+        "w": "项目",
+        "p": "xiàngmù",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "验证",
+        "p": "yànzhèng",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "盈利",
+        "p": "yínglì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "往往",
+        "p": "wǎngwǎng",
+        "k": "extra"
+       },
+       {
+        "w": "需要",
+        "p": "xūyào",
+        "k": "extra"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "8",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "政府",
+        "p": "zhèngfǔ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "考核",
+        "p": "kǎohé",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "应该",
+        "p": "yīnggāi",
+        "k": "extra"
+       },
+       {
+        "w": "变化",
+        "p": "biànhuà",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "单",
+        "p": "dān",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "项目",
+        "p": "xiàngmù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "短期",
+        "p": "duǎnqī",
+        "k": "extra"
+       },
+       {
+        "w": "盈亏",
+        "p": "yíngkuī",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 被叫做… — được gọi là…",
+    "b": [
+     "Cách dùng:",
+     "A + 被叫做 + B: câu bị động không nêu ai gọi, dùng để giới thiệu một tên gọi hay thuật ngữ. Thuật ngữ mới thường đặt trong ngoặc kép.",
+     "社保基金这种可以放很多年的钱，被叫做“长钱”。",
+     "Shèbǎo jījīn zhè zhǒng kěyǐ fàng hěn duō nián de qián, bèi jiàozuò “cháng qián”.",
+     "Loại tiền có thể để nhiều năm như quỹ an sinh xã hội được gọi là “tiền dài hạn”."
+    ]
+   },
+   {
+    "h": "II. 等…了再… — đợi… rồi mới…",
+    "b": [
+     "Cách dùng:",
+     "等 + việc A + 了 + 再 + việc B: làm B sau khi A đã xong. 再 ở đây nghĩa là “rồi mới”, không phải “lại”. Vế sau thường nêu hậu quả của việc chờ.",
+     "有的技术还不清楚哪条路对，投得太早，可能投错；等看清楚了再投，机会可能已经没有了。",
+     "Yǒude jìshù hái bù qīngchu nǎ tiáo lù duì, tóu de tài zǎo, kěnéng tóu cuò; děng kàn qīngchu le zài tóu, jīhuì kěnéng yǐjīng méiyǒu le.",
+     "Có công nghệ còn chưa rõ hướng nào đúng, đầu tư quá sớm thì có thể đầu tư sai; đợi nhìn rõ rồi mới đầu tư thì cơ hội có thể đã không còn."
+    ]
+   },
+   {
+    "h": "III. V不出去，就不敢… — không V ra được thì không dám…",
+    "b": [
+     "Cách dùng:",
+     "Động từ + 不 + bổ ngữ xu hướng (出去) diễn tả “không làm được”: 退不出去 = không thoái vốn ra được. Vế đầu là điều kiện ngầm (không cần 如果), vế sau dùng 就 nêu kết quả.",
+     "唐劲草说：“退不出去，就不敢投远的。”",
+     "Táng Jìngcǎo shuō: “Tuì bu chūqù, jiù bù gǎn tóu yuǎn de.”",
+     "Đường Kính Thảo nói: “Không thoái vốn ra được thì không dám đầu tư vào những thứ xa.”"
+    ]
+   }
+  ],
+  "vocab": [
+   "保障",
+   "社保",
+   "优先股",
+   "合计",
+   "母基金",
+   "论坛",
+   "退出",
+   "并购",
+   "备案",
+   "硬科技",
+   "考核",
+   "盈亏"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "梁晓璇",
+    "title": "“长钱”加码一级市场，投早投小还有哪些顾虑",
+    "date": "2026-12-15",
+    "url": "https://www.yicai.com/news/103483837.html",
+    "accessed": "2026-12-16"
+   },
+   {
+    "role": "secondary",
+    "outlet": "财联社",
+    "author": "财联社（未署名）",
+    "title": "两部门：全国社会保障基金投资股票、存托凭证、混合型证券投资基金等合计不得高于40%",
+    "date": "2026-12-07",
+    "url": "https://www.cls.cn/detail/2555116",
+    "accessed": "2026-12-16"
+   }
+  ]
+ }
+}
