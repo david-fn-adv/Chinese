@@ -7,7 +7,7 @@ trong bài; không đoán, không thêm hàng loạt. Cổng kiểm tra chặn n
 
 CHARS_EXT = """
 布:bố 析:tích 翼:dực 据:cứ 算:toán 模:mô 投:đầu 智:trí 务:vụ 增:tăng 缓:hoãn
-涨:trướng 峰:phong 谷:cốc 按:án 贷:thải 良:lương
+涨:trướng 峰:phong 谷:cốc 按:án 贷:thải 良:lương 页:hiệt 默:mặc
 融:dung 估:cổ 股:cổ 芯:tâm 额:ngạch
 募:mộ 截:tiệt 者:giả 券:khoán 江:giang 丰:phong 旭:húc 创:sáng
 抵:để 押:áp 耗:hao 评:bình 央:ương 显:hiển

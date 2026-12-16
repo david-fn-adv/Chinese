@@ -1,0 +1,2150 @@
+{
+ "date": "2026-12-17",
+ "id": "N-20261217",
+ "draft": {
+  "title": "8款应用被点名：付款页面上的贷款",
+  "vn": "8 ứng dụng bị nêu tên: khoản vay nằm ngay trên trang thanh toán",
+  "en": "Eight apps named over loans on the checkout page",
+  "paras": [
+   "12月16日晚上，中国互联网金融协会发布了一份通报，说的是金融产品网络营销的整改情况。协会检查了很多常用的手机应用，看用户付款的页面上有没有问题。检查的情况截止到12月15日。结果，有8款应用被点名，整改还不到位。",
+   "这8款应用是：快手、哔哩哔哩、抖音商城、红果短剧、美团、大众点评、拼多多和苏宁易购。据北京商报报道，前四家有两个问题：支付工具和信贷产品没有完全分开展示，也没有说清楚产品的性质或者服务主体。美团、大众点评和拼多多只有第一个问题，苏宁易购只有第二个问题。简单地说，用户买东西付款的时候，页面上放着借钱的产品，可是没写清楚这是贷款，也没写清楚钱是谁借给你的。",
+   "通报里也有好消息。淘宝、京东、微信、小红书等12家平台已经完成整改。",
+   "协会要求，被点名的平台要在15个工作日以内完成整改，并提交报告。对多次检查还有问题的平台，协会会把它们交给金融管理部门处理。",
+   "这次检查的根据是《金融产品网络营销管理办法》。办法从9月30日开始实施，到现在已经两个多月了。据第一财经报道，问题并没有完全改好：有的平台把信贷的入口放到了付款页面，还把信贷产品放在最前面，或者默认选好。对用户来说，付款以前多看一下，才不会不知不觉借了钱。"
+  ],
+  "points": [
+   {
+    "h": "I. 截止到 + thời điểm — tính đến (hết) ngày…",
+    "b": [
+     "Cách dùng:",
+     "截止到 + ngày/giờ nêu mốc chốt số liệu hoặc hạn cuối. Rất hay gặp trong thông báo, báo cáo: 截止到12月15日 = tính đến ngày 15/12.",
+     "检查的情况截止到12月15日。",
+     "Jiǎnchá de qíngkuàng jiézhǐ dào shí'èr yuè shíwǔ rì.",
+     "Tình hình kiểm tra được chốt đến ngày 15 tháng 12."
+    ]
+   },
+   {
+    "h": "II. 被 + động từ — câu bị động trong tin tức",
+    "b": [
+     "Cách dùng:",
+     "被 + động từ (không cần nêu ai làm) cho biết chủ ngữ chịu tác động. 被点名 = bị nêu tên; có thể đặt cả cụm trước 的 để bổ nghĩa cho danh từ: 被点名的平台.",
+     "结果，有8款应用被点名，整改还不到位。",
+     "Jiéguǒ, yǒu bā kuǎn yìngyòng bèi diǎnmíng, zhěnggǎi hái bú dàowèi.",
+     "Kết quả, có 8 ứng dụng bị nêu tên, việc chỉnh sửa vẫn chưa đạt yêu cầu."
+    ]
+   },
+   {
+    "h": "III. 并 + 没有/不 — nhấn mạnh phủ định: hoàn toàn chưa / thật ra không",
+    "b": [
+     "Cách dùng:",
+     "并 đặt trước 没有 hoặc 不 để bác lại điều người ta tưởng là đúng. Ở đây: tưởng có quy định rồi thì xong, nhưng thật ra chưa.",
+     "据第一财经报道，问题并没有完全改好：有的平台把信贷的入口放到了付款页面，还把信贷产品放在最前面，或者默认选好。",
+     "Jù Dì-yī Cáijīng bàodào, wèntí bìng méiyǒu wánquán gǎi hǎo: yǒude píngtái bǎ xìndài de rùkǒu fàng dào le fùkuǎn yèmiàn, hái bǎ xìndài chǎnpǐn fàng zài zuì qiánmiàn, huòzhě mòrèn xuǎn hǎo.",
+     "Theo Yicai đưa tin, vấn đề thật ra chưa được sửa xong hẳn: có nền tảng chuyển lối vào tín dụng sang trang thanh toán, còn đặt sản phẩm tín dụng lên đầu, hoặc chọn sẵn mặc định."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "中国互联网金融协会": {
+   "w": "中国互联网金融协会",
+   "p": "Zhōngguó Hùliánwǎng Jīnróng Xiéhuì",
+   "hv": "Trung Quốc Hỗ Liên Võng Kim Dung Hiệp Hội",
+   "note": "Hiệp hội Tài chính Internet Trung Quốc (NIFA, gọi tắt 互金协会) — tổ chức tự quản của ngành, do Ngân hàng Nhân dân Trung Quốc chủ trì thành lập"
+  },
+  "快手": {
+   "w": "快手",
+   "p": "Kuàishǒu",
+   "hv": "Khoái Thủ",
+   "note": "Kuaishou — nền tảng video ngắn"
+  },
+  "哔哩哔哩": {
+   "w": "哔哩哔哩",
+   "p": "Bìlībìlī",
+   "hv": "Tất Lí Tất Lí",
+   "note": "Bilibili (B站) — nền tảng video"
+  },
+  "抖音商城": {
+   "w": "抖音商城",
+   "p": "Dǒuyīn Shāngchéng",
+   "hv": "Đẩu Âm Thương Thành",
+   "note": "Douyin Mall — ứng dụng mua sắm của Douyin (ByteDance)"
+  },
+  "红果短剧": {
+   "w": "红果短剧",
+   "p": "Hóngguǒ Duǎnjù",
+   "hv": "Hồng Quả Đoản Kịch",
+   "note": "Hongguo — ứng dụng phim ngắn của ByteDance"
+  },
+  "美团": {
+   "w": "美团",
+   "p": "Měituán",
+   "hv": "Mỹ Đoàn",
+   "note": "Meituan — nền tảng giao đồ ăn và dịch vụ đời sống"
+  },
+  "大众点评": {
+   "w": "大众点评",
+   "p": "Dàzhòng Diǎnpíng",
+   "hv": "Đại Chúng Điểm Bình",
+   "note": "Dianping — ứng dụng đánh giá quán ăn, dịch vụ, thuộc Meituan"
+  },
+  "拼多多": {
+   "w": "拼多多",
+   "p": "Pīnduōduō",
+   "hv": "Bính Đa Đa",
+   "note": "Pinduoduo — nền tảng thương mại điện tử"
+  },
+  "苏宁易购": {
+   "w": "苏宁易购",
+   "p": "Sūníng Yìgòu",
+   "hv": "Tô Ninh Dị Cấu",
+   "note": "Suning.com — nhà bán lẻ điện máy và thương mại điện tử"
+  },
+  "北京商报": {
+   "w": "北京商报",
+   "p": "Běijīng Shāngbào",
+   "hv": "Bắc Kinh Thương Báo",
+   "note": "Beijing Business Today — nhật báo kinh tế ở Bắc Kinh"
+  },
+  "淘宝": {
+   "w": "淘宝",
+   "p": "Táobǎo",
+   "hv": "Đào Bảo",
+   "note": "Taobao — sàn thương mại điện tử của Alibaba"
+  },
+  "京东": {
+   "w": "京东",
+   "p": "Jīngdōng",
+   "hv": "Kinh Đông",
+   "note": "JD.com — sàn thương mại điện tử"
+  },
+  "微信": {
+   "w": "微信",
+   "p": "Wēixìn",
+   "hv": "Vi Tín",
+   "note": "WeChat — ứng dụng nhắn tin và thanh toán của Tencent"
+  },
+  "小红书": {
+   "w": "小红书",
+   "p": "Xiǎohóngshū",
+   "hv": "Tiểu Hồng Thư",
+   "note": "Xiaohongshu (RedNote) — mạng xã hội chia sẻ đời sống, mua sắm"
+  },
+  "第一财经": {
+   "w": "第一财经",
+   "p": "Dì-yī Cáijīng",
+   "hv": "Đệ Nhất Tài Kinh",
+   "note": "Yicai — hãng tin tài chính ở Thượng Hải"
+  }
+ },
+ "dict": {
+  "协会": {
+   "w": "协会",
+   "p": "xiéhuì",
+   "hv": "hiệp hội",
+   "pos": "名",
+   "en": "association",
+   "vn": "hiệp hội: 行业协会 = hiệp hội ngành",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "通报": {
+   "w": "通报",
+   "p": "tōngbào",
+   "hv": "thông báo",
+   "pos": "名/动",
+   "en": "circular; to notify publicly",
+   "vn": "thông báo (công khai tình hình, nêu tên đơn vị): 发布通报 = ra thông báo",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "页面": {
+   "w": "页面",
+   "p": "yèmiàn",
+   "hv": "hiệt diện",
+   "pos": "名",
+   "en": "page (of an app or website)",
+   "vn": "trang (trong ứng dụng, website): 付款页面 = trang thanh toán",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "截止": {
+   "w": "截止",
+   "p": "jiézhǐ",
+   "hv": "tiệt chỉ",
+   "pos": "动",
+   "en": "to end at; cut-off",
+   "vn": "chốt, hết hạn vào: 截止到12月15日 = tính đến ngày 15/12",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "点名": {
+   "w": "点名",
+   "p": "diǎnmíng",
+   "hv": "điểm danh",
+   "pos": "动",
+   "en": "to name (publicly)",
+   "vn": "nêu tên, điểm mặt: 被点名 = bị nêu tên",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "到位": {
+   "w": "到位",
+   "p": "dàowèi",
+   "hv": "đáo vị",
+   "pos": "形",
+   "en": "in place; up to standard",
+   "vn": "đạt yêu cầu, đến nơi đến chốn: 整改不到位 = chỉnh sửa chưa đạt",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "信贷": {
+   "w": "信贷",
+   "p": "xìndài",
+   "hv": "tín thải",
+   "pos": "名",
+   "en": "credit; lending",
+   "vn": "tín dụng: 信贷产品 = sản phẩm tín dụng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "展示": {
+   "w": "展示",
+   "p": "zhǎnshì",
+   "hv": "triển thị",
+   "pos": "动",
+   "en": "to display; to show",
+   "vn": "trưng bày, hiển thị: 分开展示 = hiển thị tách riêng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "性质": {
+   "w": "性质",
+   "p": "xìngzhì",
+   "hv": "tính chất",
+   "pos": "名",
+   "en": "nature; character",
+   "vn": "tính chất, bản chất: 产品的性质 = bản chất của sản phẩm",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "主体": {
+   "w": "主体",
+   "p": "zhǔtǐ",
+   "hv": "chủ thể",
+   "pos": "名",
+   "en": "entity; main body",
+   "vn": "chủ thể, pháp nhân: 服务主体 = đơn vị cung cấp dịch vụ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "工作日": {
+   "w": "工作日",
+   "p": "gōngzuòrì",
+   "hv": "công tác nhật",
+   "pos": "名",
+   "en": "working day",
+   "vn": "ngày làm việc: 15个工作日 = 15 ngày làm việc",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "实施": {
+   "w": "实施",
+   "p": "shíshī",
+   "hv": "thực thi",
+   "pos": "动",
+   "en": "to implement; to take effect",
+   "vn": "thực thi, thi hành: 开始实施 = bắt đầu có hiệu lực",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "入口": {
+   "w": "入口",
+   "p": "rùkǒu",
+   "hv": "nhập khẩu",
+   "pos": "名",
+   "en": "entrance; entry point",
+   "vn": "lối vào, điểm truy cập: 信贷的入口 = lối vào sản phẩm tín dụng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  },
+  "默认": {
+   "w": "默认",
+   "p": "mòrèn",
+   "hv": "mặc nhận",
+   "pos": "动",
+   "en": "to default; to tacitly accept",
+   "vn": "mặc định; ngầm thừa nhận: 默认选好 = chọn sẵn mặc định",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261217"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "杜川",
+   "title": "诱导借贷营销乱象仍在，抖音、快手等8款应用遭互金协会点名",
+   "date": "2026-12-16",
+   "url": "https://www.yicai.com/news/103493980.html",
+   "accessed": "2026-12-17"
+  },
+  {
+   "role": "secondary",
+   "outlet": "北京商报（21财经转载）",
+   "author": "董晗萱",
+   "title": "互金协会通报！8家平台支付工具与信贷产品区隔展示整改不到位",
+   "date": "2026-12-16",
+   "url": "https://m.21jingji.com/article/20261216/herald/dc5aed9d9e9b6752fe0433ea9aefdfce.html",
+   "accessed": "2026-12-17"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261217",
+  "book": 4,
+  "no": 61,
+  "date": "2026-12-17",
+  "seq": 103,
+  "title": "8款应用被点名：付款页面上的贷款",
+  "py": "8kuǎnyìngyòngbèidiǎnmíng：fùkuǎnyèmiànshàngdedàikuǎn",
+  "en": "Eight apps named over loans on the checkout page",
+  "vn": "8 ứng dụng bị nêu tên: khoản vay nằm ngay trên trang thanh toán",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "16",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "晚上",
+        "p": "wǎnshàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中国互联网金融协会",
+        "p": "Zhōngguó Hùliánwǎng Jīnróng Xiéhuì",
+        "k": "name"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "份",
+        "p": "fèn",
+        "k": "extra"
+       },
+       {
+        "w": "通报",
+        "p": "tōngbào",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "网络",
+        "p": "wǎngluò",
+        "k": "extra"
+       },
+       {
+        "w": "营销",
+        "p": "yíngxiāo",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "整改",
+        "p": "zhěnggǎi",
+        "k": "extra"
+       },
+       {
+        "w": "情况",
+        "p": "qíngkuàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "协会",
+        "p": "xiéhuì",
+        "k": "core"
+       },
+       {
+        "w": "检查",
+        "p": "jiǎnchá",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "常",
+        "p": "cháng",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "手机",
+        "p": "shǒujī",
+        "k": "extra"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "付",
+        "p": "fù",
+        "k": "extra"
+       },
+       {
+        "w": "款",
+        "p": "kuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "页面",
+        "p": "yèmiàn",
+        "k": "core"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "检查",
+        "p": "jiǎnchá",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "情况",
+        "p": "qíngkuàng",
+        "k": "extra"
+       },
+       {
+        "w": "截止",
+        "p": "jiézhǐ",
+        "k": "core"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "15",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "结果",
+        "p": "jiéguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "8",
+        "k": "plain"
+       },
+       {
+        "w": "款",
+        "p": "kuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "点名",
+        "p": "diǎnmíng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "整改",
+        "p": "zhěnggǎi",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "到位",
+        "p": "dàowèi",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "8",
+        "k": "plain"
+       },
+       {
+        "w": "款",
+        "p": "kuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "快手",
+        "p": "Kuàishǒu",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "哔哩哔哩",
+        "p": "Bìlībìlī",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "抖音商城",
+        "p": "Dǒuyīn Shāngchéng",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "红果短剧",
+        "p": "Hóngguǒ Duǎnjù",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "大众点评",
+        "p": "Dàzhòng Diǎnpíng",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "拼多多",
+        "p": "Pīnduōduō",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "苏宁易购",
+        "p": "Sūníng Yìgòu",
+        "k": "name"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "北京商报",
+        "p": "Běijīng Shāngbào",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "前",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "支付",
+        "p": "zhīfù",
+        "k": "extra"
+       },
+       {
+        "w": "工具",
+        "p": "gōngjù",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "信贷",
+        "p": "xìndài",
+        "k": "core"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "完全",
+        "p": "wánquán",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "展示",
+        "p": "zhǎnshì",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "性质",
+        "p": "xìngzhì",
+        "k": "core"
+       },
+       {
+        "w": "或者",
+        "p": "huòzhě",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "主体",
+        "p": "zhǔtǐ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "大众点评",
+        "p": "Dàzhòng Diǎnpíng",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "拼多多",
+        "p": "Pīnduōduō",
+        "k": "name"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "苏宁易购",
+        "p": "Sūníng Yìgòu",
+        "k": "name"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "简单",
+        "p": "jiǎndān",
+        "k": "extra"
+       },
+       {
+        "w": "地",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "东西",
+        "p": "dōngxi",
+        "k": "extra"
+       },
+       {
+        "w": "付",
+        "p": "fù",
+        "k": "extra"
+       },
+       {
+        "w": "款",
+        "p": "kuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时候",
+        "p": "shíhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "页面",
+        "p": "yèmiàn",
+        "k": "core"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "着",
+        "p": "zhe",
+        "k": "extra"
+       },
+       {
+        "w": "借",
+        "p": "jiè",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "写",
+        "p": "xiě",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "贷款",
+        "p": "dàikuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "写",
+        "p": "xiě",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "谁",
+        "p": "shéi",
+        "k": "extra"
+       },
+       {
+        "w": "借",
+        "p": "jiè",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "你",
+        "p": "nǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "通报",
+        "p": "tōngbào",
+        "k": "core"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "消息",
+        "p": "xiāoxí",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "淘宝",
+        "p": "Táobǎo",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "京东",
+        "p": "Jīngdōng",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "微信",
+        "p": "Wēixìn",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "小红书",
+        "p": "Xiǎohóngshū",
+        "k": "name"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "完成",
+        "p": "wánchéng",
+        "k": "extra"
+       },
+       {
+        "w": "整改",
+        "p": "zhěnggǎi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "协会",
+        "p": "xiéhuì",
+        "k": "core"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "求",
+        "p": "qiú",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "点名",
+        "p": "diǎnmíng",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "15",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "工作日",
+        "p": "gōngzuòrì",
+        "k": "core"
+       },
+       {
+        "w": "以内",
+        "p": "yǐnèi",
+        "k": "extra"
+       },
+       {
+        "w": "完成",
+        "p": "wánchéng",
+        "k": "extra"
+       },
+       {
+        "w": "整改",
+        "p": "zhěnggǎi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "并",
+        "p": "bìng",
+        "k": "extra"
+       },
+       {
+        "w": "提交",
+        "p": "tíjiāo",
+        "k": "extra"
+       },
+       {
+        "w": "报告",
+        "p": "bàogào",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "检查",
+        "p": "jiǎnchá",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "协会",
+        "p": "xiéhuì",
+        "k": "core"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "交",
+        "p": "jiāo",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "管理",
+        "p": "guǎnlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "部门",
+        "p": "bùmén",
+        "k": "extra"
+       },
+       {
+        "w": "处理",
+        "p": "chǔlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "检查",
+        "p": "jiǎnchá",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "根据",
+        "p": "gēnjù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "《",
+        "k": "punct"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "网络",
+        "p": "wǎngluò",
+        "k": "extra"
+       },
+       {
+        "w": "营销",
+        "p": "yíngxiāo",
+        "k": "extra"
+       },
+       {
+        "w": "管理",
+        "p": "guǎnlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "》",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "9",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "30",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "实施",
+        "p": "shíshī",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "并",
+        "p": "bìng",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "完全",
+        "p": "wánquán",
+        "k": "extra"
+       },
+       {
+        "w": "改",
+        "p": "gǎi",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "信贷",
+        "p": "xìndài",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "入口",
+        "p": "rùkǒu",
+        "k": "core"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "付",
+        "p": "fù",
+        "k": "extra"
+       },
+       {
+        "w": "款",
+        "p": "kuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "页面",
+        "p": "yèmiàn",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "信贷",
+        "p": "xìndài",
+        "k": "core"
+       },
+       {
+        "w": "产品",
+        "p": "chǎnpǐn",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "最",
+        "p": "zuì",
+        "k": "extra"
+       },
+       {
+        "w": "前面",
+        "p": "qiánmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "或者",
+        "p": "huòzhě",
+        "k": "extra"
+       },
+       {
+        "w": "默认",
+        "p": "mòrèn",
+        "k": "core"
+       },
+       {
+        "w": "选",
+        "p": "xuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "付",
+        "p": "fù",
+        "k": "extra"
+       },
+       {
+        "w": "款",
+        "p": "kuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "才",
+        "p": "cái",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "知",
+        "p": "zhī",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "觉",
+        "p": "jué",
+        "k": "extra"
+       },
+       {
+        "w": "借",
+        "p": "jiè",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 截止到 + thời điểm — tính đến (hết) ngày…",
+    "b": [
+     "Cách dùng:",
+     "截止到 + ngày/giờ nêu mốc chốt số liệu hoặc hạn cuối. Rất hay gặp trong thông báo, báo cáo: 截止到12月15日 = tính đến ngày 15/12.",
+     "检查的情况截止到12月15日。",
+     "Jiǎnchá de qíngkuàng jiézhǐ dào shí'èr yuè shíwǔ rì.",
+     "Tình hình kiểm tra được chốt đến ngày 15 tháng 12."
+    ]
+   },
+   {
+    "h": "II. 被 + động từ — câu bị động trong tin tức",
+    "b": [
+     "Cách dùng:",
+     "被 + động từ (không cần nêu ai làm) cho biết chủ ngữ chịu tác động. 被点名 = bị nêu tên; có thể đặt cả cụm trước 的 để bổ nghĩa cho danh từ: 被点名的平台.",
+     "结果，有8款应用被点名，整改还不到位。",
+     "Jiéguǒ, yǒu bā kuǎn yìngyòng bèi diǎnmíng, zhěnggǎi hái bú dàowèi.",
+     "Kết quả, có 8 ứng dụng bị nêu tên, việc chỉnh sửa vẫn chưa đạt yêu cầu."
+    ]
+   },
+   {
+    "h": "III. 并 + 没有/不 — nhấn mạnh phủ định: hoàn toàn chưa / thật ra không",
+    "b": [
+     "Cách dùng:",
+     "并 đặt trước 没有 hoặc 不 để bác lại điều người ta tưởng là đúng. Ở đây: tưởng có quy định rồi thì xong, nhưng thật ra chưa.",
+     "据第一财经报道，问题并没有完全改好：有的平台把信贷的入口放到了付款页面，还把信贷产品放在最前面，或者默认选好。",
+     "Jù Dì-yī Cáijīng bàodào, wèntí bìng méiyǒu wánquán gǎi hǎo: yǒude píngtái bǎ xìndài de rùkǒu fàng dào le fùkuǎn yèmiàn, hái bǎ xìndài chǎnpǐn fàng zài zuì qiánmiàn, huòzhě mòrèn xuǎn hǎo.",
+     "Theo Yicai đưa tin, vấn đề thật ra chưa được sửa xong hẳn: có nền tảng chuyển lối vào tín dụng sang trang thanh toán, còn đặt sản phẩm tín dụng lên đầu, hoặc chọn sẵn mặc định."
+    ]
+   }
+  ],
+  "vocab": [
+   "协会",
+   "通报",
+   "页面",
+   "截止",
+   "点名",
+   "到位",
+   "信贷",
+   "展示",
+   "性质",
+   "主体",
+   "工作日",
+   "实施",
+   "入口",
+   "默认"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "杜川",
+    "title": "诱导借贷营销乱象仍在，抖音、快手等8款应用遭互金协会点名",
+    "date": "2026-12-16",
+    "url": "https://www.yicai.com/news/103493980.html",
+    "accessed": "2026-12-17"
+   },
+   {
+    "role": "secondary",
+    "outlet": "北京商报（21财经转载）",
+    "author": "董晗萱",
+    "title": "互金协会通报！8家平台支付工具与信贷产品区隔展示整改不到位",
+    "date": "2026-12-16",
+    "url": "https://m.21jingji.com/article/20261216/herald/dc5aed9d9e9b6752fe0433ea9aefdfce.html",
+    "accessed": "2026-12-17"
+   }
+  ]
+ }
+}
