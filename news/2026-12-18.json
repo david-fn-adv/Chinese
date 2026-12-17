@@ -1,0 +1,2059 @@
+{
+ "date": "2026-12-18",
+ "id": "N-20261218",
+ "draft": {
+  "title": "一捆货物，一个编码：上期所防“一货多卖”",
+  "vn": "Mỗi bó hàng một mã: Sở Giao dịch Kỳ hạn Thượng Hải chặn nạn “một hàng bán nhiều lần”",
+  "en": "One bundle, one code: SHFE's system against double-selling",
+  "paras": [
+   "在大宗商品行业，有一个老问题叫“一货多卖”：同一捆货物，被卖给好几个买家，或者被拿去重复质押。2021年到2022年，这样的风险事件接连发生，不少机构只好减少这方面的业务。",
+   "据第一财经12月17日报道，上海期货交易所（上期所）从2022年开始建“有色金属数据系统”，2025年3月向全市场开放。系统的核心是一个25位的编码。生产企业在货物离开工厂的时候把编码贴在每一捆货物上。货物进了交割仓库以后，入库、换货主、出库，都要扫码记录。一捆货物只有一个编码，同一个时间只有一个货主。也就是说，货物是谁的，跟着编码走。",
+   "结果怎么样？有仓库说，用了编码以后，入库的时间从大约8个小时减少到3到4个小时。货主也可以自己上系统查，货物是不是还是自己的，不用只听仓库的。",
+   "据报道，到现在，系统已经包括铜等8个品种和69个交割仓库存放点，有180家生产企业完成了贴编码的工作。使用系统的货主里，贸易类客户占76%。",
+   "不过，系统向全市场开放才一年多。行业里的人希望有更多的品种和仓库用上这个系统。上期所的负责人表示，以后要研究向金融机构开放数据，帮助企业做仓单质押融资。对做贸易融资的人来说，这是一个好消息：货物是谁的，以后会更容易查清楚。"
+  ],
+  "points": [
+   {
+    "h": "I. 把 + tân ngữ + động từ + 在 + nơi chốn — đưa vật gì vào/lên đâu",
+    "b": [
+     "Cách dùng:",
+     "Khi hành động làm cho vật đổi chỗ và cần nói rõ nó nằm ở đâu sau đó, tiếng Trung dùng câu 把: 把 + vật + động từ + 在 + nơi. Rất hay gặp khi tả quy trình: 把编码贴在货物上 = dán mã lên hàng.",
+     "生产企业在货物离开工厂的时候把编码贴在每一捆货物上。",
+     "Shēngchǎn qǐyè zài huòwù líkāi gōngchǎng de shíhou bǎ biānmǎ tiē zài měi yì kǔn huòwù shàng.",
+     "Doanh nghiệp sản xuất dán mã lên từng bó hàng lúc hàng rời nhà máy."
+    ]
+   },
+   {
+    "h": "II. 从 A 减少到 B — giảm từ A xuống còn B",
+    "b": [
+     "Cách dùng:",
+     "从 + số cũ + 减少到 + số mới nêu cả điểm đầu lẫn điểm cuối của một mức giảm. 到 đứng trước con số SAU khi giảm (khác với 减少了 + phần bị giảm đi). 3到4个小时 = 3 đến 4 giờ.",
+     "有仓库说，用了编码以后，入库的时间从大约8个小时减少到3到4个小时。",
+     "Yǒu cāngkù shuō, yòng le biānmǎ yǐhòu, rùkù de shíjiān cóng dàyuē bā ge xiǎoshí jiǎnshǎo dào sān dào sì ge xiǎoshí.",
+     "Có kho cho biết, sau khi dùng mã, thời gian nhập kho giảm từ khoảng 8 giờ xuống còn 3 đến 4 giờ."
+    ]
+   },
+   {
+    "h": "III. A 里，B 占 X% — trong A, B chiếm X%",
+    "b": [
+     "Cách dùng:",
+     "占 + tỉ lệ cho biết một phần chiếm bao nhiêu trong tổng thể. Tổng thể đặt trước, thường kèm 里 hoặc 中: 货主里，贸易类客户占76%.",
+     "使用系统的货主里，贸易类客户占76%。",
+     "Shǐyòng xìtǒng de huòzhǔ lǐ, màoyì lèi kèhù zhàn bǎi fēn zhī qīshíliù.",
+     "Trong số chủ hàng dùng hệ thống, khách hàng thuộc nhóm thương mại chiếm 76%."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "上海期货交易所": {
+   "w": "上海期货交易所",
+   "p": "Shànghǎi Qīhuò Jiāoyìsuǒ",
+   "hv": "Thượng Hải Kỳ Hóa Giao Dịch Sở",
+   "note": "Sở Giao dịch Hàng hoá Kỳ hạn Thượng Hải (SHFE) — 期货 = hợp đồng kỳ hạn/tương lai"
+  },
+  "上期所": {
+   "w": "上期所",
+   "p": "Shàngqīsuǒ",
+   "hv": "Thượng Kỳ Sở",
+   "note": "tên gọi tắt của 上海期货交易所 (SHFE)"
+  }
+ },
+ "dict": {
+  "大宗商品": {
+   "w": "大宗商品",
+   "p": "dàzōng shāngpǐn",
+   "hv": "đại tông thương phẩm",
+   "pos": "名",
+   "en": "bulk commodities",
+   "vn": "hàng hoá cơ bản (kim loại, dầu, nông sản… mua bán số lượng lớn): 大宗商品贸易 = thương mại hàng hoá cơ bản",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "有色金属": {
+   "w": "有色金属",
+   "p": "yǒusè jīnshǔ",
+   "hv": "hữu sắc kim thuộc",
+   "pos": "名",
+   "en": "non-ferrous metals",
+   "vn": "kim loại màu (đồng, nhôm, kẽm…)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "编码": {
+   "w": "编码",
+   "p": "biānmǎ",
+   "hv": "biên mã",
+   "pos": "名/动",
+   "en": "code; to encode",
+   "vn": "mã số; đánh mã: 25位的编码 = mã 25 ký tự",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "交割": {
+   "w": "交割",
+   "p": "jiāogē",
+   "hv": "giao cát",
+   "pos": "动/名",
+   "en": "delivery (of a futures contract)",
+   "vn": "giao nhận (hàng theo hợp đồng kỳ hạn): 交割仓库 = kho giao nhận",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "捆": {
+   "w": "捆",
+   "p": "kǔn",
+   "hv": "khổn",
+   "pos": "量/动",
+   "en": "bundle; to tie up",
+   "vn": "bó, kiện (lượng từ); bó lại: 一捆货物 = một bó hàng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "贴": {
+   "w": "贴",
+   "p": "tiē",
+   "hv": "thiếp",
+   "pos": "动",
+   "en": "to stick; to paste",
+   "vn": "dán: 把编码贴在货物上 = dán mã lên hàng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "货主": {
+   "w": "货主",
+   "p": "huòzhǔ",
+   "hv": "hóa chủ",
+   "pos": "名",
+   "en": "owner of the goods",
+   "vn": "chủ hàng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "铜": {
+   "w": "铜",
+   "p": "tóng",
+   "hv": "đồng",
+   "pos": "名",
+   "en": "copper",
+   "vn": "đồng (kim loại)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "入库": {
+   "w": "入库",
+   "p": "rùkù",
+   "hv": "nhập khố",
+   "pos": "动",
+   "en": "to enter the warehouse",
+   "vn": "nhập kho",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "出库": {
+   "w": "出库",
+   "p": "chūkù",
+   "hv": "xuất khố",
+   "pos": "动",
+   "en": "to leave the warehouse",
+   "vn": "xuất kho",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "重复": {
+   "w": "重复",
+   "p": "chóngfù",
+   "hv": "trùng phức",
+   "pos": "动/副",
+   "en": "to repeat; repeatedly",
+   "vn": "lặp lại, trùng: 重复质押 = cầm cố trùng (một lô hàng cầm cố nhiều lần)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  },
+  "类": {
+   "w": "类",
+   "p": "lèi",
+   "hv": "loại",
+   "pos": "名/量",
+   "en": "type; category",
+   "vn": "loại, nhóm: 贸易类客户 = khách hàng nhóm thương mại",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261218"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "黄思瑜",
+   "title": "上期所建系统厘清有色金属货权，防范“一货多卖”风险",
+   "date": "2026-12-17",
+   "url": "https://www.yicai.com/news/103495632.html",
+   "accessed": "2026-12-18"
+  },
+  {
+   "role": "secondary",
+   "outlet": "期货日报（21经济网转载）",
+   "author": "董依菲",
+   "title": "聚焦上期所有色金属数据系统建设系列报道之三：打通有色金属交割仓储数据链条",
+   "date": "2026-12-04",
+   "url": "https://www.21jingji.com/article/20261204/herald/15e43060277d87897c3477e663a74d15.html",
+   "accessed": "2026-12-18"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261218",
+  "book": 4,
+  "no": 62,
+  "date": "2026-12-18",
+  "seq": 104,
+  "title": "一捆货物，一个编码：上期所防“一货多卖”",
+  "py": "yīkǔnhuòwù，yígèbiānmǎ：shàngqīsuǒfáng“yīhuòduōmài”",
+  "en": "One bundle, one code: SHFE's system against double-selling",
+  "vn": "Mỗi bó hàng một mã: Sở Giao dịch Kỳ hạn Thượng Hải chặn nạn “một hàng bán nhiều lần”",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "大宗商品",
+        "p": "dàzōng shāngpǐn",
+        "k": "core"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "老",
+        "p": "lǎo",
+        "k": "extra"
+       },
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "叫",
+        "p": "jiào",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "货",
+        "p": "huò",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "捆",
+        "p": "kǔn",
+        "k": "core"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "卖",
+        "p": "mài",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "买家",
+        "p": "mǎijiā",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "或者",
+        "p": "huòzhě",
+        "k": "extra"
+       },
+       {
+        "w": "被",
+        "p": "bèi",
+        "k": "extra"
+       },
+       {
+        "w": "拿",
+        "p": "ná",
+        "k": "extra"
+       },
+       {
+        "w": "去",
+        "p": "qù",
+        "k": "extra"
+       },
+       {
+        "w": "重复",
+        "p": "chóngfù",
+        "k": "core"
+       },
+       {
+        "w": "质押",
+        "p": "zhìyā",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2021",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "2022",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这样",
+        "p": "zhè yàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "件",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "接",
+        "p": "jiē",
+        "k": "extra"
+       },
+       {
+        "w": "连",
+        "p": "lián",
+        "k": "extra"
+       },
+       {
+        "w": "发生",
+        "p": "fāshēng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "少",
+        "p": "shǎo",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "减少",
+        "p": "jiǎnshǎo",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "17",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "上海期货交易所",
+        "p": "Shànghǎi Qīhuò Jiāoyìsuǒ",
+        "k": "name"
+       },
+       {
+        "w": "（",
+        "k": "punct"
+       },
+       {
+        "w": "上期所",
+        "p": "Shàngqīsuǒ",
+        "k": "name"
+       },
+       {
+        "w": "）",
+        "k": "punct"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "2022",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "建",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "有色金属",
+        "p": "yǒusè jīnshǔ",
+        "k": "core"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2025",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "市场",
+        "p": "shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "开放",
+        "p": "kāifàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "核心",
+        "p": "héxīn",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "25",
+        "k": "plain"
+       },
+       {
+        "w": "位",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "编码",
+        "p": "biānmǎ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "生产",
+        "p": "shēngchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "离开",
+        "p": "líkāi",
+        "k": "extra"
+       },
+       {
+        "w": "工厂",
+        "p": "gōngchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时候",
+        "p": "shíhòu",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "编码",
+        "p": "biānmǎ",
+        "k": "core"
+       },
+       {
+        "w": "贴",
+        "p": "tiē",
+        "k": "core"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "捆",
+        "p": "kǔn",
+        "k": "core"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "进",
+        "p": "jìn",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "交割",
+        "p": "jiāogē",
+        "k": "core"
+       },
+       {
+        "w": "仓库",
+        "p": "cāngkù",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "入库",
+        "p": "rùkù",
+        "k": "core"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "换",
+        "p": "huàn",
+        "k": "extra"
+       },
+       {
+        "w": "货主",
+        "p": "huòzhǔ",
+        "k": "core"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "出库",
+        "p": "chūkù",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "扫码",
+        "p": "sǎomǎ",
+        "k": "extra"
+       },
+       {
+        "w": "记录",
+        "p": "jìlù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "捆",
+        "p": "kǔn",
+        "k": "core"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "编码",
+        "p": "biānmǎ",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "货主",
+        "p": "huòzhǔ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "谁",
+        "p": "shéi",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "跟",
+        "p": "gēn",
+        "k": "extra"
+       },
+       {
+        "w": "着",
+        "p": "zhe",
+        "k": "extra"
+       },
+       {
+        "w": "编码",
+        "p": "biānmǎ",
+        "k": "core"
+       },
+       {
+        "w": "走",
+        "p": "zǒu",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "结果",
+        "p": "jiéguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "怎么样",
+        "p": "zěnmeyàng",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "仓库",
+        "p": "cāngkù",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "编码",
+        "p": "biānmǎ",
+        "k": "core"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "入库",
+        "p": "rùkù",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时间",
+        "p": "shíjiān",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "大约",
+        "p": "dàyuē",
+        "k": "extra"
+       },
+       {
+        "w": "8",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "小时",
+        "p": "xiǎoshí",
+        "k": "extra"
+       },
+       {
+        "w": "减少",
+        "p": "jiǎnshǎo",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "3",
+        "k": "plain"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "4",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "小时",
+        "p": "xiǎoshí",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "货主",
+        "p": "huòzhǔ",
+        "k": "core"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "查",
+        "p": "chá",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "听",
+        "p": "tīng",
+        "k": "extra"
+       },
+       {
+        "w": "仓库",
+        "p": "cāngkù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "包括",
+        "p": "bāokuò",
+        "k": "extra"
+       },
+       {
+        "w": "铜",
+        "p": "tóng",
+        "k": "core"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "8",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "品种",
+        "p": "pǐnzhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "69",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "交割",
+        "p": "jiāogē",
+        "k": "core"
+       },
+       {
+        "w": "仓库",
+        "p": "cāngkù",
+        "k": "extra"
+       },
+       {
+        "w": "存",
+        "p": "cún",
+        "k": "extra"
+       },
+       {
+        "w": "放",
+        "p": "fàng",
+        "k": "extra"
+       },
+       {
+        "w": "点",
+        "p": "diǎn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "180",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "生产",
+        "p": "shēngchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "完成",
+        "p": "wánchéng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "贴",
+        "p": "tiē",
+        "k": "core"
+       },
+       {
+        "w": "编码",
+        "p": "biānmǎ",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "工作",
+        "p": "gōngzuò",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "使用",
+        "p": "shǐyòng",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "货主",
+        "p": "huòzhǔ",
+        "k": "core"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "贸易",
+        "p": "màoyì",
+        "k": "extra"
+       },
+       {
+        "w": "类",
+        "p": "lèi",
+        "k": "core"
+       },
+       {
+        "w": "客户",
+        "p": "kèhù",
+        "k": "extra"
+       },
+       {
+        "w": "占",
+        "p": "zhàn",
+        "k": "extra"
+       },
+       {
+        "w": "76%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "市场",
+        "p": "shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "开放",
+        "p": "kāifàng",
+        "k": "extra"
+       },
+       {
+        "w": "才",
+        "p": "cái",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "希望",
+        "p": "xīwàng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "品种",
+        "p": "pǐnzhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "仓库",
+        "p": "cāngkù",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "系统",
+        "p": "xìtǒng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "上期所",
+        "p": "Shàngqīsuǒ",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "负责",
+        "p": "fùzé",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "研究",
+        "p": "yánjiù",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "开放",
+        "p": "kāifàng",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "帮助",
+        "p": "bāngzhù",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "仓单",
+        "p": "cāngdān",
+        "k": "extra"
+       },
+       {
+        "w": "质押",
+        "p": "zhìyā",
+        "k": "extra"
+       },
+       {
+        "w": "融资",
+        "p": "róngzī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "贸易",
+        "p": "màoyì",
+        "k": "extra"
+       },
+       {
+        "w": "融资",
+        "p": "róngzī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "消息",
+        "p": "xiāoxí",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "货物",
+        "p": "huòwù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "谁",
+        "p": "shéi",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "容易",
+        "p": "róngyì",
+        "k": "extra"
+       },
+       {
+        "w": "查",
+        "p": "chá",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 把 + tân ngữ + động từ + 在 + nơi chốn — đưa vật gì vào/lên đâu",
+    "b": [
+     "Cách dùng:",
+     "Khi hành động làm cho vật đổi chỗ và cần nói rõ nó nằm ở đâu sau đó, tiếng Trung dùng câu 把: 把 + vật + động từ + 在 + nơi. Rất hay gặp khi tả quy trình: 把编码贴在货物上 = dán mã lên hàng.",
+     "生产企业在货物离开工厂的时候把编码贴在每一捆货物上。",
+     "Shēngchǎn qǐyè zài huòwù líkāi gōngchǎng de shíhou bǎ biānmǎ tiē zài měi yì kǔn huòwù shàng.",
+     "Doanh nghiệp sản xuất dán mã lên từng bó hàng lúc hàng rời nhà máy."
+    ]
+   },
+   {
+    "h": "II. 从 A 减少到 B — giảm từ A xuống còn B",
+    "b": [
+     "Cách dùng:",
+     "从 + số cũ + 减少到 + số mới nêu cả điểm đầu lẫn điểm cuối của một mức giảm. 到 đứng trước con số SAU khi giảm (khác với 减少了 + phần bị giảm đi). 3到4个小时 = 3 đến 4 giờ.",
+     "有仓库说，用了编码以后，入库的时间从大约8个小时减少到3到4个小时。",
+     "Yǒu cāngkù shuō, yòng le biānmǎ yǐhòu, rùkù de shíjiān cóng dàyuē bā ge xiǎoshí jiǎnshǎo dào sān dào sì ge xiǎoshí.",
+     "Có kho cho biết, sau khi dùng mã, thời gian nhập kho giảm từ khoảng 8 giờ xuống còn 3 đến 4 giờ."
+    ]
+   },
+   {
+    "h": "III. A 里，B 占 X% — trong A, B chiếm X%",
+    "b": [
+     "Cách dùng:",
+     "占 + tỉ lệ cho biết một phần chiếm bao nhiêu trong tổng thể. Tổng thể đặt trước, thường kèm 里 hoặc 中: 货主里，贸易类客户占76%.",
+     "使用系统的货主里，贸易类客户占76%。",
+     "Shǐyòng xìtǒng de huòzhǔ lǐ, màoyì lèi kèhù zhàn bǎi fēn zhī qīshíliù.",
+     "Trong số chủ hàng dùng hệ thống, khách hàng thuộc nhóm thương mại chiếm 76%."
+    ]
+   }
+  ],
+  "vocab": [
+   "大宗商品",
+   "有色金属",
+   "编码",
+   "交割",
+   "捆",
+   "贴",
+   "货主",
+   "铜",
+   "入库",
+   "出库",
+   "重复",
+   "类"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "黄思瑜",
+    "title": "上期所建系统厘清有色金属货权，防范“一货多卖”风险",
+    "date": "2026-12-17",
+    "url": "https://www.yicai.com/news/103495632.html",
+    "accessed": "2026-12-18"
+   },
+   {
+    "role": "secondary",
+    "outlet": "期货日报（21经济网转载）",
+    "author": "董依菲",
+    "title": "聚焦上期所有色金属数据系统建设系列报道之三：打通有色金属交割仓储数据链条",
+    "date": "2026-12-04",
+    "url": "https://www.21jingji.com/article/20261204/herald/15e43060277d87897c3477e663a74d15.html",
+    "accessed": "2026-12-18"
+   }
+  ]
+ }
+}
