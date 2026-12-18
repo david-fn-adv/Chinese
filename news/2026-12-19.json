@@ -1,0 +1,2027 @@
+{
+ "date": "2026-12-19",
+ "id": "N-20261219",
+ "draft": {
+  "title": "美团收购麦芽田：批准了，但有六个条件",
+  "vn": "Meituan mua Maiyatian: được duyệt, nhưng kèm sáu điều kiện",
+  "en": "Meituan's Maiyatian deal cleared — with six conditions",
+  "paras": [
+   "12月18日，国家市场监督管理总局（市场监管总局）发布公告：附加限制性条件，批准美团收购麦芽田的股权。同一天，美团表示会遵守公告的要求。",
+   "麦芽田是做什么的？有些外卖商户不用平台的骑手，自己安排配送。麦芽田给这些商户提供软件服务，帮它们找到多家配送公司。据第一财经报道，麦芽田2015年成立，2025年2月，美团决定收购它100%的股权。",
+   "问题在哪里？美团自己也做这种业务。据新华社报道，2024年，两家公司在这个市场的份额加起来超过50%。监管部门认为，这次收购可能限制竞争，中小商户会更难自己选择配送公司。市场监管总局还为这件事开了听证会，淘宝闪购、京东这些公司都参加了。这是中国在这种审查中第一次开听证会。",
+   "最后的决定是：可以买，但是有六个条件。第一，美团和麦芽田要保持独立，管理、定价、算法都要分开。第二，麦芽田要保持竞争力。第三，两家公司之间不能交换数据，美团也不能用麦芽田的信息训练人工智能模型。第四，对商户和别的平台要公平，不能有差别待遇。第五，要保障骑手的合理收入。第六，如果以后违反承诺，监管部门有权要求在6个月以内剥离有关人员、数据和资产。",
+   "互联网专家郭涛对第一财经说，有了这些条件，美团原来想通过收购得到的好处差不多没有了，留下的主要是投资收益。"
+  ],
+  "points": [
+   {
+    "h": "I. 附加 + 条件 + 批准… — phê duyệt có kèm điều kiện",
+    "b": [
+     "Cách dùng:",
+     "Cụm cố định trong tin mua bán – sáp nhập: cơ quan quản lý không cấm, cũng không cho qua vô điều kiện, mà 附加限制性条件批准 = phê duyệt kèm điều kiện hạn chế. 附加 (kèm thêm) + danh từ đứng trước động từ chính 批准, nói rõ phê duyệt theo cách nào. 限制性 = có tính hạn chế (性 biến động từ thành tính chất).",
+     "附加限制性条件，批准美团收购麦芽田的股权。",
+     "Fùjiā xiànzhìxìng tiáojiàn, pīzhǔn Měituán shōugòu Màiyátián de gǔquán.",
+     "Kèm theo điều kiện hạn chế, phê duyệt việc Meituan mua lại cổ phần của Maiyatian."
+    ]
+   },
+   {
+    "h": "II. 第一…，第二…，第三… — liệt kê theo thứ tự",
+    "b": [
+     "Cách dùng:",
+     "Khi kể một loạt điều khoản, điều kiện hay lý do, đặt 第一、第二、第三… ở đầu từng câu, sau đó là dấu phẩy. Rõ ràng hơn 一是…二是… khi danh sách dài và mỗi mục là một câu trọn vẹn.",
+     "第四，对商户和别的平台要公平，不能有差别待遇。",
+     "Dì-sì, duì shānghù hé bié de píngtái yào gōngpíng, bù néng yǒu chābié dàiyù.",
+     "Thứ tư, phải công bằng với hộ kinh doanh và các nền tảng khác, không được phân biệt đối xử."
+    ]
+   },
+   {
+    "h": "III. 有权 + động từ — có quyền (làm gì)",
+    "b": [
+     "Cách dùng:",
+     "有权 + động từ nói ai đó có thẩm quyền làm một việc; rất hay gặp trong hợp đồng và văn bản pháp lý: 银行有权要求… = ngân hàng có quyền yêu cầu…. Phủ định: 无权 / 没有权.",
+     "第六，如果以后违反承诺，监管部门有权要求在6个月以内剥离有关人员、数据和资产。",
+     "Dì-liù, rúguǒ yǐhòu wéifǎn chéngnuò, jiānguǎn bùmén yǒu quán yāoqiú zài liù ge yuè yǐnèi bōlí yǒuguān rényuán, shùjù hé zīchǎn.",
+     "Thứ sáu, nếu sau này vi phạm cam kết, cơ quan quản lý có quyền yêu cầu trong vòng 6 tháng phải tách bỏ nhân sự, dữ liệu và tài sản liên quan."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "麦芽田": {
+   "w": "麦芽田",
+   "p": "Màiyátián",
+   "hv": "Mạch Nha Điền",
+   "note": "Maiyatian — công ty Bắc Kinh (thành lập 2015) làm phần mềm gom đơn và điều phối giao hàng cho các hộ kinh doanh tự lo giao đồ ăn"
+  },
+  "国家市场监督管理总局": {
+   "w": "国家市场监督管理总局",
+   "p": "Guójiā Shìchǎng Jiāndū Guǎnlǐ Zǒngjú",
+   "hv": "Quốc Gia Thị Trường Giám Đốc Quản Lý Tổng Cục",
+   "note": "Tổng cục Quản lý Giám sát Thị trường Nhà nước (SAMR) — cơ quan chống độc quyền của Trung Quốc"
+  },
+  "市场监管总局": {
+   "w": "市场监管总局",
+   "p": "Shìchǎng Jiānguǎn Zǒngjú",
+   "hv": "Thị Trường Giám Quản Tổng Cục",
+   "note": "tên gọi tắt của 国家市场监督管理总局 (SAMR)"
+  },
+  "新华社": {
+   "w": "新华社",
+   "p": "Xīnhuáshè",
+   "hv": "Tân Hoa Xã",
+   "note": "Tân Hoa Xã — hãng thông tấn nhà nước Trung Quốc"
+  },
+  "淘宝闪购": {
+   "w": "淘宝闪购",
+   "p": "Táobǎo Shǎngòu",
+   "hv": "Đào Bảo Thiểm Cấu",
+   "note": "Taobao Shangou — dịch vụ giao hàng tức thời của Taobao, đối thủ của Meituan"
+  },
+  "郭涛": {
+   "w": "郭涛",
+   "p": "Guō Tāo",
+   "hv": "Quách Đào",
+   "note": "Quách Đào — chuyên gia internet được 第一财经 phỏng vấn"
+  }
+ },
+ "dict": {
+  "外卖": {
+   "w": "外卖",
+   "p": "wàimài",
+   "hv": "ngoại mại",
+   "pos": "名",
+   "en": "food delivery; takeaway",
+   "vn": "đồ ăn giao tận nơi, dịch vụ giao đồ ăn: 外卖平台 = nền tảng giao đồ ăn",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "配送": {
+   "w": "配送",
+   "p": "pèisòng",
+   "hv": "phối tống",
+   "pos": "动/名",
+   "en": "to deliver; delivery",
+   "vn": "giao hàng (phân phối và đưa đến nơi): 配送公司 = công ty giao hàng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "骑手": {
+   "w": "骑手",
+   "p": "qíshǒu",
+   "hv": "kỵ thủ",
+   "pos": "名",
+   "en": "delivery rider",
+   "vn": "người giao hàng (đi xe hai bánh), shipper",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "附加": {
+   "w": "附加",
+   "p": "fùjiā",
+   "hv": "phụ gia",
+   "pos": "动",
+   "en": "to attach; to add on",
+   "vn": "kèm thêm, phụ thêm: 附加条件 = kèm điều kiện",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "限制": {
+   "w": "限制",
+   "p": "xiànzhì",
+   "hv": "hạn chế",
+   "pos": "动/名",
+   "en": "to restrict; restriction",
+   "vn": "hạn chế: 限制竞争 = hạn chế cạnh tranh",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "性": {
+   "w": "性",
+   "p": "xìng",
+   "hv": "tính",
+   "pos": "后缀",
+   "en": "-ness; of ... nature (suffix)",
+   "vn": "tính (hậu tố biến từ thành tính chất): 限制性条件 = điều kiện có tính hạn chế",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "要求": {
+   "w": "要求",
+   "p": "yāoqiú",
+   "hv": "yếu cầu",
+   "pos": "动/名",
+   "en": "to require; requirement",
+   "vn": "yêu cầu, đòi hỏi (要 ở đây đọc thanh 1: yāo): 公告的要求 = yêu cầu của thông báo",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "有权": {
+   "w": "有权",
+   "p": "yǒu quán",
+   "hv": "hữu quyền",
+   "pos": "动",
+   "en": "to have the right to",
+   "vn": "có quyền (làm gì): 有权要求 = có quyền yêu cầu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "听证": {
+   "w": "听证",
+   "p": "tīngzhèng",
+   "hv": "thính chứng",
+   "pos": "动/名",
+   "en": "(public) hearing",
+   "vn": "điều trần: 听证会 = phiên điều trần",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "审查": {
+   "w": "审查",
+   "p": "shěnchá",
+   "hv": "thẩm tra",
+   "pos": "动/名",
+   "en": "to review; examination",
+   "vn": "thẩm tra, xem xét (của cơ quan quản lý)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "差别": {
+   "w": "差别",
+   "p": "chābié",
+   "hv": "sai biệt",
+   "pos": "名",
+   "en": "difference; discrimination",
+   "vn": "sự khác biệt, phân biệt: 差别待遇 = phân biệt đối xử",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "保障": {
+   "w": "保障",
+   "p": "bǎozhàng",
+   "hv": "bảo chướng",
+   "pos": "动/名",
+   "en": "to guarantee; to safeguard",
+   "vn": "bảo đảm, bảo vệ (quyền lợi, thu nhập)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "违反": {
+   "w": "违反",
+   "p": "wéifǎn",
+   "hv": "vi phản",
+   "pos": "动",
+   "en": "to violate",
+   "vn": "vi phạm: 违反承诺 = vi phạm cam kết",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  },
+  "剥离": {
+   "w": "剥离",
+   "p": "bōlí",
+   "hv": "bác ly",
+   "pos": "动",
+   "en": "to divest; to strip off",
+   "vn": "tách bỏ, thoái (tài sản, mảng kinh doanh)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261219"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "陆涵之",
+   "title": "美团收购麦芽田落地，监管要求数据隔离、不得差别待遇",
+   "date": "2026-12-18",
+   "url": "https://www.yicai.com/news/103497392.html",
+   "accessed": "2026-12-19"
+  },
+  {
+   "role": "secondary",
+   "outlet": "36氪",
+   "author": "36氪快讯",
+   "title": "市场监管总局公告批准美团收购麦芽田，美团：将继续开放合作，维护公平竞争",
+   "date": "2026-12-18",
+   "url": "https://36kr.com/newsflashes/4117561763434505",
+   "accessed": "2026-12-19"
+  },
+  {
+   "role": "secondary",
+   "outlet": "新华网",
+   "author": "戴小河、赵怡宁",
+   "title": "我国经营者集中审查举行首次公开听证审议美团收购案",
+   "date": "2026-10-10",
+   "url": "https://www.news.cn/20261010/2cc64a84bcb24200bc7f8d57a453c543/c.html",
+   "accessed": "2026-12-19"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261219",
+  "book": 4,
+  "no": 63,
+  "date": "2026-12-19",
+  "seq": 105,
+  "title": "美团收购麦芽田：批准了，但有六个条件",
+  "py": "měituánshōugòumàiyátián：pīzhǔnle，dànyǒuliùgètiáojiàn",
+  "en": "Meituan's Maiyatian deal cleared — with six conditions",
+  "vn": "Meituan mua Maiyatian: được duyệt, nhưng kèm sáu điều kiện",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "18",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "国家市场监督管理总局",
+        "p": "Guójiā Shìchǎng Jiāndū Guǎnlǐ Zǒngjú",
+        "k": "name"
+       },
+       {
+        "w": "（",
+        "k": "punct"
+       },
+       {
+        "w": "市场监管总局",
+        "p": "Shìchǎng Jiānguǎn Zǒngjú",
+        "k": "name"
+       },
+       {
+        "w": "）",
+        "k": "punct"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "公告",
+        "p": "gōnggào",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "附加",
+        "p": "fùjiā",
+        "k": "core"
+       },
+       {
+        "w": "限制",
+        "p": "xiànzhì",
+        "k": "core"
+       },
+       {
+        "w": "性",
+        "p": "xìng",
+        "k": "core"
+       },
+       {
+        "w": "条件",
+        "p": "tiáojiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "批准",
+        "p": "pīzhǔn",
+        "k": "extra"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "收购",
+        "p": "shōugòu",
+        "k": "extra"
+       },
+       {
+        "w": "麦芽田",
+        "p": "Màiyátián",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "股权",
+        "p": "gǔquán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "同",
+        "p": "tóng",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "天",
+        "p": "tiān",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "表示",
+        "p": "biǎoshì",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "遵守",
+        "p": "zūnshǒu",
+        "k": "extra"
+       },
+       {
+        "w": "公告",
+        "p": "gōnggào",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "要求",
+        "p": "yāoqiú",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "麦芽田",
+        "p": "Màiyátián",
+        "k": "name"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "做什么",
+        "p": "zuò shénme",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "些",
+        "p": "xiē",
+        "k": "extra"
+       },
+       {
+        "w": "外卖",
+        "p": "wàimài",
+        "k": "core"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "骑手",
+        "p": "qíshǒu",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "安排",
+        "p": "ānpái",
+        "k": "extra"
+       },
+       {
+        "w": "配送",
+        "p": "pèisòng",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "麦芽田",
+        "p": "Màiyátián",
+        "k": "name"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "提供",
+        "p": "tígōng",
+        "k": "extra"
+       },
+       {
+        "w": "软件",
+        "p": "ruǎnjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "帮",
+        "p": "bāng",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "们",
+        "p": "men",
+        "k": "extra"
+       },
+       {
+        "w": "找",
+        "p": "zhǎo",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "配送",
+        "p": "pèisòng",
+        "k": "core"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "麦芽田",
+        "p": "Màiyátián",
+        "k": "name"
+       },
+       {
+        "w": "2015",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "成立",
+        "p": "chénglì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2025",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "2",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "决定",
+        "p": "juédìng",
+        "k": "extra"
+       },
+       {
+        "w": "收购",
+        "p": "shōugòu",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "100%",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "股权",
+        "p": "gǔquán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "哪里",
+        "p": "nǎlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "业务",
+        "p": "yèwù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "新华社",
+        "p": "Xīnhuáshè",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "2024",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "市场",
+        "p": "shìchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "份额",
+        "p": "fèn'é",
+        "k": "extra"
+       },
+       {
+        "w": "加",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "起来",
+        "p": "qǐlái",
+        "k": "extra"
+       },
+       {
+        "w": "超过",
+        "p": "chāoguò",
+        "k": "extra"
+       },
+       {
+        "w": "50%",
+        "k": "plain"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "监管",
+        "p": "jiānguǎn",
+        "k": "extra"
+       },
+       {
+        "w": "部门",
+        "p": "bùmén",
+        "k": "extra"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这次",
+        "p": "zhè cì",
+        "k": "extra"
+       },
+       {
+        "w": "收购",
+        "p": "shōugòu",
+        "k": "extra"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "限制",
+        "p": "xiànzhì",
+        "k": "core"
+       },
+       {
+        "w": "竞争",
+        "p": "jìngzhēng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "中",
+        "p": "zhōng",
+        "k": "extra"
+       },
+       {
+        "w": "小",
+        "p": "xiǎo",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "难",
+        "p": "nán",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "选择",
+        "p": "xuǎnzé",
+        "k": "extra"
+       },
+       {
+        "w": "配送",
+        "p": "pèisòng",
+        "k": "core"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "市场监管总局",
+        "p": "Shìchǎng Jiānguǎn Zǒngjú",
+        "k": "name"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "为",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "件",
+        "p": "jiàn",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "听证",
+        "p": "tīngzhèng",
+        "k": "core"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "淘宝闪购",
+        "p": "Táobǎo Shǎngòu",
+        "k": "name"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "京东",
+        "p": "Jīngdōng",
+        "k": "name"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "参加",
+        "p": "cānjiā",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "审查",
+        "p": "shěnchá",
+        "k": "core"
+       },
+       {
+        "w": "中",
+        "p": "zhōng",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "听证",
+        "p": "tīngzhèng",
+        "k": "core"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "最后",
+        "p": "zuìhòu",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "决定",
+        "p": "juédìng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "买",
+        "p": "mǎi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "但是",
+        "p": "dànshì",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "六",
+        "p": "liù",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "条件",
+        "p": "tiáojiàn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "麦芽田",
+        "p": "Màiyátián",
+        "k": "name"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "保持",
+        "p": "bǎochí",
+        "k": "extra"
+       },
+       {
+        "w": "独立",
+        "p": "dúlì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "管理",
+        "p": "guǎnlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "定价",
+        "p": "dìngjià",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "算法",
+        "p": "suànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "麦芽田",
+        "p": "Màiyátián",
+        "k": "name"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "保持",
+        "p": "bǎochí",
+        "k": "extra"
+       },
+       {
+        "w": "竞争力",
+        "p": "jìngzhēng lì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "公司",
+        "p": "gōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "之间",
+        "p": "zhījiān",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "交换",
+        "p": "jiāohuàn",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "麦芽田",
+        "p": "Màiyátián",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "信息",
+        "p": "xìnxī",
+        "k": "extra"
+       },
+       {
+        "w": "训练",
+        "p": "xùnliàn",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "模型",
+        "p": "móxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "商户",
+        "p": "shānghù",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "别的",
+        "p": "biéde",
+        "k": "extra"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "公平",
+        "p": "gōngpíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "差别",
+        "p": "chābié",
+        "k": "core"
+       },
+       {
+        "w": "待遇",
+        "p": "dàiyù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "五",
+        "p": "wǔ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "保障",
+        "p": "bǎozhàng",
+        "k": "core"
+       },
+       {
+        "w": "骑手",
+        "p": "qíshǒu",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "合理",
+        "p": "hélǐ",
+        "k": "extra"
+       },
+       {
+        "w": "收入",
+        "p": "shōurù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "六",
+        "p": "liù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "如果",
+        "p": "rúguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "违反",
+        "p": "wéifǎn",
+        "k": "core"
+       },
+       {
+        "w": "承诺",
+        "p": "chéngnuò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "监管",
+        "p": "jiānguǎn",
+        "k": "extra"
+       },
+       {
+        "w": "部门",
+        "p": "bùmén",
+        "k": "extra"
+       },
+       {
+        "w": "有权",
+        "p": "yǒu quán",
+        "k": "core"
+       },
+       {
+        "w": "要求",
+        "p": "yāoqiú",
+        "k": "core"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "6",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "以内",
+        "p": "yǐnèi",
+        "k": "extra"
+       },
+       {
+        "w": "剥离",
+        "p": "bōlí",
+        "k": "core"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "人员",
+        "p": "rényuán",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "资产",
+        "p": "zīchǎn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "互联网",
+        "p": "hùliánwǎng",
+        "k": "extra"
+       },
+       {
+        "w": "专家",
+        "p": "zhuānjiā",
+        "k": "extra"
+       },
+       {
+        "w": "郭涛",
+        "p": "Guō Tāo",
+        "k": "name"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "条件",
+        "p": "tiáojiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "美团",
+        "p": "Měituán",
+        "k": "name"
+       },
+       {
+        "w": "原来",
+        "p": "yuánlái",
+        "k": "extra"
+       },
+       {
+        "w": "想",
+        "p": "xiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "收购",
+        "p": "shōugòu",
+        "k": "extra"
+       },
+       {
+        "w": "得到",
+        "p": "dédào",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "好处",
+        "p": "hǎochù",
+        "k": "extra"
+       },
+       {
+        "w": "差不多",
+        "p": "chābùduō",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "留下",
+        "p": "liúxià",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "主要",
+        "p": "zhǔyào",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "收益",
+        "p": "shōuyì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 附加 + 条件 + 批准… — phê duyệt có kèm điều kiện",
+    "b": [
+     "Cách dùng:",
+     "Cụm cố định trong tin mua bán – sáp nhập: cơ quan quản lý không cấm, cũng không cho qua vô điều kiện, mà 附加限制性条件批准 = phê duyệt kèm điều kiện hạn chế. 附加 (kèm thêm) + danh từ đứng trước động từ chính 批准, nói rõ phê duyệt theo cách nào. 限制性 = có tính hạn chế (性 biến động từ thành tính chất).",
+     "附加限制性条件，批准美团收购麦芽田的股权。",
+     "Fùjiā xiànzhìxìng tiáojiàn, pīzhǔn Měituán shōugòu Màiyátián de gǔquán.",
+     "Kèm theo điều kiện hạn chế, phê duyệt việc Meituan mua lại cổ phần của Maiyatian."
+    ]
+   },
+   {
+    "h": "II. 第一…，第二…，第三… — liệt kê theo thứ tự",
+    "b": [
+     "Cách dùng:",
+     "Khi kể một loạt điều khoản, điều kiện hay lý do, đặt 第一、第二、第三… ở đầu từng câu, sau đó là dấu phẩy. Rõ ràng hơn 一是…二是… khi danh sách dài và mỗi mục là một câu trọn vẹn.",
+     "第四，对商户和别的平台要公平，不能有差别待遇。",
+     "Dì-sì, duì shānghù hé bié de píngtái yào gōngpíng, bù néng yǒu chābié dàiyù.",
+     "Thứ tư, phải công bằng với hộ kinh doanh và các nền tảng khác, không được phân biệt đối xử."
+    ]
+   },
+   {
+    "h": "III. 有权 + động từ — có quyền (làm gì)",
+    "b": [
+     "Cách dùng:",
+     "有权 + động từ nói ai đó có thẩm quyền làm một việc; rất hay gặp trong hợp đồng và văn bản pháp lý: 银行有权要求… = ngân hàng có quyền yêu cầu…. Phủ định: 无权 / 没有权.",
+     "第六，如果以后违反承诺，监管部门有权要求在6个月以内剥离有关人员、数据和资产。",
+     "Dì-liù, rúguǒ yǐhòu wéifǎn chéngnuò, jiānguǎn bùmén yǒu quán yāoqiú zài liù ge yuè yǐnèi bōlí yǒuguān rényuán, shùjù hé zīchǎn.",
+     "Thứ sáu, nếu sau này vi phạm cam kết, cơ quan quản lý có quyền yêu cầu trong vòng 6 tháng phải tách bỏ nhân sự, dữ liệu và tài sản liên quan."
+    ]
+   }
+  ],
+  "vocab": [
+   "外卖",
+   "配送",
+   "骑手",
+   "附加",
+   "限制",
+   "性",
+   "要求",
+   "有权",
+   "听证",
+   "审查",
+   "差别",
+   "保障",
+   "违反",
+   "剥离"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "陆涵之",
+    "title": "美团收购麦芽田落地，监管要求数据隔离、不得差别待遇",
+    "date": "2026-12-18",
+    "url": "https://www.yicai.com/news/103497392.html",
+    "accessed": "2026-12-19"
+   },
+   {
+    "role": "secondary",
+    "outlet": "36氪",
+    "author": "36氪快讯",
+    "title": "市场监管总局公告批准美团收购麦芽田，美团：将继续开放合作，维护公平竞争",
+    "date": "2026-12-18",
+    "url": "https://36kr.com/newsflashes/4117561763434505",
+    "accessed": "2026-12-19"
+   },
+   {
+    "role": "secondary",
+    "outlet": "新华网",
+    "author": "戴小河、赵怡宁",
+    "title": "我国经营者集中审查举行首次公开听证审议美团收购案",
+    "date": "2026-10-10",
+    "url": "https://www.news.cn/20261010/2cc64a84bcb24200bc7f8d57a453c543/c.html",
+    "accessed": "2026-12-19"
+   }
+  ]
+ }
+}

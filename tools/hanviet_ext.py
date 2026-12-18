@@ -54,6 +54,7 @@ CHARS_EXT = """
 闫:diêm 俊:tuấn 鸿:hồng 徐:từ
 售:thụ
 编:biên 割:cát 捆:khổn 属:thuộc 铜:đồng
+障:chướng 剥:bác 芽:nha 闪:thiểm 郭:quách
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
