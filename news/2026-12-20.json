@@ -1,0 +1,1998 @@
+{
+ "date": "2026-12-20",
+ "id": "N-20261220",
+ "draft": {
+  "title": "世界人工智能合作组织开始运行：中国发布六项措施",
+  "vn": "Tổ chức Hợp tác AI Thế giới bắt đầu vận hành: Trung Quốc công bố sáu biện pháp",
+  "en": "World AI Cooperation Organization starts operating — China announces six measures",
+  "paras": [
+   "12月19日，世界人工智能合作组织在上海举行会议。外交部长王毅在会上宣布，这个组织从这一天起正式开始运行。据新华社报道，有300多人参加了会议，其中有成员国和有关国际组织的代表。",
+   "这是一个什么组织？据第一财经报道，它是人工智能领域第一个政府和政府之间的国际组织，总部在上海。它的目标是推动人工智能的国际合作和全球治理，让这种技术的发展安全、公平，对所有人都有好处。",
+   "王毅说，总部在中国，所以中国政府会支持这个组织。他发布了六项措施。一是帮助成员国交换经验，比如人工智能的发展战略和政策。二是支持成员国部署、训练主权大模型，建立高质量的语料库，一起做开源。三是为成员国发展人工智能提供融资和援助。四是人工智能方面的培训，优先给成员国机会。五是推动气象预警方案“妈祖”优先在成员国应用。六是帮助成员国应对人工智能带来的安全风险。",
+   "王毅还说，现在人工智能发展得很快，可是在全球治理方面，各国还没有统一的做法。各国应该合作，用好机会，也一起应对风险。",
+   "据新华社报道，会议还通过了几个文件，里面有开会的规则，也有财务方面的规定，并且决定了由谁担任第一位秘书长。六项措施里，第三项和钱有关。不过，两家媒体的报道都没有说具体的金额。"
+  ],
+  "points": [
+   {
+    "h": "I. 一是…，二是…，三是… — liệt kê trong văn bản chính thức",
+    "b": [
+     "Cách dùng:",
+     "Khi công bố một loạt biện pháp, văn bản chính thức và bản tin Trung Quốc đánh số bằng 一是、二是、三是… (\"một là, hai là, ba là\"). Sau 是 là cả một câu nói rõ nội dung của mục đó. Trang trọng hơn 第一、第二 và rất hay gặp trong thông cáo của chính phủ, ngân hàng trung ương.",
+     "三是为成员国发展人工智能提供融资和援助。",
+     "Sān shì wèi chéngyuánguó fāzhǎn réngōng zhìnéng tígōng róngzī hé yuánzhù.",
+     "Ba là cung cấp tài trợ vốn và viện trợ cho các nước thành viên phát triển trí tuệ nhân tạo."
+    ]
+   },
+   {
+    "h": "II. 优先 + động từ — ưu tiên (làm gì trước)",
+    "b": [
+     "Cách dùng:",
+     "优先 đứng ngay trước động từ hoặc cụm giới từ, nói việc này / đối tượng này được xếp trước những cái khác: 优先给… = ưu tiên dành cho…, 优先在…应用 = ưu tiên áp dụng ở…. Trong tài chính: 优先还款 = ưu tiên trả nợ, 优先股 = cổ phiếu ưu đãi.",
+     "五是推动气象预警方案“妈祖”优先在成员国应用。",
+     "Wǔ shì tuīdòng qìxiàng yùjǐng fāng'àn “Māzǔ” yōuxiān zài chéngyuánguó yìngyòng.",
+     "Năm là thúc đẩy phương án cảnh báo sớm khí tượng “Mazu” được ưu tiên áp dụng ở các nước thành viên."
+    ]
+   },
+   {
+    "h": "III. 在…方面 — về mặt…, trong lĩnh vực…",
+    "b": [
+     "Cách dùng:",
+     "在 + danh từ / cụm danh từ + 方面 khoanh phạm vi cho điều sắp nói, thường đặt đầu câu hoặc ngay sau chủ ngữ: 在融资方面 = về mặt gọi vốn. Có thể bỏ 在, chỉ giữ …方面 (như 财务方面的规定 trong bài).",
+     "可是在全球治理方面，各国还没有统一的做法。",
+     "Kěshì zài quánqiú zhìlǐ fāngmiàn, gè guó hái méiyǒu tǒngyī de zuòfǎ.",
+     "Nhưng về mặt quản trị toàn cầu, các nước vẫn chưa có cách làm thống nhất."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "世界人工智能合作组织": {
+   "w": "世界人工智能合作组织",
+   "p": "Shìjiè Réngōng Zhìnéng Hézuò Zǔzhī",
+   "hv": "Thế Giới Nhân Công Trí Năng Hợp Tác Tổ Chức",
+   "note": "Tổ chức Hợp tác Trí tuệ nhân tạo Thế giới — tổ chức quốc tế liên chính phủ đầu tiên trong lĩnh vực AI, trụ sở ở Thượng Hải"
+  },
+  "王毅": {
+   "w": "王毅",
+   "p": "Wáng Yì",
+   "hv": "Vương Nghị",
+   "note": "Vương Nghị — Uỷ viên Bộ Chính trị, Bộ trưởng Ngoại giao Trung Quốc"
+  },
+  "妈祖": {
+   "w": "妈祖",
+   "p": "Māzǔ",
+   "hv": "Ma Tổ",
+   "note": "“Mazu” — tên phương án cảnh báo sớm khí tượng bằng AI của Trung Quốc (đặt theo Ma Tổ, nữ thần biển)"
+  }
+ },
+ "dict": {
+  "会议": {
+   "w": "会议",
+   "p": "huìyì",
+   "hv": "hội nghị",
+   "pos": "名",
+   "en": "meeting; conference",
+   "vn": "hội nghị, cuộc họp: 举行会议 = tổ chức cuộc họp",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "部长": {
+   "w": "部长",
+   "p": "bùzhǎng",
+   "hv": "bộ trưởng",
+   "pos": "名",
+   "en": "minister",
+   "vn": "bộ trưởng: 外交部长 = bộ trưởng ngoại giao",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "成员": {
+   "w": "成员",
+   "p": "chéngyuán",
+   "hv": "thành viên",
+   "pos": "名",
+   "en": "member",
+   "vn": "thành viên: 成员国 = nước thành viên",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "总部": {
+   "w": "总部",
+   "p": "zǒngbù",
+   "hv": "tổng bộ",
+   "pos": "名",
+   "en": "headquarters",
+   "vn": "trụ sở chính, tổng hành dinh",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "推动": {
+   "w": "推动",
+   "p": "tuīdòng",
+   "hv": "thôi động",
+   "pos": "动",
+   "en": "to push forward; to promote",
+   "vn": "thúc đẩy: 推动合作 = thúc đẩy hợp tác",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "治理": {
+   "w": "治理",
+   "p": "zhìlǐ",
+   "hv": "trị lý",
+   "pos": "动/名",
+   "en": "to govern; governance",
+   "vn": "quản trị, điều hành: 全球治理 = quản trị toàn cầu; 公司治理 = quản trị công ty",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "主权": {
+   "w": "主权",
+   "p": "zhǔquán",
+   "hv": "chủ quyền",
+   "pos": "名",
+   "en": "sovereignty",
+   "vn": "chủ quyền: 主权大模型 = mô hình lớn có chủ quyền (do một nước tự nắm, tự huấn luyện)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "语料库": {
+   "w": "语料库",
+   "p": "yǔliàokù",
+   "hv": "ngữ liệu khố",
+   "pos": "名",
+   "en": "corpus (language data set)",
+   "vn": "kho ngữ liệu — tập dữ liệu ngôn ngữ dùng để huấn luyện mô hình",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "援助": {
+   "w": "援助",
+   "p": "yuánzhù",
+   "hv": "viện trợ",
+   "pos": "动/名",
+   "en": "to aid; assistance",
+   "vn": "viện trợ, hỗ trợ: 提供援助 = cung cấp viện trợ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "培训": {
+   "w": "培训",
+   "p": "péixùn",
+   "hv": "bồi huấn",
+   "pos": "动/名",
+   "en": "to train; training",
+   "vn": "đào tạo, tập huấn (cho người; còn 训练 dùng cho mô hình)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "优先": {
+   "w": "优先",
+   "p": "yōuxiān",
+   "hv": "ưu tiên",
+   "pos": "副/形",
+   "en": "preferentially; to have priority",
+   "vn": "ưu tiên: 优先给成员国 = ưu tiên dành cho nước thành viên",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "预警": {
+   "w": "预警",
+   "p": "yùjǐng",
+   "hv": "dự cảnh",
+   "pos": "动/名",
+   "en": "early warning",
+   "vn": "cảnh báo sớm: 气象预警 = cảnh báo sớm khí tượng; 风险预警 = cảnh báo sớm rủi ro",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  },
+  "秘书长": {
+   "w": "秘书长",
+   "p": "mìshūzhǎng",
+   "hv": "bí thư trưởng",
+   "pos": "名",
+   "en": "secretary-general",
+   "vn": "tổng thư ký",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261220"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "宁佳彦、郑娜",
+   "title": "世界人工智能合作组织在沪正式投入实体化运行，中国将提供六项支持",
+   "date": "2026-12-19",
+   "url": "https://www.yicai.com/news/103498104.html",
+   "accessed": "2026-12-20"
+  },
+  {
+   "role": "secondary",
+   "outlet": "新华网",
+   "author": "吴梦桐、方喆",
+   "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+   "date": "2026-12-19",
+   "url": "https://www.news.cn/politics/leaders/20261219/eca913856c5e454e8beaf31b74eac1dc/c.html",
+   "accessed": "2026-12-20"
+  },
+  {
+   "role": "secondary",
+   "outlet": "新华网",
+   "author": "吴梦桐、龚雯",
+   "title": "王毅出席世界人工智能合作组织理事会全体会议",
+   "date": "2026-12-19",
+   "url": "https://www.news.cn/20261219/913af40c1a8d44ce97a7746645ae331d/c.html",
+   "accessed": "2026-12-20"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261220",
+  "book": 4,
+  "no": 64,
+  "date": "2026-12-20",
+  "seq": 106,
+  "title": "世界人工智能合作组织开始运行：中国发布六项措施",
+  "py": "shìjièréngōngzhìnénghézuòzǔzhīkāishǐyùnxíng：zhōngguófābùliùxiàngcuòshī",
+  "en": "World AI Cooperation Organization starts operating — China announces six measures",
+  "vn": "Tổ chức Hợp tác AI Thế giới bắt đầu vận hành: Trung Quốc công bố sáu biện pháp",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "19",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "世界人工智能合作组织",
+        "p": "Shìjiè Réngōng Zhìnéng Hézuò Zǔzhī",
+        "k": "name"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "上海",
+        "p": "Shànghǎi",
+        "k": "name"
+       },
+       {
+        "w": "举行",
+        "p": "jǔxíng",
+        "k": "extra"
+       },
+       {
+        "w": "会议",
+        "p": "huìyì",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "外交",
+        "p": "wàijiāo",
+        "k": "extra"
+       },
+       {
+        "w": "部长",
+        "p": "bùzhǎng",
+        "k": "core"
+       },
+       {
+        "w": "王毅",
+        "p": "Wáng Yì",
+        "k": "name"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "宣布",
+        "p": "xuānbù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "天",
+        "p": "tiān",
+        "k": "extra"
+       },
+       {
+        "w": "起",
+        "p": "qǐ",
+        "k": "extra"
+       },
+       {
+        "w": "正式",
+        "p": "zhèngshì",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "运行",
+        "p": "yùnxíng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "新华社",
+        "p": "Xīnhuáshè",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "300",
+        "k": "plain"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "参加",
+        "p": "cānjiā",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "会议",
+        "p": "huìyì",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "其中",
+        "p": "qízhōng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "成员",
+        "p": "chéngyuán",
+        "k": "core"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "国际",
+        "p": "guójì",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "代表",
+        "p": "dàibiǎo",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "什么",
+        "p": "shénme",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "领域",
+        "p": "lǐngyù",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "政府",
+        "p": "zhèngfǔ",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "政府",
+        "p": "zhèngfǔ",
+        "k": "extra"
+       },
+       {
+        "w": "之间",
+        "p": "zhījiān",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "国际",
+        "p": "guójì",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "总部",
+        "p": "zǒngbù",
+        "k": "core"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "上海",
+        "p": "Shànghǎi",
+        "k": "name"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "目标",
+        "p": "mùbiāo",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "推动",
+        "p": "tuīdòng",
+        "k": "core"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "国际",
+        "p": "guójì",
+        "k": "extra"
+       },
+       {
+        "w": "合作",
+        "p": "hézuò",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "治理",
+        "p": "zhìlǐ",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "让",
+        "p": "ràng",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "种",
+        "p": "zhǒng",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "安全",
+        "p": "ānquán",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "公平",
+        "p": "gōngpíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "所有",
+        "p": "suǒyǒu",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "好处",
+        "p": "hǎochù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "王毅",
+        "p": "Wáng Yì",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "总部",
+        "p": "zǒngbù",
+        "k": "core"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "所以",
+        "p": "suǒyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "政府",
+        "p": "zhèngfǔ",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "支持",
+        "p": "zhīchí",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "组织",
+        "p": "zǔzhī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "他",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "六",
+        "p": "liù",
+        "k": "extra"
+       },
+       {
+        "w": "项",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "措施",
+        "p": "cuòshī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "帮助",
+        "p": "bāngzhù",
+        "k": "extra"
+       },
+       {
+        "w": "成员",
+        "p": "chéngyuán",
+        "k": "core"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "交换",
+        "p": "jiāohuàn",
+        "k": "extra"
+       },
+       {
+        "w": "经验",
+        "p": "jīngyàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "如",
+        "p": "rú",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "战略",
+        "p": "zhànlüè",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "政策",
+        "p": "zhèngcè",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "二",
+        "p": "èr",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "支持",
+        "p": "zhīchí",
+        "k": "extra"
+       },
+       {
+        "w": "成员",
+        "p": "chéngyuán",
+        "k": "core"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "部署",
+        "p": "bùshǔ",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "训练",
+        "p": "xùnliàn",
+        "k": "extra"
+       },
+       {
+        "w": "主权",
+        "p": "zhǔquán",
+        "k": "core"
+       },
+       {
+        "w": "大模型",
+        "p": "dàmóxíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "建立",
+        "p": "jiànlì",
+        "k": "extra"
+       },
+       {
+        "w": "高",
+        "p": "gāo",
+        "k": "extra"
+       },
+       {
+        "w": "质量",
+        "p": "zhìliàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "语料库",
+        "p": "yǔliàokù",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "开源",
+        "p": "kāiyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "为",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "成员",
+        "p": "chéngyuán",
+        "k": "core"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "提供",
+        "p": "tígōng",
+        "k": "extra"
+       },
+       {
+        "w": "融资",
+        "p": "róngzī",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "援助",
+        "p": "yuánzhù",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "四",
+        "p": "sì",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "培训",
+        "p": "péixùn",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "优先",
+        "p": "yōuxiān",
+        "k": "core"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "成员",
+        "p": "chéngyuán",
+        "k": "core"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "机会",
+        "p": "jīhuì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "五",
+        "p": "wǔ",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "推动",
+        "p": "tuīdòng",
+        "k": "core"
+       },
+       {
+        "w": "气象",
+        "p": "qìxiàng",
+        "k": "extra"
+       },
+       {
+        "w": "预警",
+        "p": "yùjǐng",
+        "k": "core"
+       },
+       {
+        "w": "方案",
+        "p": "fāng'àn",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "妈祖",
+        "p": "Māzǔ",
+        "k": "name"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "优先",
+        "p": "yōuxiān",
+        "k": "core"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "成员",
+        "p": "chéngyuán",
+        "k": "core"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "六",
+        "p": "liù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "帮助",
+        "p": "bāngzhù",
+        "k": "extra"
+       },
+       {
+        "w": "成员",
+        "p": "chéngyuán",
+        "k": "core"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "应对",
+        "p": "yìngduì",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "带",
+        "p": "dài",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "安全",
+        "p": "ānquán",
+        "k": "extra"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "王毅",
+        "p": "Wáng Yì",
+        "k": "name"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "全球",
+        "p": "quánqiú",
+        "k": "extra"
+       },
+       {
+        "w": "治理",
+        "p": "zhìlǐ",
+        "k": "core"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "各",
+        "p": "gè",
+        "k": "extra"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "统一",
+        "p": "tǒngyī",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "做法",
+        "p": "zuòfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "各",
+        "p": "gè",
+        "k": "extra"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "应该",
+        "p": "yīnggāi",
+        "k": "extra"
+       },
+       {
+        "w": "合作",
+        "p": "hézuò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "好",
+        "p": "hǎo",
+        "k": "extra"
+       },
+       {
+        "w": "机会",
+        "p": "jīhuì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "一起",
+        "p": "yìqǐ",
+        "k": "extra"
+       },
+       {
+        "w": "应对",
+        "p": "yìngduì",
+        "k": "extra"
+       },
+       {
+        "w": "风险",
+        "p": "fēngxiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "新华社",
+        "p": "Xīnhuáshè",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "会议",
+        "p": "huìyì",
+        "k": "core"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "文件",
+        "p": "wénjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "里面",
+        "p": "lǐmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "规则",
+        "p": "guīzé",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "财务",
+        "p": "cáiwù",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "规定",
+        "p": "guīdìng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "并且",
+        "p": "bìngqiě",
+        "k": "extra"
+       },
+       {
+        "w": "决定",
+        "p": "juédìng",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "由",
+        "p": "yóu",
+        "k": "extra"
+       },
+       {
+        "w": "谁",
+        "p": "shéi",
+        "k": "extra"
+       },
+       {
+        "w": "担任",
+        "p": "dānrèn",
+        "k": "extra"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "位",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "秘书长",
+        "p": "mìshūzhǎng",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "六",
+        "p": "liù",
+        "k": "extra"
+       },
+       {
+        "w": "项",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "措施",
+        "p": "cuòshī",
+        "k": "extra"
+       },
+       {
+        "w": "里",
+        "p": "lǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "项",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "媒体",
+        "p": "méitǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "具体",
+        "p": "jùtǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "金额",
+        "p": "jīn'é",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 一是…，二是…，三是… — liệt kê trong văn bản chính thức",
+    "b": [
+     "Cách dùng:",
+     "Khi công bố một loạt biện pháp, văn bản chính thức và bản tin Trung Quốc đánh số bằng 一是、二是、三是… (\"một là, hai là, ba là\"). Sau 是 là cả một câu nói rõ nội dung của mục đó. Trang trọng hơn 第一、第二 và rất hay gặp trong thông cáo của chính phủ, ngân hàng trung ương.",
+     "三是为成员国发展人工智能提供融资和援助。",
+     "Sān shì wèi chéngyuánguó fāzhǎn réngōng zhìnéng tígōng róngzī hé yuánzhù.",
+     "Ba là cung cấp tài trợ vốn và viện trợ cho các nước thành viên phát triển trí tuệ nhân tạo."
+    ]
+   },
+   {
+    "h": "II. 优先 + động từ — ưu tiên (làm gì trước)",
+    "b": [
+     "Cách dùng:",
+     "优先 đứng ngay trước động từ hoặc cụm giới từ, nói việc này / đối tượng này được xếp trước những cái khác: 优先给… = ưu tiên dành cho…, 优先在…应用 = ưu tiên áp dụng ở…. Trong tài chính: 优先还款 = ưu tiên trả nợ, 优先股 = cổ phiếu ưu đãi.",
+     "五是推动气象预警方案“妈祖”优先在成员国应用。",
+     "Wǔ shì tuīdòng qìxiàng yùjǐng fāng'àn “Māzǔ” yōuxiān zài chéngyuánguó yìngyòng.",
+     "Năm là thúc đẩy phương án cảnh báo sớm khí tượng “Mazu” được ưu tiên áp dụng ở các nước thành viên."
+    ]
+   },
+   {
+    "h": "III. 在…方面 — về mặt…, trong lĩnh vực…",
+    "b": [
+     "Cách dùng:",
+     "在 + danh từ / cụm danh từ + 方面 khoanh phạm vi cho điều sắp nói, thường đặt đầu câu hoặc ngay sau chủ ngữ: 在融资方面 = về mặt gọi vốn. Có thể bỏ 在, chỉ giữ …方面 (như 财务方面的规定 trong bài).",
+     "可是在全球治理方面，各国还没有统一的做法。",
+     "Kěshì zài quánqiú zhìlǐ fāngmiàn, gè guó hái méiyǒu tǒngyī de zuòfǎ.",
+     "Nhưng về mặt quản trị toàn cầu, các nước vẫn chưa có cách làm thống nhất."
+    ]
+   }
+  ],
+  "vocab": [
+   "会议",
+   "部长",
+   "成员",
+   "总部",
+   "推动",
+   "治理",
+   "主权",
+   "语料库",
+   "援助",
+   "培训",
+   "优先",
+   "预警",
+   "秘书长"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "宁佳彦、郑娜",
+    "title": "世界人工智能合作组织在沪正式投入实体化运行，中国将提供六项支持",
+    "date": "2026-12-19",
+    "url": "https://www.yicai.com/news/103498104.html",
+    "accessed": "2026-12-20"
+   },
+   {
+    "role": "secondary",
+    "outlet": "新华网",
+    "author": "吴梦桐、方喆",
+    "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+    "date": "2026-12-19",
+    "url": "https://www.news.cn/politics/leaders/20261219/eca913856c5e454e8beaf31b74eac1dc/c.html",
+    "accessed": "2026-12-20"
+   },
+   {
+    "role": "secondary",
+    "outlet": "新华网",
+    "author": "吴梦桐、龚雯",
+    "title": "王毅出席世界人工智能合作组织理事会全体会议",
+    "date": "2026-12-19",
+    "url": "https://www.news.cn/20261219/913af40c1a8d44ce97a7746645ae331d/c.html",
+    "accessed": "2026-12-20"
+   }
+  ]
+ }
+}

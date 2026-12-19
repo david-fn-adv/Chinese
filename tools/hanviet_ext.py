@@ -55,6 +55,7 @@ CHARS_EXT = """
 售:thụ
 编:biên 割:cát 捆:khổn 属:thuộc 铜:đồng
 障:chướng 剥:bác 芽:nha 闪:thiểm 郭:quách
+援:viện 培:bồi 秘:bí
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
@@ -76,5 +77,7 @@ WORD_EXT = {
     '推理': 'suy lý',           # 推 trong 推理 đọc "suy" (suy luận), không phải "thôi"
     '重新': 'trùng tân',        # 重 (chóng) = lại, đọc "trùng"
     '创办': 'sáng biện',        # 办 (辦) đọc "biện" như 办法 biện pháp
+    '部长': 'bộ trưởng',        # 長 = người đứng đầu, đọc "trưởng"
+    '秘书长': 'bí thư trưởng',  # 長 = người đứng đầu, đọc "trưởng"
     '用处': 'dụng xứ',          # 处 = chỗ, chốn, đọc "xứ"          # 与 trong 参与 đọc "dự" (thanh 4), không phải "dữ"
 }
