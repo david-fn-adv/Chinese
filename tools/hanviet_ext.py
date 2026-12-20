@@ -56,6 +56,7 @@ CHARS_EXT = """
 编:biên 割:cát 捆:khổn 属:thuộc 铜:đồng
 障:chướng 剥:bác 芽:nha 闪:thiểm 郭:quách
 援:viện 培:bồi 秘:bí
+置:trí 剩:thặng 官:quan 旬:tuần
 """
 
 # Từ ghép có âm khác cách ghép từng chữ

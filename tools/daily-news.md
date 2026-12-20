@@ -56,6 +56,7 @@ Nguồn đã thử, đọc được toàn văn kèm ngày đăng:
 | 南方都市报 (bản đăng lại trên `sohu.com`) | doanh nghiệp · công nghệ | dùng để **đối chiếu**; ghi rõ "搜狐转载" trong `outlet` |
 | 科创板日报 (bản đăng lại trên `finance.sina.com.cn`) | thị trường vốn · doanh nghiệp | dùng để **đối chiếu**; ghi rõ "新浪财经转载" trong `outlet` |
 | 期货日报 · 北京商报 (bản đăng lại trên `21jingji.com`) | hàng hoá kỳ hạn · tài chính | dùng để **đối chiếu**; ghi rõ "21经济网转载" trong `outlet` |
+| 财联社 `cls.cn` | công bố của công ty niêm yết · thị trường vốn | bản tổng hợp 盘后公告集锦 mỗi tối; dùng để **đối chiếu** số liệu trong công bố |
 
 Thêm nguồn mới thì ghi vào bảng này trước khi dùng.
 

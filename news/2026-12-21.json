@@ -1,0 +1,1946 @@
+{
+ "date": "2026-12-21",
+ "id": "N-20261221",
+ "draft": {
+  "title": "两家银行出资150亿元：从子公司换成母公司",
+  "vn": "150 tỷ NDT góp vào quỹ đầu tư internet quốc gia: đổi người góp vốn từ công ty con sang ngân hàng mẹ",
+  "en": "ICBC and ABC put RMB 15 billion into the China Internet Investment Fund — parent banks replace their subsidiaries",
+  "paras": [
+   "12月18日，工商银行和农业银行发布公告，说要用自己的资金向中国互联网投资基金出资。工商银行出资100亿元，农业银行出资50亿元，一共150亿元。",
+   "不过，这并不是一笔全新的投资。据第一财经报道，以前向这个基金出资的是两家银行的子公司，现在换成银行自己，也就是母公司。拿工商银行来说，子公司工银瑞信投资以前认缴了100亿元，已经实缴29亿元。现在工商银行用自己的100亿元置换这29亿元，并且继续出资剩余的71亿元。农业银行的做法一样：置换子公司已经实缴的14.5亿元，再继续出资剩余的35.5亿元。",
+   "这是一个什么基金？公告说，它由中央网信办和财政部联合发起，有9家机构出资，规模一共1000亿元，第一期认缴301亿元。基金重点投资互联网基础技术、网络安全、云计算、大数据、人工智能等领域。",
+   "据第一财经报道，基金的官方网站说，它2017年1月在北京成立，已经投资了130多家企业。截至今年11月上旬，其中有37家已经上市，比如今年在科创板上市的宇树科技。",
+   "工商银行说，这笔投资和国家的网络强国战略、数字经济发展有关，是一个重要决定，要用金融帮助实体经济。农业银行说，这是它服务实体经济、发展科技金融的战略选择。两家银行都说，董事会已经通过了这笔投资，不需要股东会讨论，不过还要办理监管部门的有关手续。"
+  ],
+  "points": [
+   {
+    "h": "I. 认缴 và 实缴 — vốn cam kết góp và vốn đã thực góp",
+    "b": [
+     "Cách dùng:",
+     "Hai thuật ngữ đi thành cặp trong quỹ đầu tư và đăng ký doanh nghiệp. 认缴 + số tiền = cam kết sẽ góp bấy nhiêu (trên giấy); 实缴 + số tiền = số tiền đã thật sự chuyển vào. Phần chênh giữa hai con số là phần còn phải góp tiếp. Đọc hồ sơ công ty Trung Quốc luôn phải xem cả hai: 认缴 lớn mà 实缴 nhỏ nghĩa là tiền chưa vào bao nhiêu.",
+     "子公司工银瑞信投资以前认缴了100亿元，已经实缴29亿元。",
+     "Zǐgōngsī Gōngyín Ruìxìn Tóuzī yǐqián rènjiǎo le yìbǎi yì yuán, yǐjīng shíjiǎo èrshíjiǔ yì yuán.",
+     "Công ty con ICBC Credit Suisse Investment trước đây đã cam kết góp 10 tỷ NDT, đã thực góp 2,9 tỷ NDT."
+    ]
+   },
+   {
+    "h": "II. 用A置换B — dùng A để hoán đổi (thay thế) B",
+    "b": [
+     "Cách dùng:",
+     "用 + cái mới + 置换 + cái cũ: lấy A thế vào chỗ B, B rút ra. 置换 trang trọng hơn 换, dùng cho vốn, tài sản, khoản nợ: 资产置换 = hoán đổi tài sản, 债务置换 = hoán đổi nợ. Ở đây tổng số tiền cam kết không đổi, chỉ đổi người đứng tên góp vốn.",
+     "现在工商银行用自己的100亿元置换这29亿元，并且继续出资剩余的71亿元。",
+     "Xiànzài Gōngshāng Yínháng yòng zìjǐ de yìbǎi yì yuán zhìhuàn zhè èrshíjiǔ yì yuán, bìngqiě jìxù chūzī shèngyú de qīshíyī yì yuán.",
+     "Nay ICBC dùng 10 tỷ NDT của chính mình để hoán đổi 2,9 tỷ NDT này, đồng thời tiếp tục góp 7,1 tỷ NDT còn lại."
+    ]
+   },
+   {
+    "h": "III. A、B、C等 + danh từ — các… như A, B, C",
+    "b": [
+     "Cách dùng:",
+     "Liệt kê vài ví dụ, ngăn bằng dấu 、, rồi thêm 等 + danh từ khái quát (领域, 行业, 城市, 企业…). 等 cho biết danh sách chưa hết (\"vân vân\"); danh từ đứng sau gọi tên cả nhóm. Rất hay gặp trong thông báo và bản tin kinh tế.",
+     "基金重点投资互联网基础技术、网络安全、云计算、大数据、人工智能等领域。",
+     "Jījīn zhòngdiǎn tóuzī hùliánwǎng jīchǔ jìshù, wǎngluò ānquán, yúnjìsuàn, dàshùjù, réngōng zhìnéng děng lǐngyù.",
+     "Quỹ tập trung đầu tư vào các lĩnh vực như công nghệ nền tảng của internet, an ninh mạng, điện toán đám mây, dữ liệu lớn, trí tuệ nhân tạo."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "中国互联网投资基金": {
+   "w": "中国互联网投资基金",
+   "p": "Zhōngguó Hùliánwǎng Tóuzī Jījīn",
+   "hv": "Trung Quốc Hỗ Liên Võng Đầu Tư Cơ Kim",
+   "note": "Quỹ Đầu tư Internet Trung Quốc (gọi tắt 中网投基金) — quỹ cấp quốc gia do Văn phòng Uỷ ban An ninh mạng và Thông tin hoá Trung ương cùng Bộ Tài chính khởi xướng, thành lập tại Bắc Kinh"
+  },
+  "工银瑞信投资": {
+   "w": "工银瑞信投资",
+   "p": "Gōngyín Ruìxìn Tóuzī",
+   "hv": "Công Ngân Thụy Tín Đầu Tư",
+   "note": "工银瑞信投资管理有限公司 — công ty quản lý đầu tư, công ty con trong hệ thống ICBC, trước đây đứng tên góp vốn vào quỹ"
+  },
+  "中央网信办": {
+   "w": "中央网信办",
+   "p": "Zhōngyāng Wǎngxìnbàn",
+   "hv": "Trung Ương Võng Tín Biện",
+   "note": "tên tắt của 中央网络安全和信息化委员会办公室 — Văn phòng Uỷ ban An ninh mạng và Thông tin hoá Trung ương"
+  },
+  "科创板": {
+   "w": "科创板",
+   "p": "Kēchuàngbǎn",
+   "hv": "Khoa Sáng Bản",
+   "note": "Sàn STAR Market — bảng niêm yết cho doanh nghiệp khoa học công nghệ của Sở Giao dịch Chứng khoán Thượng Hải"
+  },
+  "宇树科技": {
+   "w": "宇树科技",
+   "p": "Yǔshù Kējì",
+   "hv": "Vũ Thụ Khoa Kỹ",
+   "note": "Unitree Robotics — công ty robot Trung Quốc, niêm yết trên sàn 科创板"
+  }
+ },
+ "dict": {
+  "出资": {
+   "w": "出资",
+   "p": "chūzī",
+   "hv": "xuất tư",
+   "pos": "动",
+   "en": "to contribute capital",
+   "vn": "góp vốn, bỏ vốn: 向基金出资 = góp vốn vào quỹ; 出资100亿元 = góp 10 tỷ NDT",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "认缴": {
+   "w": "认缴",
+   "p": "rènjiǎo",
+   "hv": "nhận kiểu",
+   "pos": "动",
+   "en": "to subscribe (commit to pay in) capital",
+   "vn": "cam kết góp (vốn) — số vốn hứa góp trên giấy, chưa chắc đã chuyển tiền",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "实缴": {
+   "w": "实缴",
+   "p": "shíjiǎo",
+   "hv": "thực kiểu",
+   "pos": "动",
+   "en": "to actually pay in (capital)",
+   "vn": "thực góp (vốn) — số tiền đã thật sự chuyển vào; đi cặp với 认缴",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "置换": {
+   "w": "置换",
+   "p": "zhìhuàn",
+   "hv": "trí hoán",
+   "pos": "动",
+   "en": "to swap; to replace",
+   "vn": "hoán đổi, thay thế: 资产置换 = hoán đổi tài sản; 债务置换 = hoán đổi nợ",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "剩余": {
+   "w": "剩余",
+   "p": "shèngyú",
+   "hv": "thặng dư",
+   "pos": "动/名",
+   "en": "to remain; remainder",
+   "vn": "còn lại, phần còn lại: 剩余的71亿元 = 7,1 tỷ NDT còn lại",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "发起": {
+   "w": "发起",
+   "p": "fāqǐ",
+   "hv": "phát khởi",
+   "pos": "动",
+   "en": "to initiate; to sponsor",
+   "vn": "khởi xướng, đứng ra lập: 联合发起 = cùng khởi xướng; 发起人 = người sáng lập",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "重点": {
+   "w": "重点",
+   "p": "zhòngdiǎn",
+   "hv": "trọng điểm",
+   "pos": "名/副",
+   "en": "focus; with emphasis on",
+   "vn": "trọng điểm; (làm gì) một cách tập trung: 重点投资 = tập trung đầu tư vào",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "云计算": {
+   "w": "云计算",
+   "p": "yúnjìsuàn",
+   "hv": "vân kế toán",
+   "pos": "名",
+   "en": "cloud computing",
+   "vn": "điện toán đám mây",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "期": {
+   "w": "期",
+   "p": "qī",
+   "hv": "kỳ",
+   "pos": "名/量",
+   "en": "period; phase (measure word)",
+   "vn": "kỳ, đợt, giai đoạn: 第一期 = đợt đầu; 首期 = kỳ đầu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "官方": {
+   "w": "官方",
+   "p": "guānfāng",
+   "hv": "quan phương",
+   "pos": "名/形",
+   "en": "official",
+   "vn": "chính thức, thuộc cơ quan / tổ chức chính thức: 官方网站 = trang web chính thức",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  },
+  "上旬": {
+   "w": "上旬",
+   "p": "shàngxún",
+   "hv": "thượng tuần",
+   "pos": "名",
+   "en": "first ten days of a month",
+   "vn": "thượng tuần — mười ngày đầu tháng (中旬 = trung tuần, 下旬 = hạ tuần)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261221"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "亓宁",
+   "title": "“国家队”150亿长钱出资中网投基金，已投出宇树等37个IPO",
+   "date": "2026-12-20",
+   "url": "https://www.yicai.com/news/103498377.html",
+   "accessed": "2026-12-21"
+  },
+  {
+   "role": "secondary",
+   "outlet": "财联社",
+   "author": "财联社（责编：张小龙）",
+   "title": "持股比例升至5%！868亿半导体硅片龙头获科创半导体ETF华夏增持|盘后公告集锦",
+   "date": "2026-12-18",
+   "url": "https://www.cls.cn/detail/2566463",
+   "accessed": "2026-12-21"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261221",
+  "book": 4,
+  "no": 65,
+  "date": "2026-12-21",
+  "seq": 107,
+  "title": "两家银行出资150亿元：从子公司换成母公司",
+  "py": "liǎngjiāyínhángchūzī150yìyuán：cóngzigōngsīhuànchéngmǔgōngsī",
+  "en": "ICBC and ABC put RMB 15 billion into the China Internet Investment Fund — parent banks replace their subsidiaries",
+  "vn": "150 tỷ NDT góp vào quỹ đầu tư internet quốc gia: đổi người góp vốn từ công ty con sang ngân hàng mẹ",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "18",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "工商银行",
+        "p": "Gōngshāng Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "农业银行",
+        "p": "Nóngyè Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "公告",
+        "p": "gōnggào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "资金",
+        "p": "zījīn",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "中国互联网投资基金",
+        "p": "Zhōngguó Hùliánwǎng Tóuzī Jījīn",
+        "k": "name"
+       },
+       {
+        "w": "出资",
+        "p": "chūzī",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "工商银行",
+        "p": "Gōngshāng Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "出资",
+        "p": "chūzī",
+        "k": "core"
+       },
+       {
+        "w": "100",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "农业银行",
+        "p": "Nóngyè Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "出资",
+        "p": "chūzī",
+        "k": "core"
+       },
+       {
+        "w": "50",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "150",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "并",
+        "p": "bìng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "笔",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "出资",
+        "p": "chūzī",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "子公司",
+        "p": "zǐgōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "换成",
+        "p": "huàn chéng",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "母公司",
+        "p": "mǔgōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "拿",
+        "p": "ná",
+        "k": "extra"
+       },
+       {
+        "w": "工商银行",
+        "p": "Gōngshāng Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "子公司",
+        "p": "zǐgōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "工银瑞信投资",
+        "p": "Gōngyín Ruìxìn Tóuzī",
+        "k": "name"
+       },
+       {
+        "w": "以前",
+        "p": "yǐqián",
+        "k": "extra"
+       },
+       {
+        "w": "认缴",
+        "p": "rènjiǎo",
+        "k": "core"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "100",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "实缴",
+        "p": "shíjiǎo",
+        "k": "core"
+       },
+       {
+        "w": "29",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "现在",
+        "p": "xiànzài",
+        "k": "extra"
+       },
+       {
+        "w": "工商银行",
+        "p": "Gōngshāng Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "100",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "置换",
+        "p": "zhìhuàn",
+        "k": "core"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "29",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "并且",
+        "p": "bìngqiě",
+        "k": "extra"
+       },
+       {
+        "w": "继续",
+        "p": "jìxù",
+        "k": "extra"
+       },
+       {
+        "w": "出资",
+        "p": "chūzī",
+        "k": "core"
+       },
+       {
+        "w": "剩余",
+        "p": "shèngyú",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "71",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "农业银行",
+        "p": "Nóngyè Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "做法",
+        "p": "zuòfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "一样",
+        "p": "yíyàng",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "置换",
+        "p": "zhìhuàn",
+        "k": "core"
+       },
+       {
+        "w": "子公司",
+        "p": "zǐgōngsī",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "实缴",
+        "p": "shíjiǎo",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "14",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "继续",
+        "p": "jìxù",
+        "k": "extra"
+       },
+       {
+        "w": "出资",
+        "p": "chūzī",
+        "k": "core"
+       },
+       {
+        "w": "剩余",
+        "p": "shèngyú",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "35",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "什么",
+        "p": "shénme",
+        "k": "extra"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "？",
+        "k": "punct"
+       },
+       {
+        "w": "公告",
+        "p": "gōnggào",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "由",
+        "p": "yóu",
+        "k": "extra"
+       },
+       {
+        "w": "中央网信办",
+        "p": "Zhōngyāng Wǎngxìnbàn",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "财政",
+        "p": "cáizhèng",
+        "k": "extra"
+       },
+       {
+        "w": "部",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "联合",
+        "p": "liánhé",
+        "k": "extra"
+       },
+       {
+        "w": "发起",
+        "p": "fāqǐ",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "9",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "机构",
+        "p": "jīgòu",
+        "k": "extra"
+       },
+       {
+        "w": "出资",
+        "p": "chūzī",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "一共",
+        "p": "yígòng",
+        "k": "extra"
+       },
+       {
+        "w": "1000",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "第",
+        "p": "dì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "期",
+        "p": "qī",
+        "k": "core"
+       },
+       {
+        "w": "认缴",
+        "p": "rènjiǎo",
+        "k": "core"
+       },
+       {
+        "w": "301",
+        "k": "plain"
+       },
+       {
+        "w": "亿",
+        "p": "yì",
+        "k": "extra"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "重点",
+        "p": "zhòngdiǎn",
+        "k": "core"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "互联网",
+        "p": "hùliánwǎng",
+        "k": "extra"
+       },
+       {
+        "w": "基础",
+        "p": "jīchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "网络",
+        "p": "wǎngluò",
+        "k": "extra"
+       },
+       {
+        "w": "安全",
+        "p": "ānquán",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "云计算",
+        "p": "yúnjìsuàn",
+        "k": "core"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "大",
+        "p": "dà",
+        "k": "extra"
+       },
+       {
+        "w": "数据",
+        "p": "shùjù",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "领域",
+        "p": "lǐngyù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "据",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "报道",
+        "p": "bàodào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "基金",
+        "p": "jījīn",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "官方",
+        "p": "guānfāng",
+        "k": "core"
+       },
+       {
+        "w": "网站",
+        "p": "wǎngzhàn",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "2017",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "北京",
+        "p": "Běijīng",
+        "k": "name"
+       },
+       {
+        "w": "成立",
+        "p": "chénglì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "130",
+        "k": "plain"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "截至",
+        "p": "jiézhì",
+        "k": "extra"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "上旬",
+        "p": "shàngxún",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "其中",
+        "p": "qízhōng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "37",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "上市",
+        "p": "shàngshì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "如",
+        "p": "rú",
+        "k": "extra"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "科创板",
+        "p": "Kēchuàngbǎn",
+        "k": "name"
+       },
+       {
+        "w": "上市",
+        "p": "shàngshì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "宇树科技",
+        "p": "Yǔshù Kējì",
+        "k": "name"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "工商银行",
+        "p": "Gōngshāng Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "笔",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "国家",
+        "p": "guójiā",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "网络",
+        "p": "wǎngluò",
+        "k": "extra"
+       },
+       {
+        "w": "强",
+        "p": "qiáng",
+        "k": "extra"
+       },
+       {
+        "w": "国",
+        "p": "guó",
+        "k": "extra"
+       },
+       {
+        "w": "战略",
+        "p": "zhànlüè",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "数字",
+        "p": "shùzì",
+        "k": "extra"
+       },
+       {
+        "w": "经济",
+        "p": "jīngjì",
+        "k": "extra"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "重要",
+        "p": "zhòngyào",
+        "k": "extra"
+       },
+       {
+        "w": "决定",
+        "p": "juédìng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "帮助",
+        "p": "bāngzhù",
+        "k": "extra"
+       },
+       {
+        "w": "实体经济",
+        "p": "shítǐ jīngjì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "农业银行",
+        "p": "Nóngyè Yínháng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "它",
+        "p": "tā",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "实体经济",
+        "p": "shítǐ jīngjì",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "发展",
+        "p": "fāzhǎn",
+        "k": "extra"
+       },
+       {
+        "w": "科技",
+        "p": "kējì",
+        "k": "extra"
+       },
+       {
+        "w": "金融",
+        "p": "jīnróng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "战略",
+        "p": "zhànlüè",
+        "k": "extra"
+       },
+       {
+        "w": "选择",
+        "p": "xuǎnzé",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "银行",
+        "p": "yínháng",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "董事会",
+        "p": "dǒngshìhuì",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "通过",
+        "p": "tōngguò",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "笔",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "投资",
+        "p": "tóuzī",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "需要",
+        "p": "xūyào",
+        "k": "extra"
+       },
+       {
+        "w": "股东",
+        "p": "gǔdōng",
+        "k": "extra"
+       },
+       {
+        "w": "会",
+        "p": "huì",
+        "k": "extra"
+       },
+       {
+        "w": "讨论",
+        "p": "tǎolùn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "办理",
+        "p": "bànlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "监管",
+        "p": "jiānguǎn",
+        "k": "extra"
+       },
+       {
+        "w": "部门",
+        "p": "bùmén",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "有关",
+        "p": "yǒuguān",
+        "k": "extra"
+       },
+       {
+        "w": "手续",
+        "p": "shǒuxù",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 认缴 và 实缴 — vốn cam kết góp và vốn đã thực góp",
+    "b": [
+     "Cách dùng:",
+     "Hai thuật ngữ đi thành cặp trong quỹ đầu tư và đăng ký doanh nghiệp. 认缴 + số tiền = cam kết sẽ góp bấy nhiêu (trên giấy); 实缴 + số tiền = số tiền đã thật sự chuyển vào. Phần chênh giữa hai con số là phần còn phải góp tiếp. Đọc hồ sơ công ty Trung Quốc luôn phải xem cả hai: 认缴 lớn mà 实缴 nhỏ nghĩa là tiền chưa vào bao nhiêu.",
+     "子公司工银瑞信投资以前认缴了100亿元，已经实缴29亿元。",
+     "Zǐgōngsī Gōngyín Ruìxìn Tóuzī yǐqián rènjiǎo le yìbǎi yì yuán, yǐjīng shíjiǎo èrshíjiǔ yì yuán.",
+     "Công ty con ICBC Credit Suisse Investment trước đây đã cam kết góp 10 tỷ NDT, đã thực góp 2,9 tỷ NDT."
+    ]
+   },
+   {
+    "h": "II. 用A置换B — dùng A để hoán đổi (thay thế) B",
+    "b": [
+     "Cách dùng:",
+     "用 + cái mới + 置换 + cái cũ: lấy A thế vào chỗ B, B rút ra. 置换 trang trọng hơn 换, dùng cho vốn, tài sản, khoản nợ: 资产置换 = hoán đổi tài sản, 债务置换 = hoán đổi nợ. Ở đây tổng số tiền cam kết không đổi, chỉ đổi người đứng tên góp vốn.",
+     "现在工商银行用自己的100亿元置换这29亿元，并且继续出资剩余的71亿元。",
+     "Xiànzài Gōngshāng Yínháng yòng zìjǐ de yìbǎi yì yuán zhìhuàn zhè èrshíjiǔ yì yuán, bìngqiě jìxù chūzī shèngyú de qīshíyī yì yuán.",
+     "Nay ICBC dùng 10 tỷ NDT của chính mình để hoán đổi 2,9 tỷ NDT này, đồng thời tiếp tục góp 7,1 tỷ NDT còn lại."
+    ]
+   },
+   {
+    "h": "III. A、B、C等 + danh từ — các… như A, B, C",
+    "b": [
+     "Cách dùng:",
+     "Liệt kê vài ví dụ, ngăn bằng dấu 、, rồi thêm 等 + danh từ khái quát (领域, 行业, 城市, 企业…). 等 cho biết danh sách chưa hết (\"vân vân\"); danh từ đứng sau gọi tên cả nhóm. Rất hay gặp trong thông báo và bản tin kinh tế.",
+     "基金重点投资互联网基础技术、网络安全、云计算、大数据、人工智能等领域。",
+     "Jījīn zhòngdiǎn tóuzī hùliánwǎng jīchǔ jìshù, wǎngluò ānquán, yúnjìsuàn, dàshùjù, réngōng zhìnéng děng lǐngyù.",
+     "Quỹ tập trung đầu tư vào các lĩnh vực như công nghệ nền tảng của internet, an ninh mạng, điện toán đám mây, dữ liệu lớn, trí tuệ nhân tạo."
+    ]
+   }
+  ],
+  "vocab": [
+   "出资",
+   "认缴",
+   "实缴",
+   "置换",
+   "剩余",
+   "发起",
+   "重点",
+   "云计算",
+   "期",
+   "官方",
+   "上旬"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "亓宁",
+    "title": "“国家队”150亿长钱出资中网投基金，已投出宇树等37个IPO",
+    "date": "2026-12-20",
+    "url": "https://www.yicai.com/news/103498377.html",
+    "accessed": "2026-12-21"
+   },
+   {
+    "role": "secondary",
+    "outlet": "财联社",
+    "author": "财联社（责编：张小龙）",
+    "title": "持股比例升至5%！868亿半导体硅片龙头获科创半导体ETF华夏增持|盘后公告集锦",
+    "date": "2026-12-18",
+    "url": "https://www.cls.cn/detail/2566463",
+    "accessed": "2026-12-21"
+   }
+  ]
+ }
+}
