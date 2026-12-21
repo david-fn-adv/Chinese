@@ -1,0 +1,2059 @@
+{
+ "date": "2026-12-22",
+ "id": "N-20261222",
+ "draft": {
+  "title": "和DeepSeek聊天要付费了吗？",
+  "vn": "Trò chuyện với DeepSeek sắp phải trả tiền? Tin đồn về tính năng trả tiền theo lượng dùng",
+  "en": "Will chatting with DeepSeek cost money? Reports of a pay-as-you-go option in its web and mobile apps",
+  "paras": [
+   "12月21日，有消息说，DeepSeek很快要在网页和App上推出按量付费的功能。意思是：用户平常聊天还是免费的，可是免费额度用完以后，可以自己决定要不要打开付费功能，价格参考DeepSeek API的价格。第一财经记者向DeepSeek求证，到文章发出的时候还没有收到回应。目前，官方没有发布付费公告，用户在网页和App上聊天仍然不用花钱。",
+   "不过，DeepSeek早就开始做准备了。11月27日，有用户发现，网页和App上多了一个新功能：每一轮对话结束以后，可以看到这一轮消耗了多少额度、如果收费要多少钱，计算方法和API一样，旁边还写着“免费”。第一财经记者试了一下：发一句“Hi”，页面显示的价格只有0.00018元，不到一分钱；平常简单的对话，一次大概0.01到0.03元。",
+   "在中国，AI应用向个人用户收费已经不是新鲜事。豆包今年6月24日推出专业版，连续包月有68元、200元和500元三档。千问和Kimi也已经有了付费会员。这些应用的做法差不多：基础功能继续免费，高级功能或者更多的额度要付费。",
+   "第一财经认为，大模型应用的“免费午餐”还没有完全结束，可是分层付费已经是趋势。对大多数普通用户来说，免费版还是够用；如果经常要处理复杂的工作，就可能要考虑为AI花钱了。说到底，AI的每一次对话都要消耗算力，这些都是成本。"
+  ],
+  "points": [
+   {
+    "h": "I. 按 + tiêu chí + động từ — làm gì đó THEO… (按量付费)",
+    "b": [
+     "Cách dùng:",
+     "按 + danh từ chỉ tiêu chí (量, 月, 年, 次, 比例…) + động từ: tính/trả/thu theo tiêu chí đó. 按量付费 = trả tiền theo lượng dùng (pay-as-you-go), đối lại với 包月 = trả trọn gói theo tháng. Cùng khuôn: 按月付费 = trả theo tháng, 按次收费 = thu phí theo lần, 按年计算 = tính theo năm. Rất hay gặp trong bảng giá dịch vụ đám mây, API, phần mềm.",
+     "12月21日，有消息说，DeepSeek很快要在网页和App上推出按量付费的功能。",
+     "Shí'èr yuè èrshíyī rì, yǒu xiāoxi shuō, DeepSeek hěn kuài yào zài wǎngyè hé App shàng tuīchū àn liàng fùfèi de gōngnéng.",
+     "Ngày 21/12, có tin nói DeepSeek sắp ra mắt tính năng trả tiền theo lượng dùng trên bản web và trên App."
+    ]
+   },
+   {
+    "h": "II. 对A来说，… — đối với A thì…",
+    "b": [
+     "Cách dùng:",
+     "对 + người / nhóm / tổ chức + 来说 đặt ở đầu câu để nói nhận định sau đó đúng từ góc nhìn của ai. Dùng khi cùng một việc mà mỗi nhóm chịu tác động khác nhau: 对企业来说 = đối với doanh nghiệp; 对银行来说 = đối với ngân hàng. Ở đây bài tách hai nhóm người dùng: người dùng phổ thông và người dùng nặng.",
+     "对大多数普通用户来说，免费版还是够用；如果经常要处理复杂的工作，就可能要考虑为AI花钱了。",
+     "Duì dàduōshù pǔtōng yònghù lái shuō, miǎnfèi bǎn háishi gòu yòng; rúguǒ jīngcháng yào chǔlǐ fùzá de gōngzuò, jiù kěnéng yào kǎolǜ wèi AI huā qián le.",
+     "Đối với phần lớn người dùng phổ thông, bản miễn phí vẫn đủ dùng; còn nếu thường xuyên phải xử lý công việc phức tạp thì có lẽ phải tính đến chuyện bỏ tiền cho AI."
+    ]
+   },
+   {
+    "h": "III. 还没有…，可是…已经… — chưa… nhưng… đã…",
+    "b": [
+     "Cách dùng:",
+     "Đặt 还没有 (chưa) ở vế trước và 已经 (đã) ở vế sau để nói một việc chưa xong hẳn nhưng hướng đi đã rõ. Hay dùng khi viết về xu hướng thị trường: vế đầu thừa nhận hiện trạng, vế sau nêu điều đang thay đổi. 已经是趋势 = đã thành xu thế.",
+     "第一财经认为，大模型应用的“免费午餐”还没有完全结束，可是分层付费已经是趋势。",
+     "Dì-Yī Cáijīng rènwéi, dà móxíng yìngyòng de “miǎnfèi wǔcān” hái méiyǒu wánquán jiéshù, kěshì fēncéng fùfèi yǐjīng shì qūshì.",
+     "Yicai cho rằng “bữa trưa miễn phí” của các ứng dụng mô hình lớn chưa kết thúc hẳn, nhưng trả phí theo tầng đã là xu thế."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "千问": {
+   "w": "千问",
+   "p": "Qiānwèn",
+   "hv": "Thiên Vấn",
+   "note": "Qianwen (通义千问) — ứng dụng trợ lý AI của Alibaba"
+  }
+ },
+ "dict": {
+  "网页": {
+   "w": "网页",
+   "p": "wǎngyè",
+   "hv": "võng hiệt",
+   "pos": "名",
+   "en": "web page",
+   "vn": "trang web: 网页版 = bản dùng trên trình duyệt (đối lại với App)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "量": {
+   "w": "量",
+   "p": "liàng",
+   "hv": "lượng",
+   "pos": "名",
+   "en": "quantity; amount",
+   "vn": "lượng, số lượng: 按量 = theo lượng dùng; 用量 = lượng sử dụng; 销量 = lượng bán",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "付费": {
+   "w": "付费",
+   "p": "fùfèi",
+   "hv": "phó phí",
+   "pos": "动",
+   "en": "to pay (for a service)",
+   "vn": "trả phí, trả tiền (cho dịch vụ): 付费功能 = tính năng trả phí; 付费会员 = hội viên trả phí; trái nghĩa 免费",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "求证": {
+   "w": "求证",
+   "p": "qiúzhèng",
+   "hv": "cầu chứng",
+   "pos": "动",
+   "en": "to seek confirmation; to verify",
+   "vn": "hỏi để xác minh: 向公司求证 = hỏi công ty để xác minh — cụm quen thuộc trong bản tin",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "仍然": {
+   "w": "仍然",
+   "p": "réngrán",
+   "hv": "nhưng nhiên",
+   "pos": "副",
+   "en": "still",
+   "vn": "vẫn, vẫn còn (trang trọng hơn 还是): 仍然免费 = vẫn miễn phí",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "版": {
+   "w": "版",
+   "p": "bǎn",
+   "hv": "bản",
+   "pos": "名",
+   "en": "edition; version",
+   "vn": "bản, phiên bản: 专业版 = bản chuyên nghiệp; 免费版 = bản miễn phí; 网页版 = bản web",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "档": {
+   "w": "档",
+   "p": "dàng",
+   "hv": "đáng",
+   "pos": "量/名",
+   "en": "tier; grade (measure word)",
+   "vn": "mức, hạng (giá, gói dịch vụ): 三档 = ba mức; 高档 = hạng cao",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "趋势": {
+   "w": "趋势",
+   "p": "qūshì",
+   "hv": "xu thế",
+   "pos": "名",
+   "en": "trend",
+   "vn": "xu thế, xu hướng: 是趋势 = là xu thế; 发展趋势 = xu hướng phát triển",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "大多数": {
+   "w": "大多数",
+   "p": "dàduōshù",
+   "hv": "đại đa số",
+   "pos": "名",
+   "en": "the great majority",
+   "vn": "đại đa số, phần lớn: 大多数用户 = phần lớn người dùng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  },
+  "经常": {
+   "w": "经常",
+   "p": "jīngcháng",
+   "hv": "kinh thường",
+   "pos": "副",
+   "en": "often; frequently",
+   "vn": "thường xuyên, hay: 经常要处理 = thường xuyên phải xử lý",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261222"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "刘晓洁",
+   "title": "用户和DeepSeek聊天要花钱了？",
+   "date": "2026-12-21",
+   "url": "https://www.yicai.com/news/103500267.html",
+   "accessed": "2026-12-22"
+  },
+  {
+   "role": "secondary",
+   "outlet": "南方都市报（搜狐转载）",
+   "author": "林文琪",
+   "title": "DeepSeek灰测计费？可查看Token用量和金额",
+   "date": "2026-11-27",
+   "url": "https://www.sohu.com/a/1107137535_161795",
+   "accessed": "2026-12-22"
+  },
+  {
+   "role": "secondary",
+   "outlet": "澎湃新闻",
+   "author": "雷晶（AIX财经，澎湃号·湃客）",
+   "title": "实测专业版豆包，68块值不值？",
+   "date": "2026-06-25",
+   "url": "https://www.thepaper.cn/newsDetail_forward_33445895",
+   "accessed": "2026-12-22"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261222",
+  "book": 4,
+  "no": 66,
+  "date": "2026-12-22",
+  "seq": 108,
+  "title": "和DeepSeek聊天要付费了吗？",
+  "py": "héDeepSeekliáotiānyàofùfèilema？",
+  "en": "Will chatting with DeepSeek cost money? Reports of a pay-as-you-go option in its web and mobile apps",
+  "vn": "Trò chuyện với DeepSeek sắp phải trả tiền? Tin đồn về tính năng trả tiền theo lượng dùng",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "21",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "消息",
+        "p": "xiāoxí",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "很",
+        "p": "hěn",
+        "k": "extra"
+       },
+       {
+        "w": "快",
+        "p": "kuài",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "网页",
+        "p": "wǎngyè",
+        "k": "core"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "App",
+        "k": "plain"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "推出",
+        "p": "tuīchū",
+        "k": "extra"
+       },
+       {
+        "w": "按",
+        "p": "àn",
+        "k": "extra"
+       },
+       {
+        "w": "量",
+        "p": "liàng",
+        "k": "core"
+       },
+       {
+        "w": "付费",
+        "p": "fùfèi",
+        "k": "core"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "功能",
+        "p": "gōngnéng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "意思",
+        "p": "yìsi",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "平常",
+        "p": "píngcháng",
+        "k": "extra"
+       },
+       {
+        "w": "聊天",
+        "p": "liáotiān",
+        "k": "extra"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "免费",
+        "p": "miǎnfèi",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "免费",
+        "p": "miǎnfèi",
+        "k": "extra"
+       },
+       {
+        "w": "额度",
+        "p": "édù",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "完",
+        "p": "wán",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "自己",
+        "p": "zìjǐ",
+        "k": "extra"
+       },
+       {
+        "w": "决定",
+        "p": "juédìng",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "打",
+        "p": "dǎ",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "付费",
+        "p": "fùfèi",
+        "k": "core"
+       },
+       {
+        "w": "功能",
+        "p": "gōngnéng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "价格",
+        "p": "jiàgé",
+        "k": "extra"
+       },
+       {
+        "w": "参考",
+        "p": "cānkǎo",
+        "k": "extra"
+       },
+       {
+        "w": "DeepSeek API",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "价格",
+        "p": "jiàgé",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "记者",
+        "p": "jìzhě",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "求证",
+        "p": "qiúzhèng",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "文章",
+        "p": "wénzhāng",
+        "k": "extra"
+       },
+       {
+        "w": "发",
+        "p": "fā",
+        "k": "extra"
+       },
+       {
+        "w": "出",
+        "p": "chū",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "时候",
+        "p": "shíhòu",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "收到",
+        "p": "shōudào",
+        "k": "extra"
+       },
+       {
+        "w": "回应",
+        "p": "huíyìng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "目前",
+        "p": "mùqián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "官方",
+        "p": "guānfāng",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "发布",
+        "p": "fābù",
+        "k": "extra"
+       },
+       {
+        "w": "付费",
+        "p": "fùfèi",
+        "k": "core"
+       },
+       {
+        "w": "公告",
+        "p": "gōnggào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "网页",
+        "p": "wǎngyè",
+        "k": "core"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "App",
+        "k": "plain"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "聊天",
+        "p": "liáotiān",
+        "k": "extra"
+       },
+       {
+        "w": "仍然",
+        "p": "réngrán",
+        "k": "core"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "花",
+        "p": "huā",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "不过",
+        "p": "búguò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "DeepSeek",
+        "k": "plain"
+       },
+       {
+        "w": "早",
+        "p": "zǎo",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "准备",
+        "p": "zhǔnbèi",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "11",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "27",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "发现",
+        "p": "fāxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "网页",
+        "p": "wǎngyè",
+        "k": "core"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "App",
+        "k": "plain"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "新",
+        "p": "xīn",
+        "k": "extra"
+       },
+       {
+        "w": "功能",
+        "p": "gōngnéng",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "轮",
+        "p": "lún",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "话",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "结束",
+        "p": "jiéshù",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "看",
+        "p": "kàn",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "这",
+        "p": "zhè",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "轮",
+        "p": "lún",
+        "k": "extra"
+       },
+       {
+        "w": "消耗",
+        "p": "xiāohào",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "多少",
+        "p": "duōshǎo",
+        "k": "extra"
+       },
+       {
+        "w": "额度",
+        "p": "édù",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "如果",
+        "p": "rúguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "收费",
+        "p": "shōufèi",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "多少",
+        "p": "duōshǎo",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "计算",
+        "p": "jìsuàn",
+        "k": "extra"
+       },
+       {
+        "w": "方法",
+        "p": "fāngfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "API",
+        "k": "plain"
+       },
+       {
+        "w": "一样",
+        "p": "yíyàng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "旁边",
+        "p": "pángbiān",
+        "k": "extra"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "写",
+        "p": "xiě",
+        "k": "extra"
+       },
+       {
+        "w": "着",
+        "p": "zhe",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "免费",
+        "p": "miǎnfèi",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "记者",
+        "p": "jìzhě",
+        "k": "extra"
+       },
+       {
+        "w": "试",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "下",
+        "p": "xià",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "发",
+        "p": "fā",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "句",
+        "p": "jù",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "Hi",
+        "k": "plain"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "页面",
+        "p": "yèmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "显示",
+        "p": "xiǎnshì",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "价格",
+        "p": "jiàgé",
+        "k": "extra"
+       },
+       {
+        "w": "只",
+        "p": "zhǐ",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "0",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "00018",
+        "k": "plain"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "平常",
+        "p": "píngcháng",
+        "k": "extra"
+       },
+       {
+        "w": "简单",
+        "p": "jiǎndān",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "话",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "大概",
+        "p": "dàgài",
+        "k": "extra"
+       },
+       {
+        "w": "0",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "01",
+        "k": "plain"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "0",
+        "k": "plain"
+       },
+       {
+        "w": ".",
+        "k": "punct"
+       },
+       {
+        "w": "03",
+        "k": "plain"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "中国",
+        "p": "Zhōngguó",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "向",
+        "p": "xiàng",
+        "k": "extra"
+       },
+       {
+        "w": "个人",
+        "p": "gèrén",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "收费",
+        "p": "shōufèi",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "新鲜",
+        "p": "xīnxiān",
+        "k": "extra"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "豆包",
+        "p": "Dòubāo",
+        "k": "name"
+       },
+       {
+        "w": "今年",
+        "p": "jīnnián",
+        "k": "extra"
+       },
+       {
+        "w": "6",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "24",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "推出",
+        "p": "tuīchū",
+        "k": "extra"
+       },
+       {
+        "w": "专业",
+        "p": "zhuānyè",
+        "k": "extra"
+       },
+       {
+        "w": "版",
+        "p": "bǎn",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "连续",
+        "p": "liánxù",
+        "k": "extra"
+       },
+       {
+        "w": "包",
+        "p": "bāo",
+        "k": "extra"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "68",
+        "k": "plain"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "200",
+        "k": "plain"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "500",
+        "k": "plain"
+       },
+       {
+        "w": "元",
+        "p": "yuán",
+        "k": "extra"
+       },
+       {
+        "w": "三",
+        "p": "sān",
+        "k": "extra"
+       },
+       {
+        "w": "档",
+        "p": "dàng",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "千问",
+        "p": "Qiānwèn",
+        "k": "name"
+       },
+       {
+        "w": "和",
+        "p": "hàn",
+        "k": "extra"
+       },
+       {
+        "w": "Kimi",
+        "k": "plain"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "付费",
+        "p": "fùfèi",
+        "k": "core"
+       },
+       {
+        "w": "会员",
+        "p": "huìyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "做法",
+        "p": "zuòfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "差不多",
+        "p": "chābùduō",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "基础",
+        "p": "jīchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "功能",
+        "p": "gōngnéng",
+        "k": "extra"
+       },
+       {
+        "w": "继续",
+        "p": "jìxù",
+        "k": "extra"
+       },
+       {
+        "w": "免费",
+        "p": "miǎnfèi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "高级",
+        "p": "gāojí",
+        "k": "extra"
+       },
+       {
+        "w": "功能",
+        "p": "gōngnéng",
+        "k": "extra"
+       },
+       {
+        "w": "或者",
+        "p": "huòzhě",
+        "k": "extra"
+       },
+       {
+        "w": "更",
+        "p": "gèng",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "额度",
+        "p": "édù",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "付费",
+        "p": "fùfèi",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "第一财经",
+        "p": "Dì-yī Cáijīng",
+        "k": "name"
+       },
+       {
+        "w": "认为",
+        "p": "rènwéi",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "大模型",
+        "p": "dàmóxíng",
+        "k": "extra"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "免费",
+        "p": "miǎnfèi",
+        "k": "extra"
+       },
+       {
+        "w": "午餐",
+        "p": "wǔcān",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "没",
+        "p": "méi",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "完全",
+        "p": "wánquán",
+        "k": "extra"
+       },
+       {
+        "w": "结束",
+        "p": "jiéshù",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "可是",
+        "p": "kěshì",
+        "k": "extra"
+       },
+       {
+        "w": "分",
+        "p": "fēn",
+        "k": "extra"
+       },
+       {
+        "w": "层",
+        "p": "céng",
+        "k": "extra"
+       },
+       {
+        "w": "付费",
+        "p": "fùfèi",
+        "k": "core"
+       },
+       {
+        "w": "已经",
+        "p": "yǐjīng",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "趋势",
+        "p": "qūshì",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "大多数",
+        "p": "dàduōshù",
+        "k": "core"
+       },
+       {
+        "w": "普通",
+        "p": "pǔtōng",
+        "k": "extra"
+       },
+       {
+        "w": "用户",
+        "p": "yònghù",
+        "k": "extra"
+       },
+       {
+        "w": "来",
+        "p": "lái",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "免费",
+        "p": "miǎnfèi",
+        "k": "extra"
+       },
+       {
+        "w": "版",
+        "p": "bǎn",
+        "k": "core"
+       },
+       {
+        "w": "还是",
+        "p": "háishì",
+        "k": "extra"
+       },
+       {
+        "w": "够",
+        "p": "gòu",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "如果",
+        "p": "rúguǒ",
+        "k": "extra"
+       },
+       {
+        "w": "经常",
+        "p": "jīngcháng",
+        "k": "core"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "处理",
+        "p": "chǔlǐ",
+        "k": "extra"
+       },
+       {
+        "w": "复杂",
+        "p": "fùzá",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "工作",
+        "p": "gōngzuò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "可能",
+        "p": "kěnéng",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "考虑",
+        "p": "kǎolǜ",
+        "k": "extra"
+       },
+       {
+        "w": "为",
+        "p": "wèi",
+        "k": "extra"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "花",
+        "p": "huā",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "说到",
+        "p": "shuōdào",
+        "k": "extra"
+       },
+       {
+        "w": "底",
+        "p": "dǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "每",
+        "p": "měi",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "话",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "消耗",
+        "p": "xiāohào",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "这些",
+        "p": "zhè xiē",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "成本",
+        "p": "chéngběn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 按 + tiêu chí + động từ — làm gì đó THEO… (按量付费)",
+    "b": [
+     "Cách dùng:",
+     "按 + danh từ chỉ tiêu chí (量, 月, 年, 次, 比例…) + động từ: tính/trả/thu theo tiêu chí đó. 按量付费 = trả tiền theo lượng dùng (pay-as-you-go), đối lại với 包月 = trả trọn gói theo tháng. Cùng khuôn: 按月付费 = trả theo tháng, 按次收费 = thu phí theo lần, 按年计算 = tính theo năm. Rất hay gặp trong bảng giá dịch vụ đám mây, API, phần mềm.",
+     "12月21日，有消息说，DeepSeek很快要在网页和App上推出按量付费的功能。",
+     "Shí'èr yuè èrshíyī rì, yǒu xiāoxi shuō, DeepSeek hěn kuài yào zài wǎngyè hé App shàng tuīchū àn liàng fùfèi de gōngnéng.",
+     "Ngày 21/12, có tin nói DeepSeek sắp ra mắt tính năng trả tiền theo lượng dùng trên bản web và trên App."
+    ]
+   },
+   {
+    "h": "II. 对A来说，… — đối với A thì…",
+    "b": [
+     "Cách dùng:",
+     "对 + người / nhóm / tổ chức + 来说 đặt ở đầu câu để nói nhận định sau đó đúng từ góc nhìn của ai. Dùng khi cùng một việc mà mỗi nhóm chịu tác động khác nhau: 对企业来说 = đối với doanh nghiệp; 对银行来说 = đối với ngân hàng. Ở đây bài tách hai nhóm người dùng: người dùng phổ thông và người dùng nặng.",
+     "对大多数普通用户来说，免费版还是够用；如果经常要处理复杂的工作，就可能要考虑为AI花钱了。",
+     "Duì dàduōshù pǔtōng yònghù lái shuō, miǎnfèi bǎn háishi gòu yòng; rúguǒ jīngcháng yào chǔlǐ fùzá de gōngzuò, jiù kěnéng yào kǎolǜ wèi AI huā qián le.",
+     "Đối với phần lớn người dùng phổ thông, bản miễn phí vẫn đủ dùng; còn nếu thường xuyên phải xử lý công việc phức tạp thì có lẽ phải tính đến chuyện bỏ tiền cho AI."
+    ]
+   },
+   {
+    "h": "III. 还没有…，可是…已经… — chưa… nhưng… đã…",
+    "b": [
+     "Cách dùng:",
+     "Đặt 还没有 (chưa) ở vế trước và 已经 (đã) ở vế sau để nói một việc chưa xong hẳn nhưng hướng đi đã rõ. Hay dùng khi viết về xu hướng thị trường: vế đầu thừa nhận hiện trạng, vế sau nêu điều đang thay đổi. 已经是趋势 = đã thành xu thế.",
+     "第一财经认为，大模型应用的“免费午餐”还没有完全结束，可是分层付费已经是趋势。",
+     "Dì-Yī Cáijīng rènwéi, dà móxíng yìngyòng de “miǎnfèi wǔcān” hái méiyǒu wánquán jiéshù, kěshì fēncéng fùfèi yǐjīng shì qūshì.",
+     "Yicai cho rằng “bữa trưa miễn phí” của các ứng dụng mô hình lớn chưa kết thúc hẳn, nhưng trả phí theo tầng đã là xu thế."
+    ]
+   }
+  ],
+  "vocab": [
+   "网页",
+   "量",
+   "付费",
+   "求证",
+   "仍然",
+   "版",
+   "档",
+   "趋势",
+   "大多数",
+   "经常"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "刘晓洁",
+    "title": "用户和DeepSeek聊天要花钱了？",
+    "date": "2026-12-21",
+    "url": "https://www.yicai.com/news/103500267.html",
+    "accessed": "2026-12-22"
+   },
+   {
+    "role": "secondary",
+    "outlet": "南方都市报（搜狐转载）",
+    "author": "林文琪",
+    "title": "DeepSeek灰测计费？可查看Token用量和金额",
+    "date": "2026-11-27",
+    "url": "https://www.sohu.com/a/1107137535_161795",
+    "accessed": "2026-12-22"
+   },
+   {
+    "role": "secondary",
+    "outlet": "澎湃新闻",
+    "author": "雷晶（AIX财经，澎湃号·湃客）",
+    "title": "实测专业版豆包，68块值不值？",
+    "date": "2026-06-25",
+    "url": "https://www.thepaper.cn/newsDetail_forward_33445895",
+    "accessed": "2026-12-22"
+   }
+  ]
+ }
+}

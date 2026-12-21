@@ -57,6 +57,7 @@ CHARS_EXT = """
 障:chướng 剥:bác 芽:nha 闪:thiểm 郭:quách
 援:viện 培:bồi 秘:bí
 置:trí 剩:thặng 官:quan 旬:tuần
+仍:nhưng 档:đáng 趋:xu
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
