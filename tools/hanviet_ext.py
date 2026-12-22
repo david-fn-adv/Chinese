@@ -58,6 +58,7 @@ CHARS_EXT = """
 援:viện 培:bồi 秘:bí
 置:trí 剩:thặng 官:quan 旬:tuần
 仍:nhưng 档:đáng 趋:xu
+召:triệu 械:giới 拖:tha 粮:lương 委:ủy 栅:sách 洁:khiết 鲁:lỗ 鼎:đỉnh 镁:mỹ 伽:già 彬:bân
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
