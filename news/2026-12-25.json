@@ -1,0 +1,2185 @@
+{
+ "date": "2026-12-25",
+ "id": "N-20261225",
+ "draft": {
+  "title": "广东：2028年底，规模以上工厂都要用上人工智能",
+  "vn": "Quảng Đông: đến cuối năm 2028, nhà máy trên quy mô nào cũng phải dùng AI",
+  "en": "Guangdong: AI in every sizable factory by end-2028",
+  "paras": [
+   "12月24日，广东省政府举行新闻发布会，介绍传统制造业怎么优化升级。副省长王胜说，全省规模以上工业企业，到2027年底要实现数字化转型全覆盖，到2028年底要实现人工智能应用全覆盖。两年以后，广东规模以上的工厂都要用上人工智能。",
+   "王胜说，传统产业不是落后产业，传统制造业也不等于低端制造。广东的传统制造业企业多，在里面工作的人也多，是新兴产业的“土壤”。比如具身智能需要的一些核心零部件能有突破，靠的就是广东在高端制造方面几十年的积累。",
+   "问题是，不少企业想转型，却找不到服务商，算不清楚改造要花多少钱，也接不上技术资源。广东省工业和信息化厅厅长曾进泽介绍，广东上线了“粤智赋”平台，上面有3000多个资源，还有一个做“翻译”的团队，帮企业把说不清楚的需求变成可以做的方案。对接活动办了200多次。政府的支持用“事后奖补”的办法：企业先做，做完以后再给钱。",
+   "下一步是给企业做“AI诊断”：先弄清楚企业需要什么，再找服务商，然后开始改造，最后检查、给奖补。2027年1月，试点先在5个镇街的350家重点企业开始；从2月起，在全省推开。广东还打算在2027年推动9000多家工业企业做技术改造。省发改委副主任吴世文说，广东还要加强算力网建设，让人工智能在电子信息、机械、家电、食品、纺织服装等行业都用得上。"
+  ],
+  "points": [
+   {
+    "h": "I. 到 + mốc thời gian + 要 + động từ — đến (lúc nào) phải (đạt được gì)",
+    "b": [
+     "Cách dùng:",
+     "Cách nêu mục tiêu có thời hạn trong văn bản chính sách và kế hoạch kinh doanh: 到 + thời điểm (年底 = cuối năm, 月底 = cuối tháng) + 要 + động từ. Hay đi với 实现 (thực hiện được, đạt được): 到年底要实现销售额增长20%。Có thể nối hai mốc liên tiếp bằng hai vế song song như trong câu dưới.",
+     "副省长王胜说，全省规模以上工业企业，到2027年底要实现数字化转型全覆盖，到2028年底要实现人工智能应用全覆盖。",
+     "Fù shěngzhǎng Wáng Shèng shuō, quán shěng guīmó yǐshàng gōngyè qǐyè, dào èr líng èr qī nián dǐ yào shíxiàn shùzìhuà zhuǎnxíng quán fùgài, dào èr líng èr bā nián dǐ yào shíxiàn réngōng zhìnéng yìngyòng quán fùgài.",
+     "Phó tỉnh trưởng Vương Thắng nói: doanh nghiệp công nghiệp trên quy mô của toàn tỉnh đến cuối năm 2027 phải chuyển đổi số 100%, đến cuối năm 2028 phải ứng dụng trí tuệ nhân tạo 100%."
+    ]
+   },
+   {
+    "h": "II. A不是B，C也不等于D — A không phải là B, C cũng không đồng nghĩa với D",
+    "b": [
+     "Cách dùng:",
+     "不等于 = “không bằng, không đồng nghĩa với”, dùng để bác một cách hiểu sai: 便宜不等于不好 (rẻ không có nghĩa là kém). Đặt sau một vế 不是 và thêm 也 thì thành hai lời bác song song, nghe rất dứt khoát — kiểu câu hay gặp trong phát biểu của lãnh đạo.",
+     "王胜说，传统产业不是落后产业，传统制造业也不等于低端制造。",
+     "Wáng Shèng shuō, chuántǒng chǎnyè bú shì luòhòu chǎnyè, chuántǒng zhìzàoyè yě bù děngyú dīduān zhìzào.",
+     "Ông Vương Thắng nói: ngành truyền thống không phải là ngành lạc hậu, chế tạo truyền thống cũng không đồng nghĩa với chế tạo cấp thấp."
+    ]
+   },
+   {
+    "h": "III. …靠的就是… — (làm được điều đó) chính là nhờ…",
+    "b": [
+     "Cách dùng:",
+     "靠 = dựa vào, nhờ vào. 靠的 biến cả cụm thành danh từ (“cái mà nó dựa vào”), 就是 nhấn mạnh: kết quả + ，靠的就是 + nguyên nhân/nguồn lực. Dùng khi muốn chỉ ra điều thật sự làm nên kết quả: 这家公司能活下来，靠的就是老客户。",
+     "比如具身智能需要的一些核心零部件能有突破，靠的就是广东在高端制造方面几十年的积累。",
+     "Bǐrú jùshēn zhìnéng xūyào de yìxiē héxīn língbùjiàn néng yǒu tūpò, kào de jiù shì Guǎngdōng zài gāoduān zhìzào fāngmiàn jǐ shí nián de jīlěi.",
+     "Chẳng hạn, một số linh kiện cốt lõi mà trí tuệ nhân tạo hiện thân cần đến đã có đột phá, chính là nhờ tích luỹ mấy chục năm của Quảng Đông trong mảng chế tạo cao cấp."
+    ]
+   }
+  ]
+ },
+ "names": {
+  "王胜": {
+   "w": "王胜",
+   "p": "Wáng Shèng",
+   "hv": "Vương Thắng",
+   "note": "Phó tỉnh trưởng tỉnh Quảng Đông, người giới thiệu văn bản tại họp báo ngày 24/12/2026"
+  },
+  "曾进泽": {
+   "w": "曾进泽",
+   "p": "Zēng Jìnzé",
+   "hv": "Tăng Tiến Trạch",
+   "note": "Giám đốc Sở Công nghiệp và Tin học hoá tỉnh Quảng Đông"
+  },
+  "吴世文": {
+   "w": "吴世文",
+   "p": "Wú Shìwén",
+   "hv": "Ngô Thế Văn",
+   "note": "Phó chủ nhiệm Uỷ ban Phát triển và Cải cách tỉnh Quảng Đông"
+  },
+  "广东省工业和信息化厅": {
+   "w": "广东省工业和信息化厅",
+   "p": "Guǎngdōng Shěng Gōngyè hé Xìnxīhuà Tīng",
+   "hv": "Quảng Đông Tỉnh Công Nghiệp Hoà Tín Tức Hoá Sảnh",
+   "note": "Sở Công nghiệp và Tin học hoá tỉnh Quảng Đông (gọi tắt 省工信厅)"
+  },
+  "粤智赋": {
+   "w": "粤智赋",
+   "p": "Yuèzhìfù",
+   "hv": "Việt Trí Phú",
+   "note": "nền tảng của tỉnh Quảng Đông nối doanh nghiệp chế tạo với nhà cung cấp dịch vụ, tài nguyên AI (粤 = Quảng Đông, 智 = trí tuệ, 赋 = 赋能, trao năng lực)"
+  }
+ },
+ "dict": {
+  "升级": {
+   "w": "升级",
+   "p": "shēngjí",
+   "hv": "thăng cấp",
+   "pos": "动",
+   "en": "to upgrade",
+   "vn": "nâng cấp: 优化升级 = tối ưu hoá và nâng cấp; 产业升级 = nâng cấp ngành",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "副": {
+   "w": "副",
+   "p": "fù",
+   "hv": "phó",
+   "pos": "形",
+   "en": "deputy; vice-",
+   "vn": "phó (đứng trước chức danh): 副省长 = phó tỉnh trưởng; 副主任 = phó chủ nhiệm; 副总裁 = phó tổng giám đốc",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "省长": {
+   "w": "省长",
+   "p": "shěngzhǎng",
+   "hv": "tỉnh trưởng",
+   "pos": "名",
+   "en": "provincial governor",
+   "vn": "tỉnh trưởng (người đứng đầu chính quyền tỉnh, tương đương chủ tịch UBND tỉnh): 副省长 = phó tỉnh trưởng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "覆盖": {
+   "w": "覆盖",
+   "p": "fùgài",
+   "hv": "phúc cái",
+   "pos": "动",
+   "en": "to cover; coverage",
+   "vn": "phủ, bao phủ: 全覆盖 = phủ kín, phủ 100%; 覆盖全国 = phủ khắp cả nước",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "低端": {
+   "w": "低端",
+   "p": "dīduān",
+   "hv": "đê đoan",
+   "pos": "形",
+   "en": "low-end",
+   "vn": "cấp thấp, phân khúc thấp; trái nghĩa 高端: 低端制造 = chế tạo cấp thấp",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "新兴": {
+   "w": "新兴",
+   "p": "xīnxīng",
+   "hv": "tân hưng",
+   "pos": "形",
+   "en": "emerging",
+   "vn": "mới nổi: 新兴产业 = ngành mới nổi; 新兴市场 = thị trường mới nổi",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "土壤": {
+   "w": "土壤",
+   "p": "tǔrǎng",
+   "hv": "thổ nhưỡng",
+   "pos": "名",
+   "en": "soil",
+   "vn": "đất, thổ nhưỡng; nghĩa bóng: mảnh đất nuôi dưỡng, nền tảng để cái mới mọc lên",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "具身智能": {
+   "w": "具身智能",
+   "p": "jùshēn zhìnéng",
+   "hv": "cụ thân trí năng",
+   "pos": "名",
+   "en": "embodied AI",
+   "vn": "trí tuệ nhân tạo hiện thân (AI có thân thể vật lý, ví dụ robot hình người)",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "积累": {
+   "w": "积累",
+   "p": "jīlěi",
+   "hv": "tích lũy",
+   "pos": "动/名",
+   "en": "to accumulate; accumulation",
+   "vn": "tích luỹ: 几十年的积累 = tích luỹ mấy chục năm; 积累经验 = tích luỹ kinh nghiệm",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "改造": {
+   "w": "改造",
+   "p": "gǎizào",
+   "hv": "cải tạo",
+   "pos": "动/名",
+   "en": "to retrofit; to transform",
+   "vn": "cải tạo, nâng cấp cái đang có: 技术改造 (gọi tắt 技改) = cải tạo kỹ thuật, đổi mới dây chuyền",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "厅长": {
+   "w": "厅长",
+   "p": "tīngzhǎng",
+   "hv": "thính trưởng",
+   "pos": "名",
+   "en": "head of a provincial department",
+   "vn": "giám đốc sở (厅 = sở, cơ quan cấp tỉnh): 工信厅厅长 = giám đốc Sở Công nghiệp và Tin học hoá",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "奖补": {
+   "w": "奖补",
+   "p": "jiǎngbǔ",
+   "hv": "tưởng bổ",
+   "pos": "名/动",
+   "en": "reward and subsidy",
+   "vn": "thưởng và trợ cấp (奖励 + 补贴): 事后奖补 = làm xong, nghiệm thu rồi mới thưởng và trợ cấp",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "诊断": {
+   "w": "诊断",
+   "p": "zhěnduàn",
+   "hv": "chẩn đoán",
+   "pos": "动/名",
+   "en": "to diagnose; diagnosis",
+   "vn": "chẩn đoán: AI诊断 = “khám” xem doanh nghiệp cần và dùng được AI ở đâu; 需求诊断 = chẩn đoán nhu cầu",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "网": {
+   "w": "网",
+   "p": "wǎng",
+   "hv": "võng",
+   "pos": "名",
+   "en": "net; network",
+   "vn": "mạng, lưới: 算力网 = mạng lưới sức tính toán; 上网 = lên mạng",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  },
+  "建设": {
+   "w": "建设",
+   "p": "jiànshè",
+   "hv": "kiến thiết",
+   "pos": "动/名",
+   "en": "to build; construction",
+   "vn": "xây dựng (hạ tầng, hệ thống, thể chế): 加强建设 = tăng cường xây dựng; 算力网建设 = xây dựng mạng sức tính toán",
+   "kind": "core",
+   "no": "",
+   "ls": [
+    "N-20261225"
+   ]
+  }
+ },
+ "src": [
+  {
+   "role": "primary",
+   "outlet": "第一财经",
+   "author": "宋婕",
+   "title": "2028年规上工业企业AI应用全覆盖，制造业大省转型提速",
+   "date": "2026-12-24",
+   "url": "https://www.yicai.com/news/103506039.html",
+   "accessed": "2026-12-25"
+  },
+  {
+   "role": "secondary",
+   "outlet": "澎湃新闻·澎湃号·政务（广东市场监管）",
+   "author": "广东省人民政府新闻办公室",
+   "title": "《关于加快推进传统制造业优化升级的意见》新闻发布会实录来了！",
+   "date": "2026-12-24",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34780157",
+   "accessed": "2026-12-25"
+  },
+  {
+   "role": "secondary",
+   "outlet": "21世纪经济报道（21经济网）",
+   "author": "21世纪经济报道",
+   "title": "广东：到2028年底规上工业企业实现AI应用全覆盖",
+   "date": "2026-12-24",
+   "url": "https://www.21jingji.com/article/20261224/herald/b6cba4fc54287910f9251bf9ee16019f.html",
+   "accessed": "2026-12-25"
+  }
+ ],
+ "lesson": {
+  "id": "N-20261225",
+  "book": 4,
+  "no": 69,
+  "date": "2026-12-25",
+  "seq": 111,
+  "title": "广东：2028年底，规模以上工厂都要用上人工智能",
+  "py": "guǎngdōng：2028niándǐ，guīmóyǐshànggōngchǎngdōuyàoyòngshàngréngōngzhìnéng",
+  "en": "Guangdong: AI in every sizable factory by end-2028",
+  "vn": "Quảng Đông: đến cuối năm 2028, nhà máy trên quy mô nào cũng phải dùng AI",
+  "texts": [
+   {
+    "zh": "新闻",
+    "vn": "TIN TỨC",
+    "kind": "essay",
+    "blocks": [
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "12",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "24",
+        "k": "plain"
+       },
+       {
+        "w": "日",
+        "p": "rì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "广东",
+        "p": "Guǎngdōng",
+        "k": "name"
+       },
+       {
+        "w": "省",
+        "p": "shěng",
+        "k": "extra"
+       },
+       {
+        "w": "政府",
+        "p": "zhèngfǔ",
+        "k": "extra"
+       },
+       {
+        "w": "举行",
+        "p": "jǔxíng",
+        "k": "extra"
+       },
+       {
+        "w": "新闻",
+        "p": "xīnwén",
+        "k": "extra"
+       },
+       {
+        "w": "发布会",
+        "p": "fābùhuì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "介绍",
+        "p": "jièshào",
+        "k": "extra"
+       },
+       {
+        "w": "传统",
+        "p": "chuántǒng",
+        "k": "extra"
+       },
+       {
+        "w": "制造业",
+        "p": "zhìzàoyè",
+        "k": "extra"
+       },
+       {
+        "w": "怎么",
+        "p": "zěnme",
+        "k": "extra"
+       },
+       {
+        "w": "优化",
+        "p": "yōuhuà",
+        "k": "extra"
+       },
+       {
+        "w": "升级",
+        "p": "shēngjí",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "副",
+        "p": "fù",
+        "k": "core"
+       },
+       {
+        "w": "省长",
+        "p": "shěngzhǎng",
+        "k": "core"
+       },
+       {
+        "w": "王胜",
+        "p": "Wáng Shèng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "省",
+        "p": "shěng",
+        "k": "extra"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "以上",
+        "p": "yǐshàng",
+        "k": "extra"
+       },
+       {
+        "w": "工",
+        "p": "gōng",
+        "k": "extra"
+       },
+       {
+        "w": "业",
+        "p": "yè",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "2027",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "底",
+        "p": "dǐ",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "实现",
+        "p": "shíxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "数字",
+        "p": "shùzì",
+        "k": "extra"
+       },
+       {
+        "w": "化",
+        "p": "huà",
+        "k": "extra"
+       },
+       {
+        "w": "转",
+        "p": "zhuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "型",
+        "p": "xíng",
+        "k": "extra"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "覆盖",
+        "p": "fùgài",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "2028",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "底",
+        "p": "dǐ",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "实现",
+        "p": "shíxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "应用",
+        "p": "yìngyòng",
+        "k": "extra"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "覆盖",
+        "p": "fùgài",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "两",
+        "p": "liǎng",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "广东",
+        "p": "Guǎngdōng",
+        "k": "name"
+       },
+       {
+        "w": "规模",
+        "p": "guīmó",
+        "k": "extra"
+       },
+       {
+        "w": "以上",
+        "p": "yǐshàng",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "工厂",
+        "p": "gōngchǎng",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "王胜",
+        "p": "Wáng Shèng",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "传统",
+        "p": "chuántǒng",
+        "k": "extra"
+       },
+       {
+        "w": "产业",
+        "p": "chǎnyè",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "落后",
+        "p": "luòhòu",
+        "k": "extra"
+       },
+       {
+        "w": "产业",
+        "p": "chǎnyè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "传统",
+        "p": "chuántǒng",
+        "k": "extra"
+       },
+       {
+        "w": "制造业",
+        "p": "zhìzàoyè",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "等于",
+        "p": "děngyú",
+        "k": "extra"
+       },
+       {
+        "w": "低端",
+        "p": "dīduān",
+        "k": "core"
+       },
+       {
+        "w": "制造",
+        "p": "zhìzào",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "广东",
+        "p": "Guǎngdōng",
+        "k": "name"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "传统",
+        "p": "chuántǒng",
+        "k": "extra"
+       },
+       {
+        "w": "制造业",
+        "p": "zhìzàoyè",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "里面",
+        "p": "lǐmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "工作",
+        "p": "gōngzuò",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "人",
+        "p": "rén",
+        "k": "extra"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "新兴",
+        "p": "xīnxīng",
+        "k": "core"
+       },
+       {
+        "w": "产业",
+        "p": "chǎnyè",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "土壤",
+        "p": "tǔrǎng",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "比",
+        "p": "bǐ",
+        "k": "extra"
+       },
+       {
+        "w": "如",
+        "p": "rú",
+        "k": "extra"
+       },
+       {
+        "w": "具身智能",
+        "p": "jùshēn zhìnéng",
+        "k": "core"
+       },
+       {
+        "w": "需要",
+        "p": "xūyào",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "一些",
+        "p": "yìxiē",
+        "k": "extra"
+       },
+       {
+        "w": "核心",
+        "p": "héxīn",
+        "k": "extra"
+       },
+       {
+        "w": "零部件",
+        "p": "língbùjiàn",
+        "k": "extra"
+       },
+       {
+        "w": "能",
+        "p": "néng",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "突破",
+        "p": "tūpò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "靠",
+        "p": "kào",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "就",
+        "p": "jiù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "广东",
+        "p": "Guǎngdōng",
+        "k": "name"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "高端",
+        "p": "gāoduān",
+        "k": "extra"
+       },
+       {
+        "w": "制造",
+        "p": "zhìzào",
+        "k": "extra"
+       },
+       {
+        "w": "方面",
+        "p": "fāngmiàn",
+        "k": "extra"
+       },
+       {
+        "w": "几",
+        "p": "jǐ",
+        "k": "extra"
+       },
+       {
+        "w": "十",
+        "p": "shí",
+        "k": "extra"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "积累",
+        "p": "jīlěi",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "问题",
+        "p": "wèntí",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "少",
+        "p": "shǎo",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "想",
+        "p": "xiǎng",
+        "k": "extra"
+       },
+       {
+        "w": "转",
+        "p": "zhuǎn",
+        "k": "extra"
+       },
+       {
+        "w": "型",
+        "p": "xíng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "却",
+        "p": "què",
+        "k": "extra"
+       },
+       {
+        "w": "找",
+        "p": "zhǎo",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "到",
+        "p": "dào",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "商",
+        "p": "shāng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "算",
+        "p": "suàn",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "改造",
+        "p": "gǎizào",
+        "k": "core"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "花",
+        "p": "huā",
+        "k": "extra"
+       },
+       {
+        "w": "多少",
+        "p": "duōshǎo",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "也",
+        "p": "yě",
+        "k": "extra"
+       },
+       {
+        "w": "接",
+        "p": "jiē",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "资源",
+        "p": "zīyuán",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "广东省工业和信息化厅",
+        "p": "Guǎngdōng Shěng Gōngyè hé Xìnxīhuà Tīng",
+        "k": "name"
+       },
+       {
+        "w": "厅长",
+        "p": "tīngzhǎng",
+        "k": "core"
+       },
+       {
+        "w": "曾进泽",
+        "p": "Zēng Jìnzé",
+        "k": "name"
+       },
+       {
+        "w": "介绍",
+        "p": "jièshào",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "广东",
+        "p": "Guǎngdōng",
+        "k": "name"
+       },
+       {
+        "w": "上线",
+        "p": "shàngxiàn",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "粤智赋",
+        "p": "Yuèzhìfù",
+        "k": "name"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "平台",
+        "p": "píngtái",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "面",
+        "p": "miàn",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "3000",
+        "k": "plain"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "资源",
+        "p": "zīyuán",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "有",
+        "p": "yǒu",
+        "k": "extra"
+       },
+       {
+        "w": "一",
+        "p": "yī",
+        "k": "extra"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "翻译",
+        "p": "fānyì",
+        "k": "extra"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "团队",
+        "p": "tuánduì",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "帮",
+        "p": "bāng",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "把",
+        "p": "bǎ",
+        "k": "extra"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "不",
+        "p": "bù",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "需求",
+        "p": "xūqiú",
+        "k": "extra"
+       },
+       {
+        "w": "变成",
+        "p": "biànchéng",
+        "k": "extra"
+       },
+       {
+        "w": "可以",
+        "p": "kěyǐ",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "方案",
+        "p": "fāng'àn",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "对",
+        "p": "duì",
+        "k": "extra"
+       },
+       {
+        "w": "接",
+        "p": "jiē",
+        "k": "extra"
+       },
+       {
+        "w": "活动",
+        "p": "huódòng",
+        "k": "extra"
+       },
+       {
+        "w": "办",
+        "p": "bàn",
+        "k": "extra"
+       },
+       {
+        "w": "了",
+        "p": "le",
+        "k": "extra"
+       },
+       {
+        "w": "200",
+        "k": "plain"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "次",
+        "p": "cì",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "政府",
+        "p": "zhèngfǔ",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "支持",
+        "p": "zhīchí",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "事",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "后",
+        "p": "hòu",
+        "k": "extra"
+       },
+       {
+        "w": "奖补",
+        "p": "jiǎngbǔ",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "办法",
+        "p": "bànfǎ",
+        "k": "extra"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "完",
+        "p": "wán",
+        "k": "extra"
+       },
+       {
+        "w": "以后",
+        "p": "yǐhòu",
+        "k": "extra"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "钱",
+        "p": "qián",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     },
+     {
+      "type": "para",
+      "tk": [
+       {
+        "w": "下一步",
+        "p": "xià yí bù",
+        "k": "extra"
+       },
+       {
+        "w": "是",
+        "p": "shì",
+        "k": "extra"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "“",
+        "k": "punct"
+       },
+       {
+        "w": "AI",
+        "k": "plain"
+       },
+       {
+        "w": "诊断",
+        "p": "zhěnduàn",
+        "k": "core"
+       },
+       {
+        "w": "”",
+        "k": "punct"
+       },
+       {
+        "w": "：",
+        "k": "punct"
+       },
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "弄",
+        "p": "nòng",
+        "k": "extra"
+       },
+       {
+        "w": "清楚",
+        "p": "qīngchǔ",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "需要",
+        "p": "xūyào",
+        "k": "extra"
+       },
+       {
+        "w": "什么",
+        "p": "shénme",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "再",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "找",
+        "p": "zhǎo",
+        "k": "extra"
+       },
+       {
+        "w": "服务",
+        "p": "fúwù",
+        "k": "extra"
+       },
+       {
+        "w": "商",
+        "p": "shāng",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "然后",
+        "p": "ránhòu",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "改造",
+        "p": "gǎizào",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "最后",
+        "p": "zuìhòu",
+        "k": "extra"
+       },
+       {
+        "w": "检查",
+        "p": "jiǎnchá",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "给",
+        "p": "gěi",
+        "k": "extra"
+       },
+       {
+        "w": "奖补",
+        "p": "jiǎngbǔ",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "2027",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "1",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "试点",
+        "p": "shìdiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "先",
+        "p": "xiān",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "5",
+        "k": "plain"
+       },
+       {
+        "w": "个",
+        "p": "ge",
+        "k": "extra"
+       },
+       {
+        "w": "镇",
+        "p": "zhèn",
+        "k": "extra"
+       },
+       {
+        "w": "街",
+        "p": "jiē",
+        "k": "extra"
+       },
+       {
+        "w": "的",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "350",
+        "k": "plain"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "重点",
+        "p": "zhòngdiǎn",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "开始",
+        "p": "kāishǐ",
+        "k": "extra"
+       },
+       {
+        "w": "；",
+        "k": "punct"
+       },
+       {
+        "w": "从",
+        "p": "cóng",
+        "k": "extra"
+       },
+       {
+        "w": "2",
+        "k": "plain"
+       },
+       {
+        "w": "月",
+        "p": "yuè",
+        "k": "extra"
+       },
+       {
+        "w": "起",
+        "p": "qǐ",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "全",
+        "p": "quán",
+        "k": "extra"
+       },
+       {
+        "w": "省",
+        "p": "shěng",
+        "k": "extra"
+       },
+       {
+        "w": "推",
+        "p": "tuī",
+        "k": "extra"
+       },
+       {
+        "w": "开",
+        "p": "kāi",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "广东",
+        "p": "Guǎngdōng",
+        "k": "name"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "打算",
+        "p": "dǎsuàn",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "2027",
+        "k": "plain"
+       },
+       {
+        "w": "年",
+        "p": "nián",
+        "k": "extra"
+       },
+       {
+        "w": "推动",
+        "p": "tuīdòng",
+        "k": "extra"
+       },
+       {
+        "w": "9000",
+        "k": "plain"
+       },
+       {
+        "w": "多",
+        "p": "duō",
+        "k": "extra"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "工",
+        "p": "gōng",
+        "k": "extra"
+       },
+       {
+        "w": "业",
+        "p": "yè",
+        "k": "extra"
+       },
+       {
+        "w": "企业",
+        "p": "qìyè",
+        "k": "extra"
+       },
+       {
+        "w": "做",
+        "p": "zuò",
+        "k": "extra"
+       },
+       {
+        "w": "技术",
+        "p": "jìshù",
+        "k": "extra"
+       },
+       {
+        "w": "改造",
+        "p": "gǎizào",
+        "k": "core"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       },
+       {
+        "w": "省",
+        "p": "shěng",
+        "k": "extra"
+       },
+       {
+        "w": "发改委",
+        "p": "Fāgǎiwěi",
+        "k": "name"
+       },
+       {
+        "w": "副",
+        "p": "fù",
+        "k": "core"
+       },
+       {
+        "w": "主任",
+        "p": "Zhǔrèn",
+        "k": "name"
+       },
+       {
+        "w": "吴世文",
+        "p": "Wú Shìwén",
+        "k": "name"
+       },
+       {
+        "w": "说",
+        "p": "shuō",
+        "k": "extra"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "广东",
+        "p": "Guǎngdōng",
+        "k": "name"
+       },
+       {
+        "w": "还",
+        "p": "hái",
+        "k": "extra"
+       },
+       {
+        "w": "要",
+        "p": "yào",
+        "k": "extra"
+       },
+       {
+        "w": "加",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "强",
+        "p": "qiáng",
+        "k": "extra"
+       },
+       {
+        "w": "算力",
+        "p": "suànlì",
+        "k": "extra"
+       },
+       {
+        "w": "网",
+        "p": "wǎng",
+        "k": "core"
+       },
+       {
+        "w": "建设",
+        "p": "jiànshè",
+        "k": "core"
+       },
+       {
+        "w": "，",
+        "k": "punct"
+       },
+       {
+        "w": "让",
+        "p": "ràng",
+        "k": "extra"
+       },
+       {
+        "w": "人工智能",
+        "p": "réngōng zhìnéng",
+        "k": "extra"
+       },
+       {
+        "w": "在",
+        "p": "zài",
+        "k": "extra"
+       },
+       {
+        "w": "电子",
+        "p": "diànzǐ",
+        "k": "extra"
+       },
+       {
+        "w": "信息",
+        "p": "xìnxī",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "机械",
+        "p": "jīxiè",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "家",
+        "p": "jiā",
+        "k": "extra"
+       },
+       {
+        "w": "电",
+        "p": "diàn",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "食品",
+        "p": "shípǐn",
+        "k": "extra"
+       },
+       {
+        "w": "、",
+        "k": "punct"
+       },
+       {
+        "w": "纺织",
+        "p": "fǎngzhī",
+        "k": "extra"
+       },
+       {
+        "w": "服装",
+        "p": "fúzhuāng",
+        "k": "extra"
+       },
+       {
+        "w": "等",
+        "p": "děng",
+        "k": "extra"
+       },
+       {
+        "w": "行业",
+        "p": "hángyè",
+        "k": "extra"
+       },
+       {
+        "w": "都",
+        "p": "dōu",
+        "k": "extra"
+       },
+       {
+        "w": "用",
+        "p": "yòng",
+        "k": "extra"
+       },
+       {
+        "w": "得",
+        "p": "de",
+        "k": "extra"
+       },
+       {
+        "w": "上",
+        "p": "shàng",
+        "k": "extra"
+       },
+       {
+        "w": "。",
+        "k": "punct"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "grammar": [
+   {
+    "h": "I. 到 + mốc thời gian + 要 + động từ — đến (lúc nào) phải (đạt được gì)",
+    "b": [
+     "Cách dùng:",
+     "Cách nêu mục tiêu có thời hạn trong văn bản chính sách và kế hoạch kinh doanh: 到 + thời điểm (年底 = cuối năm, 月底 = cuối tháng) + 要 + động từ. Hay đi với 实现 (thực hiện được, đạt được): 到年底要实现销售额增长20%。Có thể nối hai mốc liên tiếp bằng hai vế song song như trong câu dưới.",
+     "副省长王胜说，全省规模以上工业企业，到2027年底要实现数字化转型全覆盖，到2028年底要实现人工智能应用全覆盖。",
+     "Fù shěngzhǎng Wáng Shèng shuō, quán shěng guīmó yǐshàng gōngyè qǐyè, dào èr líng èr qī nián dǐ yào shíxiàn shùzìhuà zhuǎnxíng quán fùgài, dào èr líng èr bā nián dǐ yào shíxiàn réngōng zhìnéng yìngyòng quán fùgài.",
+     "Phó tỉnh trưởng Vương Thắng nói: doanh nghiệp công nghiệp trên quy mô của toàn tỉnh đến cuối năm 2027 phải chuyển đổi số 100%, đến cuối năm 2028 phải ứng dụng trí tuệ nhân tạo 100%."
+    ]
+   },
+   {
+    "h": "II. A不是B，C也不等于D — A không phải là B, C cũng không đồng nghĩa với D",
+    "b": [
+     "Cách dùng:",
+     "不等于 = “không bằng, không đồng nghĩa với”, dùng để bác một cách hiểu sai: 便宜不等于不好 (rẻ không có nghĩa là kém). Đặt sau một vế 不是 và thêm 也 thì thành hai lời bác song song, nghe rất dứt khoát — kiểu câu hay gặp trong phát biểu của lãnh đạo.",
+     "王胜说，传统产业不是落后产业，传统制造业也不等于低端制造。",
+     "Wáng Shèng shuō, chuántǒng chǎnyè bú shì luòhòu chǎnyè, chuántǒng zhìzàoyè yě bù děngyú dīduān zhìzào.",
+     "Ông Vương Thắng nói: ngành truyền thống không phải là ngành lạc hậu, chế tạo truyền thống cũng không đồng nghĩa với chế tạo cấp thấp."
+    ]
+   },
+   {
+    "h": "III. …靠的就是… — (làm được điều đó) chính là nhờ…",
+    "b": [
+     "Cách dùng:",
+     "靠 = dựa vào, nhờ vào. 靠的 biến cả cụm thành danh từ (“cái mà nó dựa vào”), 就是 nhấn mạnh: kết quả + ，靠的就是 + nguyên nhân/nguồn lực. Dùng khi muốn chỉ ra điều thật sự làm nên kết quả: 这家公司能活下来，靠的就是老客户。",
+     "比如具身智能需要的一些核心零部件能有突破，靠的就是广东在高端制造方面几十年的积累。",
+     "Bǐrú jùshēn zhìnéng xūyào de yìxiē héxīn língbùjiàn néng yǒu tūpò, kào de jiù shì Guǎngdōng zài gāoduān zhìzào fāngmiàn jǐ shí nián de jīlěi.",
+     "Chẳng hạn, một số linh kiện cốt lõi mà trí tuệ nhân tạo hiện thân cần đến đã có đột phá, chính là nhờ tích luỹ mấy chục năm của Quảng Đông trong mảng chế tạo cao cấp."
+    ]
+   }
+  ],
+  "vocab": [
+   "升级",
+   "副",
+   "省长",
+   "覆盖",
+   "低端",
+   "新兴",
+   "土壤",
+   "具身智能",
+   "积累",
+   "改造",
+   "厅长",
+   "奖补",
+   "诊断",
+   "网",
+   "建设"
+  ],
+  "src": [
+   {
+    "role": "primary",
+    "outlet": "第一财经",
+    "author": "宋婕",
+    "title": "2028年规上工业企业AI应用全覆盖，制造业大省转型提速",
+    "date": "2026-12-24",
+    "url": "https://www.yicai.com/news/103506039.html",
+    "accessed": "2026-12-25"
+   },
+   {
+    "role": "secondary",
+    "outlet": "澎湃新闻·澎湃号·政务（广东市场监管）",
+    "author": "广东省人民政府新闻办公室",
+    "title": "《关于加快推进传统制造业优化升级的意见》新闻发布会实录来了！",
+    "date": "2026-12-24",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34780157",
+    "accessed": "2026-12-25"
+   },
+   {
+    "role": "secondary",
+    "outlet": "21世纪经济报道（21经济网）",
+    "author": "21世纪经济报道",
+    "title": "广东：到2028年底规上工业企业实现AI应用全覆盖",
+    "date": "2026-12-24",
+    "url": "https://www.21jingji.com/article/20261224/herald/b6cba4fc54287910f9251bf9ee16019f.html",
+    "accessed": "2026-12-25"
+   }
+  ]
+ }
+}

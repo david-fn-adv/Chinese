@@ -60,6 +60,7 @@ CHARS_EXT = """
 仍:nhưng 档:đáng 趋:xu
 召:triệu 械:giới 拖:tha 粮:lương 委:ủy 栅:sách 洁:khiết 鲁:lỗ 鼎:đỉnh 镁:mỹ 伽:già 彬:bân
 杭:hàng 薛:tiết 洪:hồng
+壤:nhưỡng
 """
 
 # Từ ghép có âm khác cách ghép từng chữ
@@ -83,6 +84,9 @@ WORD_EXT = {
     '创办': 'sáng biện',        # 办 (辦) đọc "biện" như 办法 biện pháp
     '部长': 'bộ trưởng',        # 長 = người đứng đầu, đọc "trưởng"
     '秘书长': 'bí thư trưởng',  # 長 = người đứng đầu, đọc "trưởng"
+    '省长': 'tỉnh trưởng',      # 長 = người đứng đầu, đọc "trưởng"
+    '厅长': 'thính trưởng',     # 長 = người đứng đầu, đọc "trưởng"
+    '诊断': 'chẩn đoán',        # 断 trong 诊断 đọc "đoán" (phán đoán), không phải "đoạn"
     '母行': 'mẫu hàng',         # 行 = ngân hàng, đọc "hàng"
     '村镇银行': 'thôn trấn ngân hàng', # 行 = ngân hàng, đọc "hàng"
     '用处': 'dụng xứ',          # 处 = chỗ, chốn, đọc "xứ"          # 与 trong 参与 đọc "dự" (thanh 4), không phải "dữ"
