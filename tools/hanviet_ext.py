@@ -61,6 +61,7 @@ CHARS_EXT = """
 召:triệu 械:giới 拖:tha 粮:lương 委:ủy 栅:sách 洁:khiết 鲁:lỗ 鼎:đỉnh 镁:mỹ 伽:già 彬:bân
 杭:hàng 薛:tiết 洪:hồng
 壤:nhưỡng
+与:dữ
 """
 
 # Từ ghép có âm khác cách ghép từng chữ

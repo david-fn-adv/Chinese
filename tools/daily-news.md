@@ -55,7 +55,7 @@ Nguồn đã thử, đọc được toàn văn kèm ngày đăng:
 | 澎湃新闻 `thepaper.cn` | tin nhanh doanh nghiệp | dùng để **đối chiếu** |
 | 南方都市报 (bản đăng lại trên `sohu.com`) | doanh nghiệp · công nghệ | dùng để **đối chiếu**; ghi rõ "搜狐转载" trong `outlet` |
 | 科创板日报 (bản đăng lại trên `finance.sina.com.cn`) | thị trường vốn · doanh nghiệp | dùng để **đối chiếu**; ghi rõ "新浪财经转载" trong `outlet` |
-| 期货日报 · 北京商报 (bản đăng lại trên `21jingji.com`) | hàng hoá kỳ hạn · tài chính | dùng để **đối chiếu**; ghi rõ "21经济网转载" trong `outlet` |
+| 期货日报 · 北京商报 (bản đăng lại trên `21jingji.com`; 北京商报 cả bản đăng lại trên `sohu.com`) | hàng hoá kỳ hạn · tài chính · thanh toán | dùng để **đối chiếu**; ghi rõ "21经济网转载" / "搜狐转载" trong `outlet` |
 | 财联社 `cls.cn` | công bố của công ty niêm yết · thị trường vốn | bản tổng hợp 盘后公告集锦 mỗi tối; dùng để **đối chiếu** số liệu trong công bố |
 | 21世纪经济报道 (bản đăng lại trên `finance.sina.com.cn`) · 中国证券报 (bản đăng lại trên `news.cn`) | ngân hàng · giám sát tài chính | dùng để **đối chiếu**; ghi rõ "新浪财经转载" / "新华网转载" trong `outlet` |
 | 21世纪经济报道 (bản gốc trên `21jingji.com`) · 澎湃号·政务 (thực lục họp báo của cơ quan nhà nước, đăng trên `thepaper.cn`) | chính sách địa phương · công nghiệp | dùng để **đối chiếu**; với thực lục họp báo, ghi rõ "澎湃号·政务" và tên cơ quan đăng trong `outlet` |
